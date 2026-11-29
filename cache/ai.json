@@ -2017,6 +2017,117 @@
   "at": "2026-11-20T02:31:32.926Z",
   "events": []
  },
+ "ex-069fccbfa1": {
+  "at": "2026-11-29T02:30:58.344Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "Biblická přednáška P. Bedřicha Horáka se koná v pátek 11. 12. v 18:45 hodin.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "prednaska",
+     "biblicka",
+     "horak"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11. 12. v 18:45 hodin."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": "Nahé divadlo",
+    "summary": "Divadelní představení Navštívení v provedení Nahého divadla se uskuteční v sobotu 12. prosince v 16:30 v pastoračním centru v Rožnově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "navstiveni",
+     "roznov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Můžete ho vidět v provedení Nahého divadla v pastoračním centru v Rožnově v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": null,
+    "summary": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti, se koná 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně.",
+    "categories": [
+     "charita",
+     "kultura"
+    ],
+    "tags": [
+     "beneficni",
+     "vecher",
+     "zlin"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Těšíme se na společné setkání 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Adventní ekumenické modlitební setkání",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "modlitebna Českobratrské církve, Velká Lhota",
+    "organizer": null,
+    "summary": "Adventní ekumenické modlitební setkání se koná ve čtvrtek 3. prosince v 18:00 v modlitebně Českobratrské církve na Velké Lhotě.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "advent",
+     "ekumenicke",
+     "modlitebni"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Adventní ekumenické modlitební setkání se bude konat v modlitebně Českobratrské církve na Velké Lhotě ve čtvrtek 3. prosince v 18:00 hodin."
+   },
+   {
+    "title": "Večer chval",
+    "date": "2026-11-20",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Rožnov",
+    "organizer": null,
+    "summary": "Večer chval se uskuteční v pátek 20. listopadu v Rožnově, zahájení mší svaté v 18:00.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "vecher",
+     "chval",
+     "roznov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "V pátek 20. listopadu se uskuteční v Rožnově Večer chval. Začínat se bude již mší svatou v 18:00 hodin."
+   }
+  ]
+ },
  "ex-06a220591c": {
   "at": "2026-11-19T02:31:58.437Z",
   "events": [
@@ -2915,6 +3026,10 @@
    }
   ]
  },
+ "ex-11585bfced": {
+  "at": "2026-11-29T02:31:03.993Z",
+  "events": []
+ },
  "ex-121f139a94": {
   "at": "2026-11-18T02:33:38.982Z",
   "events": [
@@ -3565,6 +3680,32 @@
     ],
     "image": null,
     "quote": "14. prosince v 18 h"
+   }
+  ]
+ },
+ "ex-1b05c3ce12": {
+  "at": "2026-11-29T02:30:17.744Z",
+  "events": [
+   {
+    "title": "Farní ples",
+    "date": "2027-01-16",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "KD Hrachovec",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Farní ples pořádá Římskokatolická farnost Valašské Meziříčí. Koná se 16. ledna 2027 od 19:30 v KD Hrachovec, vstupné 400 Kč (300 Kč pro studenty do 25 let).",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "ples",
+     "hudba",
+     "taneční soutěž"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "16. LEDNA 2027"
    }
   ]
  },
@@ -8115,6 +8256,38 @@
  "ex-7893228617": {
   "at": "2026-11-19T02:32:33.865Z",
   "events": []
+ },
+ "ex-7995fb38fa": {
+  "at": "2026-11-29T02:31:25.598Z",
+  "events": [
+   {
+    "title": "Adventní okna – rozsvěcení domu",
+    "date": "2026-12-06",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Choryně",
+    "summary": "Každou adventní neděli se ve farnosti Choryně rozsvěcují okna domu farnosti splněním úkolu během týdne. Po úspěšném splnění se na černé místo nalepí žlutý papírek.",
+    "categories": [
+     "duchovni",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "advent",
+     "okna",
+     "dům"
+    ],
+    "image": null,
+    "repeat": {
+     "weekday": "ne",
+     "nth": null,
+     "until": "2026-12-27"
+    },
+    "quote": null
+   }
+  ]
  },
  "ex-79fe8f5ab9": {
   "at": "2026-11-18T02:34:21.980Z",
@@ -15557,6 +15730,10 @@
   "at": "2026-11-20T13:26:52.943Z",
   "text": "Vánoční pořad bohoslužeb a akcí\nve farnosti Kelč 2026\n\nNEDĚLE 20.12.\n17:00 SKALIČKA SOKOLOVNA\nKONCERT MORAVSKÉ VESELKY\n\nČTVRTEK 24.12.\nŠTĚDRÝ DEN\n7:30 POSLEDNÍ RORÁTY\n12:00 ŽIVÝ BETLÉM - NÁMĚSTÍ KELČ\n21:00 MŠE SV. ZÁMRSKY\n22:30 PULNOČNÍ MŠE SV. KELČ\n\nPÁTEK 25.12.\nSLAVNOST NAROZENÍ PÁŇE\n7:00, 10:00 MŠE SV. KELČ\n8:30 MŠE SV. KLADERUBY\n\nSOBOTA 26.12.\nSVÁTEK SV. ŠTĚPÁNA\n7:00, 10:00 MŠE SV. KELČ\n8:30 MŠE SV. NEMETICE\n15:00 KELČ - ŠTĚPÁNSKÝ KONCERT\nSCHOLY A SCHOLICKÝ\n\nNEDĚLE 27.12.\n7:00, 10:00 MŠE SV. KELČ\n8:30 MŠE SV. KLADERUBY\n11:15 MŠE SV. SKALIČKA\n17:00 KELČ KOSTEL\nKONCERT REGRUTI KELČ\n\nPONEDĚLÍ 28.12.\n8:00 MŠE SV. KELČ\nPOTÉ PUTOVÁNÍ PO KAPLIČKÁCH\n17:00 KLADERUBY - VÁNOČNÍ KONCERT\n17:30 MŠE SV. NEMETICE\n\nSTŘEDA 30.12.\n17:30 MŠE SV. ZÁMRSKY\n\nČTVRTEK 31.12.\n17:00 DĚKOVNÁ MŠE SV. KELČ\n\nPÁTEK 1.1.2027\nSLAVNOST MATKY BOŽÍ\nPANNY MARIE\n7:00, 10:00 MŠE SV. KELČ\n8:30 MŠE SV. KLADERUBY\n\nSOBOTA 2.1.2027\n17:00 MŠE SV. SKALIČKA\n\nNEDĚLE 3.1.2027\n7:00, 10:00 MŠE SV. KELČ\n8:30 MŠE SV. ZÁMRSKY"
  },
+ "ocr-7442059da8": {
+  "at": "2026-11-29T02:30:14.222Z",
+  "text": "FARNÍ PLES\n16. LEDNA 2027\nOD 19:30\nKD HRACHOVEC"
+ },
  "ocr-7934a5bebb": {
   "at": "2026-11-17T10:43:12.007Z",
   "text": "Centrum pro rodinu Valašské Meziříčí vás zve na\nADVENTNÍ DUCHOVNÍ OBNOVU\nPRO ŽENY\n\"V mých očích jsi drahá a vzácná\"\nPozvání obnovit se\npod Božím pohledem\nve svém\npovolání ženy.\nlektorka: Věra Kulišťáková\n5. prosince 2026\n9-16 h\nfara Zašová\nPŘIHLÁŠENÍ ZDE:\n605 552 728\n733 741 636\nwww.valmez.dcpr.cz\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
@@ -15628,6 +15805,10 @@
  "ocr-a5fbd206bb": {
   "at": "2026-11-17T10:44:13.695Z",
   "text": "Biblické\ntance 2026\nPŘIHLÁŠENÍ\nTERMÍNY\n12. ledna v 18 h\n16. února v 17 h\n16. března v 18 h\n20. dubna v 18 h\n18. května v 18 h\n15. června v 18 h\n14. září v 18 h\n12. října v 18 h\n23. listopadu v 18 h\n14. prosince v 18 h\nNA KAŽDÝ\nTERMÍN\nJE NUTNÉ\nPŘIHLÁŠENÍ\nFARA VALAŠSKÉ MEZIRÍČÍ\nSPOLEČENSKÁ MÍSTNOST CPR\ncprvalasskemezirici@ado.cz\n605 552 728\n733 741 636\nwww.valmez.dcpr.cz\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
+ },
+ "ocr-a7f8c76dc5": {
+  "at": "2026-11-29T02:31:01.645Z",
+  "text": "Farnost Choryně\nzve na\nRORÁTNÍ MŠE SVATÉ\nKaždou adventní sobotu v 6.45 hod.\nLucerničky budou k dispozici v chodbě kostela.\nPo mši bude na faře pro děti\npřipravená snídaně."
  },
  "ocr-a8e8cd7c63": {
   "at": "2026-11-17T11:20:44.240Z",
@@ -15704,5 +15885,9 @@
  "ocr-ed9a4a7f7a": {
   "at": "2026-11-23T02:32:12.048Z",
   "text": "SPOLČO+\nMLÁDEŽE\nZveme tě na spolčo mládeže!\nZačínáme v pátek\n2. 10. 2026\nod 19:00\nna faře\nSpolu\nv hledání\nBoha,\nsebe i druhých\nSpolčo bude probíhat\nkaždý 1. a 3. pátek v měsíci.\nPro všechny\nod 9. třídy!\nTěšíme se\nna tebe!"
+ },
+ "ocr-eda45c5eb7": {
+  "at": "2026-11-29T02:30:15.783Z",
+  "text": "ŘÍMSKOKATOLICKÁ FARNOST\nVALAŠSKÉ MEZÍŘÍČÍ\nVAS SRDEČNĚ ZVE NA\nFARNÍ PLES\n16. LEDNA 2027\nOD 19:30\nKD HRACHOVEC\n400 KČ PRO 1 OSOBU\n300 KČ STUDENTI SŠ A VŠ\nDO 25 LET\nV CENĚ JE ZAHRNUTO:\n• PŘÍPITEK\n• VEČEŘE\n• SLOSOVATELNÝ LÍSTEK DO TOMBOLY\nPŘEDPRODEJ VSTUPENEK:\nV NEDĚLI 6.12.2026\npo mši sv. v 8:00 a 9:30 na faře.\nProdej vstupenek 13.12. a 20.12.\npo mši sv. v 8:00 a 9:30 na faře.\nKontakt: Mária Pancisynová 775 115 894\nTANEČNÍ SOUTĚŽ\nO FARNÍ STŘEVÍČEK\nO HUDEBNÍ DOPROVOD SE POSTÁRA\nKAPELA CELEBRO\n„Ať se radují a veselí v tobě všichni, kdo tě hledají.“\n(Žalm 40,17)\nOFICIÁLNÍ WEB KAPELY ZDE:"
  }
 }

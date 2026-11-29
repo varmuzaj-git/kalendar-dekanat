@@ -3838,12 +3838,14 @@
   },
   {
    "organizers": [
-    "roznov"
+    "roznov",
+    "hutisko"
    ],
    "id": "roznov-bf42479bd4",
    "source": "roznov",
    "sources": [
-    "roznov"
+    "roznov",
+    "hutisko"
    ],
    "title": "Navštívení – vánoční hra",
    "start": "2026-12-12T16:30",
@@ -3861,7 +3863,12 @@
     "vánoční hra",
     "tolstoj",
     "divadlo",
-    "Vánoce"
+    "Vánoce",
+    "navstiveni",
+    "roznov"
+   ],
+   "altTitles": [
+    "Divadelní představení Navštívení"
    ]
   },
   {
@@ -4295,6 +4302,33 @@
   },
   {
    "organizers": [
+    "hutisko"
+   ],
+   "id": "hutisko-1ffbf5cefd",
+   "source": "hutisko",
+   "sources": [
+    "hutisko"
+   ],
+   "title": "Benefiční večer štědrosti",
+   "start": "2027-01-08T19:30",
+   "end": "2027-01-08T21:30",
+   "allDay": false,
+   "location": "Kongresové centrum, Zlín",
+   "url": "https://www.farnosthutisko.cz/aktuality/",
+   "description": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti, se koná 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně.",
+   "recurring": false,
+   "categories": [
+    "charita",
+    "kultura"
+   ],
+   "tags": [
+    "beneficni",
+    "vecher",
+    "zlin"
+   ]
+  },
+  {
+   "organizers": [
     "cpr"
    ],
    "id": "cpr-e721c4c88a",
@@ -4347,6 +4381,33 @@
     "mládež",
     "spolčo",
     "pátek"
+   ]
+  },
+  {
+   "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-4db37f1c29",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Farní ples",
+   "start": "2027-01-16T19:30",
+   "end": "2027-01-16T21:30",
+   "allDay": false,
+   "location": "KD Hrachovec",
+   "url": "https://farnost-valmez.cz/blog_clanek/farni-ples-28418",
+   "description": "Farní ples pořádá Římskokatolická farnost Valašské Meziříčí. Koná se 16. ledna 2027 od 19:30 v KD Hrachovec, vstupné 400 Kč (300 Kč pro studenty do 25 let).",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1795899182_848x477.png",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "ples",
+    "hudba",
+    "taneční soutěž"
    ]
   },
   {
