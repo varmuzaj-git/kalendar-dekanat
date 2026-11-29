@@ -274,32 +274,6 @@
  ],
  "events": [
   {
-   "organizers": [
-    "zubri"
-   ],
-   "id": "zubri-b990ca9cc4",
-   "source": "zubri",
-   "sources": [
-    "zubri"
-   ],
-   "title": "Adventní duchovní obnova pro ženy",
-   "start": "2025-11-29T09:00",
-   "end": "2025-11-29T16:00",
-   "allDay": false,
-   "location": "jídelna ZŠ Zašová",
-   "url": "https://www.farnostzubri.cz/udalosti/adventni-duchovni-obnova-pro-zeny/",
-   "description": "Centrum pro rodinu Valašské Meziříčí zve na tradiční adventní duchovní obnovu pro ženy, tentokrát s Bc. Marcelou Řezníčkovou.",
-   "image": "https://www.farnostzubri.cz/content/uploads/2025/11/adventn_duchovn_obnova_eny.jpg",
-   "recurring": false,
-   "categories": [
-    "duchovni",
-    "rodina"
-   ],
-   "tags": [
-    "advent"
-   ]
-  },
-  {
    "organizers": [],
    "id": "rucne-a946d82f62",
    "source": "rucne",
