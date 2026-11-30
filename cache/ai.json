@@ -1220,6 +1220,12 @@
    "zpoved"
   ]
  },
+ "cl-b26f09330e": {
+  "keep": true,
+  "categories": [
+   "zpoved"
+  ]
+ },
  "cl-b3799aca14": {
   "keep": false,
   "categories": []
@@ -12403,6 +12409,74 @@
    }
   ]
  },
+ "ex-c387f5fa13": {
+  "at": "2026-11-30T02:30:47.577Z",
+  "events": [
+   {
+    "title": "Biblická přednáška Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "P. Bedřich Horák přednáší o Bibli. Přednáška proběhne v pátek 11. prosince v 18:45.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "prednaska",
+     "biblicka",
+     "horak"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11. 12. v 18:45 hodin."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": "Nahé divadlo",
+    "summary": "Divadelní představení Navštívení, inspirované povídkou Lva Tolstého, uvede Nahé divadlo v pastoračním centru v Rožnově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "navstiveni",
+     "roznov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Můžete ho vidět v provedení Nahého divadla v pastoračním centru v Rožnově v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": "Arcidiecéze Olomoucká",
+    "summary": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti, se koná 8. ledna 2027 v Kongresovém centru ve Zlíně.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "beneficni",
+     "zlin",
+     "jubilejnirok"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Těšíme se na společné setkání 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   }
+  ]
+ },
  "ex-c68d97ee9b": {
   "at": "2026-11-22T08:01:05.042Z",
   "events": []
@@ -15106,6 +15180,51 @@
     ],
     "image": null,
     "quote": "slavnostní žehnání proběhlo v sobotu 19. září"
+   }
+  ]
+ },
+ "ex-f874e1cf53": {
+  "at": "2026-11-30T02:30:52.933Z",
+  "events": [
+   {
+    "title": "Rozsvícení vánočního stromu a betlému",
+    "date": "2026-12-05",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "fara Dolní Bečva, kostel sv. Antonína Padua",
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "V sobotu 5. prosince od 15:00 proběhne na návsí rozsvícení vánočního stromu a betlému.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "vánoční strom",
+     "betlém"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "15:00 - ROZSVÍCENÍ VÁNOČNÍHO STROMU A BETLÉMU NA NÁVSI"
+   },
+   {
+    "title": "Předvánoční svátost smíření",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "fara Dolní Bečva, kostel sv. Antonína Padua",
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "Ve čtvrtek 17. prosince od 15:00 do 17:00 bude v kostele probíhat předvánoční svátost smíření.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "předvánoční",
+     "smíření"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V NAŠEM KOSTELE PROBĚHNE VE ČTVRTEK 17. PROSINCE OD 15 DO 17 HODIN."
    }
   ]
  },

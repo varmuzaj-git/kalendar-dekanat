@@ -3674,6 +3674,27 @@
   },
   {
    "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-e4e445ff9f",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "Příležitost ke svátosti smíření",
+   "start": "2026-12-03T10:00",
+   "end": "2026-12-03T12:00",
+   "allDay": false,
+   "location": "Rožnov, farní kostel",
+   "url": "https://farnostroznov.cz/udalost_detail.php?id=440537",
+   "recurring": false,
+   "categories": [
+    "zpoved"
+   ],
+   "tags": []
+  },
+  {
+   "organizers": [
     "choryne"
    ],
    "id": "choryne-6a461b182e",
@@ -3734,6 +3755,32 @@
    ],
    "altTitles": [
     "Duchovní obnova pro ženy"
+   ]
+  },
+  {
+   "organizers": [
+    "dolnibecva"
+   ],
+   "id": "dolnibecva-805e0bbd07",
+   "source": "dolnibecva",
+   "sources": [
+    "dolnibecva"
+   ],
+   "title": "Rozsvícení vánočního stromu a betlému",
+   "start": "2026-12-05T15:00",
+   "end": "2026-12-05T17:00",
+   "allDay": false,
+   "location": "fara Dolní Bečva, kostel sv. Antonína Padua",
+   "url": "https://www.farnostdolnibecva.cz/aktuality/nedelni-ohlasky-29112026",
+   "description": "V sobotu 5. prosince od 15:00 proběhne na návsí rozsvícení vánočního stromu a betlému.",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "vánoční strom",
+    "betlém",
+    "Vánoce"
    ]
   },
   {
@@ -3918,12 +3965,14 @@
   },
   {
    "organizers": [
-    "zasova"
+    "zasova",
+    "dolnibecva"
    ],
    "id": "zasova-c70e78950f",
    "source": "zasova",
    "sources": [
-    "zasova"
+    "zasova",
+    "dolnibecva"
    ],
    "title": "Předvánoční zpovídání",
    "start": "2026-12-17T15:30",
@@ -3931,7 +3980,7 @@
    "allDay": false,
    "location": "fara Veselá",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční zpovídání s knězem Petrem Dujkou.",
+   "description": "Ve čtvrtek 17. prosince od 15:00 do 17:00 bude v kostele probíhat předvánoční svátost smíření.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -3940,7 +3989,11 @@
    "tags": [
     "zpovídání",
     "předvánoční",
-    "Vánoce"
+    "Vánoce",
+    "smíření"
+   ],
+   "altTitles": [
+    "Předvánoční svátost smíření"
    ]
   },
   {
@@ -4289,7 +4342,7 @@
    "allDay": false,
    "location": "Kongresové centrum, Zlín",
    "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti, se koná 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně.",
+   "description": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti, se koná 8. ledna 2027 v Kongresovém centru ve Zlíně.",
    "recurring": false,
    "categories": [
     "charita",
@@ -4297,8 +4350,8 @@
    ],
    "tags": [
     "beneficni",
-    "vecher",
-    "zlin"
+    "zlin",
+    "jubilejnirok"
    ]
   },
   {
