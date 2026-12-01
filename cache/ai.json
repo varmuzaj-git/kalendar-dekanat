@@ -1837,18 +1837,27 @@
    "duchovni"
   ]
  },
+ "dup-08ca8df259": false,
  "dup-0c42a5b38e": false,
  "dup-15034f2087": false,
+ "dup-1fd1cd3955": false,
  "dup-231856046f": false,
  "dup-27830c6588": false,
  "dup-35cd5fe1fa": false,
+ "dup-3b88dc5d23": true,
+ "dup-46e81ccaba": false,
  "dup-647c945843": false,
  "dup-7d9b7e9a9a": false,
  "dup-7e157efc95": false,
  "dup-9aa441983f": false,
+ "dup-9c67dced68": true,
+ "dup-a311531588": false,
  "dup-a4136bf1bc": false,
  "dup-a99341a208": false,
+ "dup-c16d48c843": false,
  "dup-c28c1d879c": false,
+ "dup-c45e672e95": true,
+ "dup-edee23b834": false,
  "dup-fbbe169703": false,
  "dup-fbdc86629b": false,
  "ex-00f2c8252a": {
@@ -2510,6 +2519,221 @@
    }
   ]
  },
+ "ex-09363af5e7": {
+  "at": "2026-12-01T02:35:12.635Z",
+  "events": [
+   {
+    "title": "Biblické tance",
+    "date": "2026-01-12",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "12. ledna v 18 h"
+   },
+   {
+    "title": "Biblické tance",
+    "date": "2026-02-16",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "16. února v 17 h"
+   },
+   {
+    "title": "Biblické tance",
+    "date": "2026-03-16",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "16. března v 18 h"
+   },
+   {
+    "title": "Biblické tance",
+    "date": "2026-04-20",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "20. dubna v 18 h"
+   },
+   {
+    "title": "Biblické tance",
+    "date": "2026-05-18",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "18. května v 18 h"
+   },
+   {
+    "title": "Biblické tance",
+    "date": "2026-06-15",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "15. června v 18 h"
+   },
+   {
+    "title": "Biblické tance",
+    "date": "2026-09-14",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "14. září v 18 h"
+   },
+   {
+    "title": "Biblické tance",
+    "date": "2026-10-12",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "12. října v 18 h"
+   },
+   {
+    "title": "Biblické tance",
+    "date": "2026-11-23",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "23. listopadu v 18 h"
+   },
+   {
+    "title": "Biblické tance",
+    "date": "2026-12-14",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Společenská místnost CPR, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance",
+     "společenská"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "14. prosince v 18 h"
+   }
+  ]
+ },
  "ex-095686f2db": {
   "at": "2026-11-26T02:33:31.539Z",
   "events": []
@@ -3070,6 +3294,10 @@
   "at": "2026-11-21T02:32:27.172Z",
   "events": []
  },
+ "ex-155b39022c": {
+  "at": "2026-12-01T02:32:46.307Z",
+  "events": []
+ },
  "ex-16992951f3": {
   "at": "2026-11-26T09:48:15.238Z",
   "events": [
@@ -3093,6 +3321,103 @@
     "image": null,
     "repeat": null,
     "quote": "5. prosince 2026"
+   }
+  ]
+ },
+ "ex-17e348484c": {
+  "at": "2026-12-01T02:34:49.979Z",
+  "events": [
+   {
+    "title": "Trénink paměti",
+    "date": "2026-09-17",
+    "endDate": null,
+    "time": "09:30",
+    "endTime": "11:00",
+    "location": "fara Valašské Meziříčí, Královského 60/8",
+    "organizer": "Centrum pro rodinu",
+    "summary": "Trénink paměti s lektorkou Monikou Santovjákovou, zdarma pro seniory, 9:30–11:00.",
+    "categories": [
+     "vzdelavani",
+     "seniori",
+     "rodina"
+    ],
+    "tags": [
+     "trénink paměti",
+     "senioři",
+     "paměť"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "17. září – trénink paměti vždy od 9.30-11 h"
+   },
+   {
+    "title": "Trénink paměti",
+    "date": "2026-10-08",
+    "endDate": null,
+    "time": "09:30",
+    "endTime": "11:00",
+    "location": "fara Valašské Meziříčí, Královského 60/8",
+    "organizer": "Centrum pro rodinu",
+    "summary": "Trénink paměti s lektorkou Monikou Santovjákovou, zdarma pro seniory, 9:30–11:00.",
+    "categories": [
+     "vzdelavani",
+     "seniori",
+     "rodina"
+    ],
+    "tags": [
+     "trénink paměti",
+     "senioři",
+     "paměť"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "8. října – trénink paměti vždy od 9.30-11 h"
+   },
+   {
+    "title": "Trénink paměti",
+    "date": "2026-11-05",
+    "endDate": null,
+    "time": "09:30",
+    "endTime": "11:00",
+    "location": "fara Valašské Meziříčí, Královského 60/8",
+    "organizer": "Centrum pro rodinu",
+    "summary": "Trénink paměti s lektorkou Monikou Santovjákovou, zdarma pro seniory, 9:30–11:00.",
+    "categories": [
+     "vzdelavani",
+     "seniori",
+     "rodina"
+    ],
+    "tags": [
+     "trénink paměti",
+     "senioři",
+     "paměť"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "5. listopadu – trénink paměti vždy od 9.30-11 h"
+   },
+   {
+    "title": "Trénink paměti",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "09:30",
+    "endTime": "11:00",
+    "location": "fara Valašské Meziříčí, Královského 60/8",
+    "organizer": "Centrum pro rodinu",
+    "summary": "Trénink paměti s lektorkou Monikou Santovjákovou, zdarma pro seniory, 9:30–11:00.",
+    "categories": [
+     "vzdelavani",
+     "seniori",
+     "rodina"
+    ],
+    "tags": [
+     "trénink paměti",
+     "senioři",
+     "paměť"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "3. prosince – trénink paměti vždy od 9.30-11 h"
    }
   ]
  },
@@ -6070,6 +6395,198 @@
   "at": "2026-11-21T02:31:19.022Z",
   "events": []
  },
+ "ex-50603caa1c": {
+  "at": "2026-12-01T02:34:24.833Z",
+  "events": [
+   {
+    "title": "Starost o lidi v našem okolí",
+    "date": "2026-09-05",
+    "endDate": null,
+    "time": "14:00",
+    "endTime": "18:00",
+    "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
+    "organizer": "fara Valašské Meziříčí",
+    "summary": "Klub pro holky (7‑13 let) s přednáškou, povídáním a tvořením klíčenek a náramků.",
+    "categories": [
+     "deti",
+     "vzdelavani",
+     "rodina"
+    ],
+    "tags": [
+     "klub",
+     "holky",
+     "starost"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "5. září 2026"
+   },
+   {
+    "title": "Přátelství",
+    "date": "2026-10-10",
+    "endDate": null,
+    "time": "14:00",
+    "endTime": "18:00",
+    "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
+    "organizer": "fara Valašské Meziříčí",
+    "summary": "Klub pro holky (7‑13 let) s přednáškou a výrobou krmítek pro ptáčky.",
+    "categories": [
+     "deti",
+     "vzdelavani",
+     "rodina"
+    ],
+    "tags": [
+     "klub",
+     "holky",
+     "pratelstvi"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "10. října 2026"
+   },
+   {
+    "title": "Sebedůvěra",
+    "date": "2026-11-21",
+    "endDate": null,
+    "time": "14:00",
+    "endTime": "18:00",
+    "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
+    "organizer": "fara Valašské Meziříčí",
+    "summary": "Klub pro holky (7‑13 let) s přednáškou a pečením sušenek pro posílení sebedůvěry.",
+    "categories": [
+     "deti",
+     "vzdelavani",
+     "rodina"
+    ],
+    "tags": [
+     "klub",
+     "holky",
+     "sebeduvera"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "21. listopadu 2026"
+   },
+   {
+    "title": "Mé talenty",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "14:00",
+    "endTime": "18:00",
+    "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
+    "organizer": "fara Valašské Meziříčí",
+    "summary": "Klub pro holky (7‑13 let) s přednáškou a prací s vlněmi.",
+    "categories": [
+     "deti",
+     "vzdelavani",
+     "rodina"
+    ],
+    "tags": [
+     "klub",
+     "holky",
+     "talenty"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "9. ledna 2027"
+   },
+   {
+    "title": "Síla laskavosti a dobrých skutků",
+    "date": "2027-04-10",
+    "endDate": null,
+    "time": "14:00",
+    "endTime": "18:00",
+    "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
+    "organizer": "fara Valašské Meziříčí",
+    "summary": "Klub pro holky (7‑13 let) s přednáškou a dobrovolnickou činností na faře.",
+    "categories": [
+     "deti",
+     "vzdelavani",
+     "rodina"
+    ],
+    "tags": [
+     "klub",
+     "holky",
+     "laskavost"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "10. dubna 2027"
+   },
+   {
+    "title": "V jednoduchosti je krása",
+    "date": "2027-05-22",
+    "endDate": null,
+    "time": "14:00",
+    "endTime": "18:00",
+    "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
+    "organizer": "fara Valašské Meziříčí",
+    "summary": "Klub pro holky (7‑13 let) s přednáškou a výrobou visaček a etiket na letní zavařování.",
+    "categories": [
+     "deti",
+     "vzdelavani",
+     "rodina"
+    ],
+    "tags": [
+     "klub",
+     "holky",
+     "krasa"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "22. května 2027"
+   },
+   {
+    "title": "Ženy, které mění svět",
+    "date": "2027-06-12",
+    "endDate": null,
+    "time": "14:00",
+    "endTime": "18:00",
+    "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
+    "organizer": "fara Valašské Meziříčí",
+    "summary": "Klub pro holky (7‑13 let) s přednáškou a výletem inspirovaným ženami měnícími svět.",
+    "categories": [
+     "deti",
+     "vzdelavani",
+     "rodina"
+    ],
+    "tags": [
+     "klub",
+     "holky",
+     "zeny"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "12. června 2027"
+   }
+  ]
+ },
+ "ex-512314415c": {
+  "at": "2026-12-01T02:33:28.839Z",
+  "events": [
+   {
+    "title": "Adventní duchovní obnova pro ženy",
+    "date": "2026-12-05",
+    "endDate": null,
+    "time": "09:00",
+    "endTime": "16:00",
+    "location": "fara Zašová",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Centrum pro rodinu Valašské Meziříčí pořádá adventní duchovní obnovu pro ženy s lektorkou Věrou Kulišťákovou. Akce proběhne 5. prosince 2026 od 9:00 do 16:00 v farní obci Zašová.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "advent",
+     "obnova",
+     "ženy"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "5. prosince 2026"
+   }
+  ]
+ },
  "ex-52d71d35c1": {
   "at": "2026-11-17T10:43:00.086Z",
   "events": [
@@ -6368,6 +6885,39 @@
     "image": null,
     "repeat": null,
     "quote": "8.12."
+   }
+  ]
+ },
+ "ex-5548327df1": {
+  "at": "2026-12-01T02:33:44.779Z",
+  "events": [
+   {
+    "title": "Spolčo mládeže",
+    "date": "2026-10-02",
+    "endDate": null,
+    "time": "19:00",
+    "endTime": null,
+    "location": "fara Spolu",
+    "organizer": "fara Spolu",
+    "summary": "Setkání mladých od 9. třídy, které se koná každý první a třetí pátek v měsíci od 19:00 v farní komunitě Spolu.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "mládež",
+     "spolčo",
+     "pátek"
+    ],
+    "image": null,
+    "repeat": {
+     "weekday": "pá",
+     "nth": [
+      1,
+      3
+     ],
+     "until": null
+    },
+    "quote": "Začínáme v pátek 2. 10. 2026 od 19:00 na faře Spolu"
    }
   ]
  },
@@ -7919,6 +8469,242 @@
     ],
     "image": null,
     "quote": "20.11.2026\nMŠE SVATÁ V 17:30\nVEČER CHVAL V 18:30"
+   }
+  ]
+ },
+ "ex-775daef5d7": {
+  "at": "2026-12-01T02:32:53.201Z",
+  "events": [
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-02-02",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": "20:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců konávaný v farní farě Valašské Meziříčí.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "2.2., 9. 2., 16. 2., 23. 2."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-02-09",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": "20:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců konávaný v farní farě Valašské Meziříčí.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "2.2., 9. 2., 16. 2., 23. 2."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-02-16",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": "20:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců konávaný v farní farě Valašské Meziříčí.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "2.2., 9. 2., 16. 2., 23. 2."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-02-23",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": "20:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců konávaný v farní farě Valašské Meziříčí.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "2.2., 9. 2., 16. 2., 23. 2."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-04-03",
+    "endDate": null,
+    "time": "13:30",
+    "endTime": "18:30",
+    "location": "pastorační centrum Rožnov pod Radhoštěm",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců v pastoračním centru v Rožnově pod Radhoštěm.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "3. 4., 17. 4."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-04-17",
+    "endDate": null,
+    "time": "13:30",
+    "endTime": "18:30",
+    "location": "pastorační centrum Rožnov pod Radhoštěm",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců v pastoračním centru v Rožnově pod Radhoštěm.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "3. 4., 17. 4."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-05-15",
+    "endDate": null,
+    "time": "13:30",
+    "endTime": "18:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců v farní farě Valašské Meziříčí (odpolední blok).",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "15.5., 5. 6."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-06-05",
+    "endDate": null,
+    "time": "13:30",
+    "endTime": "18:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců v farní farě Valašské Meziříčí (odpolední blok).",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "15.5., 5. 6."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-09-02",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": "20:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců konávaný v farní farě Valašské Meziříčí na podzim.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "2.9., 9. 9., 16. 9., 23. 9."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-09-09",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": "20:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců konávaný v farní farě Valašské Meziříčí na podzim.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "2.9., 9. 9., 16. 9., 23. 9."
+   },
+   {
+    "title": "Příprava snoubenců",
+    "date": "2027-09-16",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": "20:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Kurz přípravy snoubenců konávaný v farní farě Valašské Meziříčí na podzim.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "priprava snoubencu",
+     "kurz",
+     "2027"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "2.9., 9. 9., 16. 9., 23. 9."
    }
   ]
  },
@@ -10261,6 +11047,10 @@
   "at": "2026-11-17T10:40:25.979Z",
   "events": []
  },
+ "ex-a550457bbc": {
+  "at": "2026-12-01T02:33:52.204Z",
+  "events": []
+ },
  "ex-a5a8e3b2a9": {
   "at": "2026-11-20T02:31:50.995Z",
   "events": [
@@ -12210,6 +13000,143 @@
    }
   ]
  },
+ "ex-bc1a218025": {
+  "at": "2026-12-01T02:31:36.443Z",
+  "events": [
+   {
+    "title": "Biblická přednáška Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "P. Bedřich Horák přednáší o Bibli.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "biblická",
+     "horák"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11. 12. v 18:45 hodin."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": "Nahé divadlo",
+    "summary": "Divadelní představení Navštívení v provedení Nahého divadla.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "navštívení",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Můžete ho vidět v provedení Nahého divadla v pastoračním centru v Rožnově v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": "farnost Hutisko",
+    "summary": "Benefiční večer štědrosti v rámci Jubilejního roku vděčnosti.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "benefice",
+     "večer",
+     "štědrosti"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Večer vás provedou tři hudební tělesa ... 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Adventní ekumenické modlitební setkání",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "modlitebna Českobratrské církve, Velká Lhota",
+    "organizer": null,
+    "summary": "Ekumenické modlitební setkání v modlitebně Českobratrské církve.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "ekumenie",
+     "modlitba",
+     "advent"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Adventní ekumenické modlitební setkání se bude konat v modlitebně Českobratrské církve na Velké Lhotě ve čtvrtek 3. prosince v 18:00 hodin."
+   },
+   {
+    "title": "Večer chval",
+    "date": "2026-11-20",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Rožnov",
+    "organizer": null,
+    "summary": "Večer chval po mši svaté v Rožnově.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "chvaly",
+     "rožnov",
+     "večer"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "V pátek 20. listopadu se uskuteční v Rožnově Večer chval. Začínat se bude již mší svatou v 18:00 hodin."
+   },
+   {
+    "title": "Den modliteb za arcidiecézi",
+    "date": "2026-11-14",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "Každý 5. den v měsíci je vyhrazen modlitební den za arcidiecézi.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "modlitba",
+     "arcidiecéze",
+     "den"
+    ],
+    "image": null,
+    "repeat": {
+     "weekday": null,
+     "nth": [
+      5
+     ],
+     "until": null
+    },
+    "quote": "V rámci jubilea bude zdůrazněn každý 5. den v měsíci jako den modliteb za arcidiecézi."
+   }
+  ]
+ },
  "ex-bf7faf597f": {
   "at": "2026-11-23T02:32:59.373Z",
   "events": []
@@ -12481,9 +13408,138 @@
   "at": "2026-11-22T08:01:05.042Z",
   "events": []
  },
+ "ex-c69cf39a2a": {
+  "at": "2026-12-01T02:35:39.674Z",
+  "events": [
+   {
+    "title": "Tvoření keramiky",
+    "date": "2026-09-15",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": "17:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu",
+    "summary": "Rodinná dílna tvorby keramiky pro děti i prarodiče. Přijďte si vyrobit vlastní keramické výrobky.",
+    "categories": [
+     "vzdelavani",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "keramika",
+     "tvoření",
+     "rodina"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "TERMÍNY 15. 9."
+   },
+   {
+    "title": "Tvoření keramiky",
+    "date": "2026-10-13",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": "17:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu",
+    "summary": "Rodinná dílna tvorby keramiky pro děti i prarodiče. Přijďte si vyrobit vlastní keramické výrobky.",
+    "categories": [
+     "vzdelavani",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "keramika",
+     "tvoření",
+     "rodina"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "TERMÍNY 13.10."
+   },
+   {
+    "title": "Tvoření keramiky",
+    "date": "2026-11-10",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": "17:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu",
+    "summary": "Rodinná dílna tvorby keramiky pro děti i prarodiče. Přijďte si vyrobit vlastní keramické výrobky.",
+    "categories": [
+     "vzdelavani",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "keramika",
+     "tvoření",
+     "rodina"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "TERMÍNY 10.11."
+   },
+   {
+    "title": "Tvoření keramiky",
+    "date": "2026-12-08",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": "17:30",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu",
+    "summary": "Rodinná dílna tvorby keramiky pro děti i prarodiče. Přijďte si vyrobit vlastní keramické výrobky.",
+    "categories": [
+     "vzdelavani",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "keramika",
+     "tvoření",
+     "rodina"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "TERMÍNY 8.12."
+   }
+  ]
+ },
  "ex-ca2f2fbac2": {
   "at": "2026-11-20T13:25:55.572Z",
   "events": []
+ },
+ "ex-cb65bea505": {
+  "at": "2026-12-01T02:32:10.284Z",
+  "events": [
+   {
+    "title": "Adventní aktivita – rozsvěcování oken",
+    "date": "2026-11-29",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Choryně",
+    "summary": "Společná adventní aktivita pro děti i dospělé, během které se plní úkoly a každou neděli se na okna „domu farnosti“ nalepí žlutý papírek.",
+    "categories": [
+     "duchovni",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "advent",
+     "okna",
+     "úkol"
+    ],
+    "image": null,
+    "repeat": {
+     "weekday": "ne",
+     "nth": null,
+     "until": "2026-12-20"
+    },
+    "quote": "od 1. adventní neděle"
+   }
+  ]
  },
  "ex-cc26d8a2ec": {
   "at": "2026-11-26T09:45:33.719Z",
@@ -12846,6 +13902,32 @@
     ],
     "image": null,
     "quote": "14. prosince v 18 h"
+   }
+  ]
+ },
+ "ex-d2e9c5056c": {
+  "at": "2026-12-01T02:33:53.595Z",
+  "events": [
+   {
+    "title": "Adventní duchovní obnova pro ženy",
+    "date": "2026-12-05",
+    "endDate": null,
+    "time": "09:00",
+    "endTime": "16:00",
+    "location": "fara Zašová",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Centrum pro rodinu Valašské Meziříčí pořádá adventní duchovní obnovu pro ženy s lektorkou Věrou Kulišťákovou.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "advent",
+     "obnova",
+     "ženy"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "5. prosince 2026"
    }
   ]
  },
@@ -14025,6 +15107,36 @@
   "at": "2026-11-19T02:32:35.083Z",
   "events": []
  },
+ "ex-e590692702": {
+  "at": "2026-12-01T02:31:52.789Z",
+  "events": [
+   {
+    "title": "Rorátní mše sv.",
+    "date": "2026-12-02",
+    "endDate": null,
+    "time": "06:45",
+    "endTime": null,
+    "location": "kostel, Choryně",
+    "organizer": "Farnost Choryně",
+    "summary": "Rorátní mše sv. se koná každou adventní sobotu v 6:45, po mši je pro děti připravená snídaně.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "rorátní",
+     "advent",
+     "mše"
+    ],
+    "image": null,
+    "repeat": {
+     "weekday": "so",
+     "nth": null,
+     "until": "2026-12-23"
+    },
+    "quote": "Každou adventní sobotu v 6.45 hod."
+   }
+  ]
+ },
  "ex-e67024d0b7": {
   "at": "2026-11-21T02:31:32.118Z",
   "events": []
@@ -14113,6 +15225,10 @@
     "quote": null
    }
   ]
+ },
+ "ex-e6c969c9e2": {
+  "at": "2026-12-01T02:30:09.887Z",
+  "events": []
  },
  "ex-e9e265d512": {
   "at": "2026-11-17T10:42:56.976Z",
@@ -15789,6 +16905,14 @@
   "at": "2026-11-17T11:23:58.746Z",
   "text": "POSTNÍ DUCHOVNÍ\nOBNOVA PRO MUŽE\nTéma: BOŽÍ PŘÍTOMNOST V MÉM ŽIVOTĚ\nPovede: o. JAN MACH\n14. března 2026"
  },
+ "ocr-1b5d81b8c4": {
+  "at": "2026-12-01T02:30:23.577Z",
+  "text": "CENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ Z.S."
+ },
+ "ocr-2598ddef99": {
+  "at": "2026-12-01T02:30:39.700Z",
+  "text": "PŘIPRAVUJEME PRO VÁS ROK 2021\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\n\nLEDE\npřednáška pro seniory\nbiblické tance I. (18. 1.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (12. 1.)\nklub pro holky (7-13 let), (9. 1.)\nmodlitby otců (25. 1.)\n\nÚNOR\nbiblické tance II. (8. 2.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (9. 2.)\nmodlitby otců (22. 2.)\nKNIHA MÉHO ŽIVOTA - kurz pro ženy, 4 setkání,\nvede Mgr. Irena Smékalošová, volné pokračování kurzu\nROSE I., ROSE II. (1. 2., 15. 2., 1. 3., 15. 3.)\nstezka pro manžele - připravená cesta pro páry\nduchovní obnova pro muže (27. 2.),\nvede Jan Žajíček\nKURZ PŘÍPRAVY NA MANŽELSTVÍ\n(2. 2., 9. 2., 16. 2., 23. 2.)\n\nBŘEZEN\nbiblické tance III. (22. 3.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (2. 3.)\nmodlitby otců (22. 3.)\nEKUŠPACÍR Č. 1 - nedělní procházka (14. 3.)\nPŘÁZDNOVÝ DEN PRO RODIČE/PRARODIČE\nS DĚTMI - společné pečení perníčků pro seniory a\nnemocné, doprovodný program: perníková stezka,\nvýtvarná dílna apod. (8. 3.)\n\nDUBEN\nbiblické tance IV. (12. 4.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\n(6. 4.)\nklub pro holky (7-13 let), (10. 4.)\nmodlitby otců (26. 4.)\nEKUŠPACÍR Č. 2 - nedělní procházka (25. 4.)\nKURZ PŘÍPRAVY NA MANŽELSTVÍ (3. 4., 17. 4.)\n\nKVĚTEN\nbiblické tance V. (10. 5.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (11. 5.)\nklub pro holky (7-13 let), (22. 5.)\nmodlitby otců (24. 5.)\nPOUT VĚČNOSTI - Blatnice pod Svatým Antonínkem\n(29. 5.)\nDEN PRO HOLKY 13+, (8. 5.), den věnovaný mladým\ndívkám od 13 let, přednášky, duchovní program,\nbowling, beauty okénko, sdílení\nDEN PRO NEZADANÉ - křesťanská seznamka (15. 5.)\nKURZ PŘÍPRAVY NA MANŽELSTVÍ (15. 5., 5. 6.)\n\nPRAVIDELNÁ CELOROČNÍ SETKÁVÁNÍ\nklub seniorů - čtvrtek 9-11 h, fara Valašské Meziříčí\nklub maminek - středa 9-11 h, fara Valašské Meziříčí\nklub maminek - středa 9-11 h, pastorační centrum\nRožnov pod Radhoštěm\n\nČERVEN\nčlenská schůze spolku CPR\nbiblické tance VI. (14. 6.)\nklub pro holky (7-13 let), (12. 6.)\nmodlitby otců (21. 6.)\nEKUŠPACÍR Č. 3 - nedělní procházka (20. 6.)\n\nČERVENEC\nSRPEN\npříměstský tábor pro děti (přihlašování\núnor/březen)\n\nZÁŘÍ\nbiblické tance VII. (13. 9.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (20. 9.)\nEKUŠPACÍR Č. 4 - nedělní procházka (19. 9.)\nvíkend pro matku a syna (24.-26. 9.)\nKURZ PŘÍPRAVY NA MANŽELSTVÍ\n(2. 9., 9. 9., 16. 9., 23. 9.)\n\nŘÍJEN\nbiblické tance VIII. (18. 10.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (25. 10.)\nmanželské setkání s přednáškou a večeří I.\nDĚKÁNNÍ POUŤ RODIN OLOMOUC (9. 10.)\nDUŠIČKOVÉ TVOŘENÍ - aranžování na hroby\n(27. 10.)\n\nLISTOPAD\nbiblické tance IX. (8. 11.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (22. 11.)\nmanželské setkání s přednáškou a večeří II.\nEKUŠPACÍR Č. 5 - nedělní procházka (14. 11.)\n\nPROSINEC\nbiblické tance X. (6. 12.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (20. 12.)\nADVENTNÍ DUCHOVNÍ OBNOVA PRO ŽENY\nADVENTNÍ PEČENÍ PERNÍČKŮ\n\nPozn.: klub pro holky (7-13 let) probírá pouze v průběhu roku\ncprvalasskemezirici@ado.cz\n605 552 78, 733 741 636\nwww.valmez.dcpr.cz"
+ },
  "ocr-26af5d9052": {
   "at": "2026-11-20T13:22:35.228Z",
   "text": "PRO VŠECHNY, KTEŘÍ SI PROŠLI ROZVODEM ČI ROZPADEM PARTNERSKÉHO VZTAHU\nVYKROČIT\nSpolečenství\nHledáš společenství po rozpadu manželství či partnerství? Nemusíš na to být sám."
@@ -16008,5 +17132,9 @@
  "ocr-eda45c5eb7": {
   "at": "2026-11-29T02:30:15.783Z",
   "text": "ŘÍMSKOKATOLICKÁ FARNOST\nVALAŠSKÉ MEZÍŘÍČÍ\nVAS SRDEČNĚ ZVE NA\nFARNÍ PLES\n16. LEDNA 2027\nOD 19:30\nKD HRACHOVEC\n400 KČ PRO 1 OSOBU\n300 KČ STUDENTI SŠ A VŠ\nDO 25 LET\nV CENĚ JE ZAHRNUTO:\n• PŘÍPITEK\n• VEČEŘE\n• SLOSOVATELNÝ LÍSTEK DO TOMBOLY\nPŘEDPRODEJ VSTUPENEK:\nV NEDĚLI 6.12.2026\npo mši sv. v 8:00 a 9:30 na faře.\nProdej vstupenek 13.12. a 20.12.\npo mši sv. v 8:00 a 9:30 na faře.\nKontakt: Mária Pancisynová 775 115 894\nTANEČNÍ SOUTĚŽ\nO FARNÍ STŘEVÍČEK\nO HUDEBNÍ DOPROVOD SE POSTÁRA\nKAPELA CELEBRO\n„Ať se radují a veselí v tobě všichni, kdo tě hledají.“\n(Žalm 40,17)\nOFICIÁLNÍ WEB KAPELY ZDE:"
+ },
+ "ocr-fce88a1c47": {
+  "at": "2026-12-01T02:30:09.275Z",
+  "text": "Společenství živého růžence\nprosinec 2026\n1. skupina\n2. skupina\nRadostný růženec\nkterého jsi z Ducha Svatého počala\ns kterým jsi Alžbětu navštívila\nkterého jsi v Betlémě porodila\nkterého jsi v chrámě obětovala\nkterého jsi v chrámě nalezla\nKrůpová J.\nPospěchová Š.\nHajdová L.\nMaleňáková S.\nMaleňák M.\nPlandorová B.\nKutálek F.\nEremiášová J.\nKrůpa J.\nTkáčová T.\nRůženec světla\nkterý byl pokřtěn v Jordánu\nkterý zjevil v Káně svou božskou moc\nkterý hlásal Boží království a vyzýval k pokání\nkterý na hoře Proměnění zjevil svou slávu\nkterý ustanovil Eucharistii\nFajtová L.\nMikulenková A.\nSadílková V.\nBorovičková B.\nPavlica Č.\nLegnavský J.\nMachová Z.\nReková M.\nChládková A.\nKoleček M.\nBolestný růženec\nkterý se pro nás krví potil\nkterý byl pro nás bičován\nkterý byl pro nás trním korunován\nkterý pro nás nesl těžký kříž\nkterý byl pro nás ukřižován\nZátopková V.\nKolečková Jan.\nHošťálková A.\nJakešová V.\nPavlicová I.\nZátopek J.\nFilustková B.\nBorovička M.\nMachová B.\nHrubá I.\nSlavný růženec\nkterý z mrtvých vstal\nkterý na nebe vstoupil\nkterý Ducha Svatého seslal\nkterý tě, Panno, do nebe vzal\nkterý tě v nebi korunoval\nPoláchová Z.\nKolečková Jar.\nZvoníčková V.\nVojkůvková M.\nPečenková V.\nTkáč V.\nTkáčová E.\nDobešová M.\nFilustková L.\nTkáčová M.\nKaždý člen se modlí v jednom měsíci denně jeden desátek živého růžence.\nObvyklý úvod a závěr se modlí jen první a poslední z pětice."
  }
 }
