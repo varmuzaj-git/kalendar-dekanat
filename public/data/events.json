@@ -4020,7 +4020,7 @@
    "allDay": false,
    "location": "fara Veselá",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Ve čtvrtek 17. prosince od 15:00 do 17:00 bude v kostele probíhat předvánoční svátost smíření.",
+   "description": "Předvánoční zpovídání v parafii Veselá vedené knězem Petrem Dujkou.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4133,7 +4133,7 @@
    "allDay": false,
    "location": "fara Zašová",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční zpovídání ve farnosti Zašová.",
+   "description": "Předvánoční zpovídání v parafii Zašová.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4279,7 +4279,7 @@
    "allDay": false,
    "location": "fara Zašová",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Koncert chorálu Zašovského chrámového sboru.",
+   "description": "Koncert farního sboru v Zašově během vánočních svátků.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4287,8 +4287,8 @@
    ],
    "tags": [
     "koncert",
-    "vánoční",
-    "sbor"
+    "hudba",
+    "vánoce"
    ]
   },
   {
@@ -4305,35 +4305,6 @@
    "recurring": false,
    "categories": [],
    "tags": [
-    "Vánoce"
-   ]
-  },
-  {
-   "organizers": [
-    "zasova"
-   ],
-   "id": "zasova-59c5d1123f",
-   "source": "zasova",
-   "sources": [
-    "zasova"
-   ],
-   "title": "Vánoční hra dětí",
-   "start": "2026-12-26T11:30",
-   "end": "2026-12-26T13:30",
-   "allDay": false,
-   "location": "fara Zašová",
-   "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Vánoční hra dětí během svátku Sv. Štěpána.",
-   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
-   "recurring": false,
-   "categories": [
-    "kultura",
-    "deti"
-   ],
-   "tags": [
-    "hra",
-    "vánoční",
-    "děti",
     "Vánoce"
    ]
   },
@@ -4411,6 +4382,31 @@
    "organizers": [
     "cpr"
    ],
+   "id": "zasova-2dd04b74ca",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Klub pro holky (7‑13 let) – leden",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/akce-centra-pro-rodinu-na-rok-2027-28359",
+   "description": "Klubové setkání pro dívky ve věku 7‑13 let.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796053927_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "deti"
+   ],
+   "tags": [
+    "klub",
+    "holky"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
    "id": "cpr-5125864c74",
    "source": "cpr",
    "sources": [
@@ -4433,6 +4429,31 @@
     "klub",
     "holky",
     "talenty"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
+   "id": "zasova-286412b21f",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Keramika – rodičů/prarodičů s dětmi",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/akce-centra-pro-rodinu-na-rok-2027-28359",
+   "description": "Workshop tvorby keramiky pro rodiče a prarodiče s dětmi.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796053927_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "keramika",
+    "rodina"
    ]
   },
   {
@@ -4494,6 +4515,84 @@
    "organizers": [
     "cpr"
    ],
+   "id": "zasova-f5b8109ce0",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Biblické tance I",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/akce-centra-pro-rodinu-na-rok-2027-28359",
+   "description": "Biblické tance – první setkání v lednu.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796053927_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "vzdelavani"
+   ],
+   "tags": [
+    "tance",
+    "biblické"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
+   "id": "zasova-074c9dffcf",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Modlitby otců – leden",
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/akce-centra-pro-rodinu-na-rok-2027-28359",
+   "description": "Společná modlitba otců.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796053927_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "duchovni",
+    "rodina"
+   ],
+   "tags": [
+    "modlitby",
+    "otců"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
+   "id": "zasova-a19794d7bb",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Kurz přípravy na manželství – 2. únor",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/akce-centra-pro-rodinu-na-rok-2027-28359",
+   "description": "První setkání kurzu přípravy na manželství.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796053927_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani",
+    "rodina"
+   ],
+   "tags": [
+    "manželství",
+    "kurz"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
    "id": "choryne-88f5e016dd",
    "source": "choryne",
    "sources": [
@@ -4545,6 +4644,57 @@
     "mládež",
     "spolčo",
     "pátek"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
+   "id": "zasova-29db77a3ad",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Biblické tance II",
+   "start": "2027-02-08",
+   "end": "2027-02-08",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/akce-centra-pro-rodinu-na-rok-2027-28359",
+   "description": "Druhé setkání biblických tanců.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796053927_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "vzdelavani"
+   ],
+   "tags": [
+    "tance",
+    "biblické"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
+   "id": "zasova-a7b7de9301",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Keramika – rodičů/prarodičů s dětmi – únor",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/akce-centra-pro-rodinu-na-rok-2027-28359",
+   "description": "Další workshop keramiky pro rodiny.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796053927_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "keramika",
+    "rodina"
    ]
   },
   {
@@ -4631,6 +4781,32 @@
     "mládež",
     "spolčo",
     "pátek"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
+   "id": "zasova-54a5942703",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Modlitby otců – únor",
+   "start": "2027-02-22",
+   "end": "2027-02-22",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/akce-centra-pro-rodinu-na-rok-2027-28359",
+   "description": "Společná modlitba otců v únoru.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796053927_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "duchovni",
+    "rodina"
+   ],
+   "tags": [
+    "modlitby",
+    "otců"
    ]
   },
   {

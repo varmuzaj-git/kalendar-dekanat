@@ -6587,6 +6587,211 @@
    }
   ]
  },
+ "ex-523626728f": {
+  "at": "2026-12-02T02:30:22.692Z",
+  "events": [
+   {
+    "title": "Biblické tance I",
+    "date": "2027-01-18",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance – první setkání v lednu.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "tance",
+     "biblické"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "biblické tance I. (18. 1.)"
+   },
+   {
+    "title": "Keramika – rodičů/prarodičů s dětmi",
+    "date": "2027-01-12",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Workshop tvorby keramiky pro rodiče a prarodiče s dětmi.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "keramika",
+     "rodina"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "tvoření KERAMIKA - rodičů/prarodičů s dětmi (12. 1.)"
+   },
+   {
+    "title": "Klub pro holky (7‑13 let) – leden",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Klubové setkání pro dívky ve věku 7‑13 let.",
+    "categories": [
+     "deti"
+    ],
+    "tags": [
+     "klub",
+     "holky"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "klub pro holky (7-13 let), (9. 1.)"
+   },
+   {
+    "title": "Modlitby otců – leden",
+    "date": "2027-01-25",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Společná modlitba otců.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "modlitby",
+     "otců"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "modlitby otců (25. 1.)"
+   },
+   {
+    "title": "Biblické tance II",
+    "date": "2027-02-08",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Druhé setkání biblických tanců.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "tance",
+     "biblické"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "biblické tance II. (8. 2.)"
+   },
+   {
+    "title": "Keramika – rodičů/prarodičů s dětmi – únor",
+    "date": "2027-02-09",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Další workshop keramiky pro rodiny.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "keramika",
+     "rodina"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "tvoření KERAMIKA - rodičů/prarodičů s dětmi (9. 2.)"
+   },
+   {
+    "title": "Modlitby otců – únor",
+    "date": "2027-02-22",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Společná modlitba otců v únoru.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "modlitby",
+     "otců"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "modlitby otců (22. 2.)"
+   },
+   {
+    "title": "Kurz přípravy na manželství – 2. únor",
+    "date": "2027-02-02",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "První setkání kurzu přípravy na manželství.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "manželství",
+     "kurz"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "KURZ PŘÍPRAVY NA MANŽELSTVÍ (2. 2.)"
+   },
+   {
+    "title": "Kurz přípravy na manželství – 9. únor",
+    "date": "2027-02-09",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Druhé setkání kurzu přípravy na manželství.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "manželství",
+     "kurz"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "KURZ PŘÍPRAVY NA MANŽELSTVÍ (9. 2.)"
+   },
+   {
+    "title": "Kurz přípravy na manželství – 16. únor",
+    "date": "2027-02-16",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Třetí setkání kurzu přípravy na manželství.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "manželství",
+     "kurz"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "KURZ PŘÍPRAVY NA MANŽELSTVÍ (16. 2.)"
+   }
+  ]
+ },
  "ex-52d71d35c1": {
   "at": "2026-11-17T10:43:00.086Z",
   "events": [
@@ -10252,6 +10457,10 @@
    }
   ]
  },
+ "ex-92292ffc82": {
+  "at": "2026-12-02T02:30:23.862Z",
+  "events": []
+ },
  "ex-946813ccbd": {
   "at": "2026-11-28T02:30:42.959Z",
   "events": [
@@ -13625,6 +13834,94 @@
  "ex-cea51f626d": {
   "at": "2026-11-22T08:00:05.589Z",
   "events": []
+ },
+ "ex-d0e4186c94": {
+  "at": "2026-12-02T02:30:32.019Z",
+  "events": [
+   {
+    "title": "Koncert Zašovského chrámového sboru",
+    "date": "2026-12-25",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "fara Zašová",
+    "organizer": "farnost Zašová",
+    "summary": "Koncert farního sboru v Zašově během vánočních svátků.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "hudba",
+     "vánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová - 15:00 hod. koncert Zašovského chrámového sboru"
+   },
+   {
+    "title": "Vánoční hra dětí",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "11:30",
+    "endTime": null,
+    "location": "fara Zašová",
+    "organizer": "farnost Zašová",
+    "summary": "Dětská vánoční hra v rámci vánočního programu v Zašově.",
+    "categories": [
+     "deti",
+     "kultura"
+    ],
+    "tags": [
+     "hra",
+     "vánoce",
+     "děti"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová - 10:30 hod. (11.30 vánoční hra dětí)"
+   },
+   {
+    "title": "Předvánoční zpovídání",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:30",
+    "endTime": "17:00",
+    "location": "fara Veselá",
+    "organizer": "farnost Veselá",
+    "summary": "Předvánoční zpovídání v parafii Veselá vedené knězem Petrem Dujkou.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpovídání",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Veselá: čtvrtek 17.12. od 15:30 do 17:00 hod. (P. Petr Dujka)"
+   },
+   {
+    "title": "Předvánoční zpovídání",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "13:00",
+    "endTime": "14:30",
+    "location": "fara Zašová",
+    "organizer": "farnost Zašová",
+    "summary": "Předvánoční zpovídání v parafii Zašová.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpovídání",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová: sobota 19.12. od 13:00 do 14:30 hod."
+   }
+  ]
  },
  "ex-d21766fecc": {
   "at": "2026-11-24T02:31:18.948Z",
