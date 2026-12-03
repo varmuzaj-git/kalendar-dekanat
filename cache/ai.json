@@ -398,6 +398,12 @@
    "kultura"
   ]
  },
+ "cl-3c1cdb946c": {
+  "keep": true,
+  "categories": [
+   "charita"
+  ]
+ },
  "cl-3ea8bfc2fb": {
   "keep": false,
   "categories": []
@@ -920,6 +926,13 @@
  "cl-8e2e0bb201": {
   "keep": false,
   "categories": []
+ },
+ "cl-8e2f1a7405": {
+  "keep": true,
+  "categories": [
+   "kultura",
+   "deti"
+  ]
  },
  "cl-8e3d3c67df": {
   "keep": true,
@@ -1837,6 +1850,7 @@
    "duchovni"
   ]
  },
+ "dup-0270bed49a": false,
  "dup-08ca8df259": false,
  "dup-0c42a5b38e": false,
  "dup-15034f2087": false,
@@ -9656,6 +9670,116 @@
   "at": "2026-11-17T10:32:26.811Z",
   "events": []
  },
+ "ex-7fc3c71fda": {
+  "at": "2026-12-03T02:30:12.274Z",
+  "events": [
+   {
+    "title": "Koncert Moravské veselky",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "fara Kelč",
+    "organizer": "fara Kelč",
+    "summary": "Koncert Moravské veselky v rámci vánočního pořadu bohoslužeb ve farnosti Kelč.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoce",
+     "kelč"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "NEDĚLE 20.12. 17:00 SKALIČKA SOKOLOVNA KONCERT MORAVSKÉ VESELKY"
+   },
+   {
+    "title": "Živý betlém",
+    "date": "2026-12-24",
+    "endDate": null,
+    "time": "12:00",
+    "endTime": null,
+    "location": "náměstí Kelč",
+    "organizer": "fara Kelč",
+    "summary": "Živý betlém na náměstí v Kelči během Štědrého dne.",
+    "categories": [
+     "kultura",
+     "pout"
+    ],
+    "tags": [
+     "betlém",
+     "vánoce",
+     "kelč"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "ČTVRTEK 24.12. 12:00 ŽIVÝ BETLÉM - NÁMĚSTÍ KELČ"
+   },
+   {
+    "title": "Štěpánský koncert",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "fara Kelč",
+    "organizer": "fara Kelč",
+    "summary": "Štěpánský koncert v Kelči, součást vánočního programu.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "svatý štěpán",
+     "kelč"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "SOBOTA 26.12. 15:00 KELČ - ŠTĚPÁNSKÝ KONCERT SCHOLY A SCHOLICKÝ"
+   },
+   {
+    "title": "Koncert Regruti Kelč",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "kostel sv. Zámrsky, Kelč",
+    "organizer": "fara Kelč",
+    "summary": "Koncert Regruti v kostele sv. Zámrsky v Kelči.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "kelč"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "NEDĚLE 27.12. 17:00 KELČ KOSTEL KONCERT REGRUTI KELČ"
+   },
+   {
+    "title": "Vánoční koncert v Kladerubech",
+    "date": "2026-12-28",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "fara Kladeruby",
+    "organizer": "fara Kladeruby",
+    "summary": "Vánoční koncert v Kladerubech, součást vánočního programu farnosti.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoce",
+     "kladeruby"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "PONEDĚLÍ 28.12. 17:00 KLADERUBY - VÁNOČNÍ KONCERT"
+   }
+  ]
+ },
  "ex-80398cbc53": {
   "at": "2026-11-25T02:32:22.484Z",
   "events": [
@@ -14485,6 +14609,113 @@
    }
   ]
  },
+ "ex-d450c5bf53": {
+  "at": "2026-12-03T02:30:49.215Z",
+  "events": [
+   {
+    "title": "Biblická přednáška Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "Biblická přednáška P. Bedřicha Horáka",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "prednaska",
+     "biblická"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11. 12. v 18:45 hodin."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": "farnost Hutisko",
+    "summary": "Divadelní představení Navštívení v provedení Nahého divadla",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "navštívení"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Můžete ho vidět v provedení Nahého divadla v pastoračním centru v Rožnově v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": "farnost Hutisko",
+    "summary": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti",
+    "categories": [
+     "charita",
+     "kultura"
+    ],
+    "tags": [
+     "beneficni",
+     "vecer"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Těšíme se na společné setkání 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Adventní ekumenické modlitební setkání",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "modlitebna Českobratrské církve, Velká Lhota",
+    "organizer": null,
+    "summary": "Adventní ekumenické modlitební setkání",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "advent",
+     "ekumenické",
+     "modlitba"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Adventní ekumenické modlitební setkání se bude konat v modlitebně Českobratrské církve na Velké Lhotě ve čtvrtek 3. prosince v 18:00 hodin."
+   },
+   {
+    "title": "Večer chval",
+    "date": "2026-11-20",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Rožnov",
+    "organizer": null,
+    "summary": "Večer chval v Rožnově, začíná po mši svaté v 18:00",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "vecher",
+     "chvaly"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "V pátek 20. listopadu se uskuteční v Rožnově Večer chval. Začínat se bude již mší svatou v 18:00 hodin."
+   }
+  ]
+ },
  "ex-d461215861": {
   "at": "2026-11-18T02:42:19.410Z",
   "events": []
@@ -17205,6 +17436,10 @@
  "ocr-1b5d81b8c4": {
   "at": "2026-12-01T02:30:23.577Z",
   "text": "CENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ Z.S."
+ },
+ "ocr-20e48b8aef": {
+  "at": "2026-12-03T02:30:04.622Z",
+  "text": "Charita\nValašské Meziříčí\nROŽNOV POD RADHOŠTĚM\n8. - 9. 1. 2027\nTŘÍKRÁLOVÁ\nSBÍRKA\n1.-14. ledna 2027\nkaždá koruna\npomáhá\nTŘÍKRÁLOVÁ\nSBÍRKA"
  },
  "ocr-2598ddef99": {
   "at": "2026-12-01T02:30:39.700Z",

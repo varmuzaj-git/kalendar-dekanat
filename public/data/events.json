@@ -3913,8 +3913,7 @@
     "tolstoj",
     "divadlo",
     "Vánoce",
-    "navštívení",
-    "rožnov"
+    "navštívení"
    ],
    "altTitles": [
     "Divadelní představení Navštívení"
@@ -4064,6 +4063,29 @@
   },
   {
    "organizers": [
+    "vidce"
+   ],
+   "id": "vidce-eb55876c30",
+   "source": "vidce",
+   "sources": [
+    "vidce"
+   ],
+   "title": "Dětský soubor Valašenka a CM Iskra",
+   "start": "2026-12-18T17:00",
+   "end": "2026-12-18T19:00",
+   "allDay": false,
+   "location": "kostel sv. Cyrila a Metoděje Vidče",
+   "url": "https://www.farnostvidce.cz/udalosti/detsky-soubor-valasenka-a-cm-iskra/",
+   "image": "https://www.farnostvidce.cz/content/uploads/2026/12/v_cas_radosti-718x1024.jpg",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "deti"
+   ],
+   "tags": []
+  },
+  {
+   "organizers": [
     "choryne"
    ],
    "id": "choryne-1e13994ecb",
@@ -4147,35 +4169,6 @@
   },
   {
    "organizers": [
-    "kelc"
-   ],
-   "id": "kelc-0e8c6c60a0",
-   "source": "kelc",
-   "sources": [
-    "kelc"
-   ],
-   "title": "Svátost smíření",
-   "start": "2026-12-19T13:00",
-   "end": "2026-12-19T15:00",
-   "allDay": false,
-   "location": "farní kostel, Kelč",
-   "url": "https://farnostkelc.cz/blog_clanek/predvanocni-zpovidani-28163",
-   "description": "Předvánoční zpovědní setkání ve farním kostele v Kelči. Účastníci se mohou smířit s Bohem.",
-   "image": "https://o1.agendafarnosti.cz/farnostkelc.cz/img/blog/1808_1795167883_848x477.png",
-   "recurring": false,
-   "categories": [
-    "duchovni",
-    "zpoved"
-   ],
-   "tags": [
-    "předvánoční",
-    "zpověď",
-    "kelč",
-    "Vánoce"
-   ]
-  },
-  {
-   "organizers": [
     "choryne"
    ],
    "id": "rucne-afae4e64b1",
@@ -4209,18 +4202,18 @@
    "organizers": [
     "kelc"
    ],
-   "id": "kelc-19c8099d6a",
+   "id": "kelc-cb535cf097",
    "source": "kelc",
    "sources": [
     "kelc"
    ],
-   "title": "Koncert Moravské veselky – Skalička Sokolovna",
+   "title": "Koncert Moravské veselky",
    "start": "2026-12-20T17:00",
    "end": "2026-12-20T19:00",
    "allDay": false,
-   "location": "Skalička Sokolovna, Kelč",
+   "location": "fara Kelč",
    "url": "https://farnostkelc.cz/blog_clanek/vanocni-porad-bohosluzeb-2026-28161",
-   "description": "V neděli 20. 12. 2026 od 17:00 se ve Skaličce Sokolovně uskuteční koncert Moravské veselky.",
+   "description": "Koncert Moravské veselky v rámci vánočního pořadu bohoslužeb ve farnosti Kelč.",
    "image": "https://o1.agendafarnosti.cz/farnostkelc.cz/img/blog/1808_1795167829_848x477.jpeg",
    "recurring": false,
    "categories": [
@@ -4228,8 +4221,8 @@
    ],
    "tags": [
     "koncert",
-    "vánoce",
-    "skalička"
+    "kelč",
+    "vánoce"
    ]
   },
   {
@@ -4309,33 +4302,6 @@
    ]
   },
   {
-   "organizers": [
-    "kelc"
-   ],
-   "id": "kelc-cb73838135",
-   "source": "kelc",
-   "sources": [
-    "kelc"
-   ],
-   "title": "Putování po Kapličkách",
-   "start": "2026-12-28T8:00",
-   "end": "2026-12-28T10:00",
-   "allDay": false,
-   "location": "Kapličky, Kelč",
-   "url": "https://farnostkelc.cz/blog_clanek/vanocni-porad-bohosluzeb-2026-28161",
-   "description": "Po ranní mši v 8:00 v Kelči následuje putování po Kapličkách, otevřené všem věřícím.",
-   "image": "https://o1.agendafarnosti.cz/farnostkelc.cz/img/blog/1808_1795167829_848x477.jpeg",
-   "recurring": false,
-   "categories": [
-    "pout"
-   ],
-   "tags": [
-    "pout",
-    "kapličky",
-    "kelč"
-   ]
-  },
-  {
    "organizers": [],
    "id": "svatky-0086ca8b10",
    "source": "svatky",
@@ -4376,6 +4342,55 @@
     "mládež",
     "spolčo",
     "pátek"
+   ]
+  },
+  {
+   "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-dbcd5e9295",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "Tříkrálová sbírka v Rožnově pod Radhoštěm",
+   "start": "2027-01-08T14:00",
+   "end": "2027-01-09T22:00",
+   "allDay": false,
+   "location": "Rožnov pod Radhoštěm",
+   "url": "https://www.farnostroznov.cz/oznameni/trikralova-sbirka-v-roznove-pod-radhostem-11167",
+   "description": "Charita\nValašské Meziříčí\nROŽNOV POD RADHOŠTĚM\n8. - 9. 1. 2027\nTŘÍKRÁLOVÁ\nSBÍRKA\n1.-14. ledna 2027\nkaždá koruna\npomáhá\nTŘÍKRÁLOVÁ\nSBÍRKA",
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/akce/954_1796246046.jpg",
+   "recurring": false,
+   "categories": [
+    "charita"
+   ],
+   "tags": []
+  },
+  {
+   "organizers": [
+    "hutisko"
+   ],
+   "id": "hutisko-1ffbf5cefd",
+   "source": "hutisko",
+   "sources": [
+    "hutisko"
+   ],
+   "title": "Benefiční večer štědrosti",
+   "start": "2027-01-08T19:30",
+   "end": "2027-01-08T21:30",
+   "allDay": false,
+   "location": "Kongresové centrum, Zlín",
+   "url": "https://www.farnosthutisko.cz/aktuality/",
+   "description": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti",
+   "recurring": false,
+   "categories": [
+    "charita",
+    "kultura"
+   ],
+   "tags": [
+    "beneficni",
+    "vecer"
    ]
   },
   {
