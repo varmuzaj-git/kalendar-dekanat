@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-03T02:30:56.298Z",
+ "generatedAt": "2026-12-03T08:05:03.840Z",
  "sources": [
   {
    "id": "rucne",
    "ok": true,
    "error": null,
-   "count": 49,
+   "count": 50,
    "excluded": 0,
-   "lastSuccess": "2026-12-03T02:30:03.576Z"
+   "lastSuccess": "2026-12-03T08:05:03.812Z"
   },
   {
    "id": "roznov",
