@@ -274,24 +274,6 @@
  ],
  "events": [
   {
-   "organizers": [],
-   "id": "rucne-a946d82f62",
-   "source": "rucne",
-   "sources": [
-    "rucne"
-   ],
-   "title": "Přednáška Piero Coda – Třetí fáze synodálního procesu",
-   "start": "2025-12-03T10:00",
-   "end": "2025-12-03T12:00",
-   "allDay": false,
-   "description": "Dne 3.12. bude na pozvání Rady pro synodalitu při ČBK na CMTF UP přednáška a diskuze s Mons. Piero Coda. Jedná se o jednoho z nejvýznamnějších současných katolických teologů, jenž je v současnosti Generálním sekretářem Mezinárodní teologické komise (MTK). Přednáška je otevřená veřejnosti a bude tlumočena, je možné se zúčastnit také online formou.",
-   "recurring": false,
-   "categories": [
-    "vzdelavani"
-   ],
-   "tags": []
-  },
-  {
    "organizers": [
     "roznov"
    ],
