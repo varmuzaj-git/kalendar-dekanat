@@ -3919,7 +3919,8 @@
     "tolstoj",
     "divadlo",
     "Vánoce",
-    "navštívení"
+    "navštívení",
+    "rožnov"
    ],
    "altTitles": [
     "Divadelní představení Navštívení"
@@ -4372,32 +4373,6 @@
     "charita"
    ],
    "tags": []
-  },
-  {
-   "organizers": [
-    "hutisko"
-   ],
-   "id": "hutisko-1ffbf5cefd",
-   "source": "hutisko",
-   "sources": [
-    "hutisko"
-   ],
-   "title": "Benefiční večer štědrosti",
-   "start": "2027-01-08T19:30",
-   "end": "2027-01-08T21:30",
-   "allDay": false,
-   "location": "Kongresové centrum, Zlín",
-   "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti",
-   "recurring": false,
-   "categories": [
-    "charita",
-    "kultura"
-   ],
-   "tags": [
-    "beneficni",
-    "vecer"
-   ]
   },
   {
    "organizers": [

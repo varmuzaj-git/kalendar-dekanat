@@ -7140,6 +7140,95 @@
    }
   ]
  },
+ "ex-562ad958ca": {
+  "at": "2026-12-04T02:30:44.022Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "Biblická přednáška P. Bedřicha Horáka, konaná v pátek 11. prosince v 18:45.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "biblická",
+     "hutisko"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11. 12. v 18:45 hodin."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": "farnost Hutisko",
+    "summary": "Divadelní představení Navštívení v provedení Nahého divadla v pastoračním centru v Rožnově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "navštívení",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Můžete ho vidět v provedení Nahého divadla v pastoračním centru v Rožnově v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": "farnost Hutisko",
+    "summary": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti, koná se 8. ledna 2027 v Kongresovém centru ve Zlíně.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "benefice",
+     "štědrosti",
+     "zlin"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Večerem vás provedou tři hudební tělesa ... 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Adventní ekumenické modlitební setkání",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "modlitebna Českobratrské církve, Velká Lhota",
+    "organizer": null,
+    "summary": "Adventní ekumenické modlitební setkání v modlitebně Českobratrské církve na Velké Lhotě.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "ekumenické",
+     "modlitba",
+     "advent"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Adventní ekumenické modlitební setkání se bude konat v modlitebně Českobratrské církve na Velké Lhotě ve čtvrtek 3. prosince v 18:00 hodin."
+   }
+  ]
+ },
  "ex-5645c65aaf": {
   "at": "2026-11-21T02:33:07.598Z",
   "events": [
