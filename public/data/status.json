@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T02:31:02.550Z",
+ "generatedAt": "2026-12-04T23:05:03.939Z",
  "sources": [
   {
    "id": "rucne",
@@ -7,7 +7,7 @@
    "error": null,
    "count": 50,
    "excluded": 0,
-   "lastSuccess": "2026-12-04T02:30:03.263Z"
+   "lastSuccess": "2026-12-04T23:05:03.913Z"
   },
   {
    "id": "roznov",

@@ -275,28 +275,6 @@
  "events": [
   {
    "organizers": [
-    "roznov"
-   ],
-   "id": "rucne-1486a39ca2",
-   "source": "rucne",
-   "sources": [
-    "rucne"
-   ],
-   "title": "Adventní ekumenické setkání (Rožnov)",
-   "start": "2025-12-04T18:00",
-   "end": "2025-12-04T19:30",
-   "allDay": false,
-   "location": "Kostel Všech svatých (Rožnov)",
-   "recurring": false,
-   "categories": [
-    "duchovni"
-   ],
-   "tags": [
-    "advent"
-   ]
-  },
-  {
-   "organizers": [
     "vidce"
    ],
    "id": "vidce-389d49d58a",
