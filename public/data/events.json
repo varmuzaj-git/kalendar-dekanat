@@ -3871,14 +3871,12 @@
   },
   {
    "organizers": [
-    "roznov",
-    "hutisko"
+    "roznov"
    ],
    "id": "roznov-bf42479bd4",
    "source": "roznov",
    "sources": [
-    "roznov",
-    "hutisko"
+    "roznov"
    ],
    "title": "Navštívení – vánoční hra",
    "start": "2026-12-12T16:30",
@@ -3896,12 +3894,7 @@
     "vánoční hra",
     "tolstoj",
     "divadlo",
-    "Vánoce",
-    "navštívení",
-    "nahé divadlo"
-   ],
-   "altTitles": [
-    "Divadelní představení Navštívení"
+    "Vánoce"
    ]
   },
   {
@@ -4351,33 +4344,6 @@
     "charita"
    ],
    "tags": []
-  },
-  {
-   "organizers": [
-    "hutisko"
-   ],
-   "id": "hutisko-1ffbf5cefd",
-   "source": "hutisko",
-   "sources": [
-    "hutisko"
-   ],
-   "title": "Benefiční večer štědrosti",
-   "start": "2027-01-08T19:30",
-   "end": "2027-01-08T21:30",
-   "allDay": false,
-   "location": "Kongresové centrum, Zlín",
-   "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Benefiční akce pod názvem Arcidiecézní večer štědrosti, součást jubilea roku vděčnosti. Koná se 8. 1. 2027 v 19:30 v Kongresovém centru ve Zlíně.",
-   "recurring": false,
-   "categories": [
-    "charita",
-    "kultura"
-   ],
-   "tags": [
-    "benefice",
-    "štědrosti",
-    "zlin"
-   ]
   },
   {
    "organizers": [
