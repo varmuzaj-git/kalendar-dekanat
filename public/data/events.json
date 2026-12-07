@@ -275,27 +275,6 @@
  "events": [
   {
    "organizers": [
-    "vidce"
-   ],
-   "id": "vidce-389d49d58a",
-   "source": "vidce",
-   "sources": [
-    "vidce"
-   ],
-   "title": "Mikulášská nadílka",
-   "start": "2025-12-07T10:30",
-   "end": "2025-12-07T11:00",
-   "allDay": false,
-   "url": "https://www.farnostvidce.cz/udalosti/mikulasska-nadilka/",
-   "description": "Mikulášská nadílka po mši sv.",
-   "recurring": false,
-   "categories": [
-    "charita"
-   ],
-   "tags": []
-  },
-  {
-   "organizers": [
     "zubri"
    ],
    "id": "zubri-156aa1c8ff",
