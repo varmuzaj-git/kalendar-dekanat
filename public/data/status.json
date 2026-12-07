@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T02:30:51.381Z",
+ "generatedAt": "2026-12-07T02:49:56.366Z",
  "sources": [
   {
    "id": "rucne",
@@ -7,15 +7,15 @@
    "error": null,
    "count": 50,
    "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:04.115Z"
+   "lastSuccess": "2026-12-07T02:30:03.227Z"
   },
   {
    "id": "roznov",
-   "ok": true,
-   "error": null,
-   "count": 18,
-   "excluded": 4,
-   "lastSuccess": "2026-12-06T02:30:06.858Z"
+   "ok": false,
+   "error": "oznámení: https://www.farnostroznov.cz/oznameni/trikralova-sbirka-v-roznove-pod-radhostem-11167: The operation was aborted due to timeout; články: https://www.farnostroznov.cz/blog_clanek/druhy-adventni-koncert-v-kostele-28638: The operation was aborted due to timeout",
+   "count": 25,
+   "lastSuccess": "2026-12-06T02:30:06.858Z",
+   "failingSince": "2026-12-07T02:34:21.859Z"
   },
   {
    "id": "valmez",
@@ -23,7 +23,7 @@
    "error": null,
    "count": 2,
    "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:07.537Z"
+   "lastSuccess": "2026-12-07T02:39:13.328Z"
   },
   {
    "id": "kelc",
@@ -31,15 +31,15 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:08.056Z"
+   "lastSuccess": "2026-12-07T02:40:45.817Z"
   },
   {
    "id": "zasova",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "kalendář: https://www.zasova.net/rss_kalendar.php: The operation was aborted due to timeout; články: https://www.zasova.net/blog: The operation was aborted due to timeout",
    "count": 11,
-   "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:08.889Z"
+   "lastSuccess": "2026-12-06T02:30:08.889Z",
+   "failingSince": "2026-12-07T02:45:03.590Z"
   },
   {
    "id": "loucka",
@@ -47,15 +47,15 @@
    "error": null,
    "count": 0,
    "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:09.135Z"
+   "lastSuccess": "2026-12-07T02:48:17.318Z"
   },
   {
    "id": "zubri",
    "ok": true,
    "error": null,
-   "count": 26,
+   "count": 27,
    "excluded": 3,
-   "lastSuccess": "2026-12-06T02:30:30.216Z"
+   "lastSuccess": "2026-12-07T02:48:38.741Z"
   },
   {
    "id": "vidce",
@@ -63,7 +63,7 @@
    "error": null,
    "count": 7,
    "excluded": 1,
-   "lastSuccess": "2026-12-06T02:30:39.535Z"
+   "lastSuccess": "2026-12-07T02:48:46.590Z"
   },
   {
    "id": "vb",
@@ -71,23 +71,23 @@
    "error": null,
    "count": 13,
    "excluded": 29,
-   "lastSuccess": "2026-12-06T02:30:40.412Z"
+   "lastSuccess": "2026-12-07T02:48:47.243Z"
   },
   {
    "id": "hutisko",
    "ok": true,
    "error": null,
-   "count": 0,
+   "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:46.833Z"
+   "lastSuccess": "2026-12-07T02:48:59.358Z"
   },
   {
    "id": "dolnibecva",
    "ok": true,
    "error": null,
-   "count": 2,
+   "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:48.007Z"
+   "lastSuccess": "2026-12-07T02:49:03.189Z"
   },
   {
    "id": "choryne",
@@ -95,15 +95,15 @@
    "error": null,
    "count": 29,
    "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:49.172Z"
+   "lastSuccess": "2026-12-07T02:49:05.100Z"
   },
   {
    "id": "cpr",
    "ok": true,
    "error": null,
-   "count": 19,
+   "count": 18,
    "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:51.351Z"
+   "lastSuccess": "2026-12-07T02:49:32.738Z"
   },
   {
    "id": "svatky",
@@ -111,7 +111,7 @@
    "error": null,
    "count": 39,
    "excluded": 0,
-   "lastSuccess": "2026-12-06T02:30:51.353Z"
+   "lastSuccess": "2026-12-07T02:49:32.740Z"
   }
  ]
 }

@@ -520,6 +520,12 @@
   "keep": false,
   "categories": []
  },
+ "cl-4b889f5750": {
+  "keep": true,
+  "categories": [
+   "kultura"
+  ]
+ },
  "cl-4c35094317": {
   "keep": false,
   "categories": []
@@ -1858,6 +1864,7 @@
  "dup-231856046f": false,
  "dup-27830c6588": false,
  "dup-35cd5fe1fa": false,
+ "dup-369ef1f368": false,
  "dup-3b88dc5d23": true,
  "dup-46e81ccaba": false,
  "dup-647c945843": false,
@@ -1871,6 +1878,7 @@
  "dup-c16d48c843": false,
  "dup-c28c1d879c": false,
  "dup-c45e672e95": true,
+ "dup-ce6e6c6661": false,
  "dup-edee23b834": false,
  "dup-fbbe169703": false,
  "dup-fbdc86629b": false,
@@ -4495,6 +4503,36 @@
    }
   ]
  },
+ "ex-1e18799c42": {
+  "at": "2026-12-07T02:49:32.736Z",
+  "events": [
+   {
+    "title": "Setkání seniorů",
+    "date": "2026-12-01",
+    "endDate": null,
+    "time": "09:00",
+    "endTime": "11:00",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu",
+    "summary": "Setkání seniorů v rámci Centra pro rodinu, koná se každé čtvrtky od 9:00 do 11:00 v farní kostele ve Valašském Meziříčí.",
+    "categories": [
+     "seniori"
+    ],
+    "tags": [
+     "seniori",
+     "setkani",
+     "ctvrtek"
+    ],
+    "image": null,
+    "repeat": {
+     "weekday": "čt",
+     "nth": null,
+     "until": null
+    },
+    "quote": null
+   }
+  ]
+ },
  "ex-1e749008d7": {
   "at": "2026-11-26T09:48:21.528Z",
   "events": [
@@ -6404,6 +6442,97 @@
  "ex-4f84b2d64b": {
   "at": "2026-11-26T02:33:01.302Z",
   "events": []
+ },
+ "ex-4fa4e55a5e": {
+  "at": "2026-12-07T02:48:59.357Z",
+  "events": [
+   {
+    "title": "Biblická přednáška Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "Biblická přednáška P. Bedřicha Horáka po mši svaté, zaměřená na výklad Písma.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "biblická",
+     "horák"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11. 12. v 18:45 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": null,
+    "summary": "Benefiční večer s hudebními tělesy a hosty, součást zahájení Jubilejního roku vděčnosti.",
+    "categories": [
+     "charita",
+     "kultura"
+    ],
+    "tags": [
+     "benefice",
+     "hudba",
+     "zima"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Večerem vás provedou tři hudební tělesa ... 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": null,
+    "summary": "Divadelní představení inspirované povídkou Lva Tolstého v provedení Nahého divadla.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "tolstoj",
+     "navštívení"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Můžete ho vidět v provedení Nahého divadla v pastoračním centru v Rožnově v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Adventní ekumenické modlitební setkání",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "modlitebna Českobratrské církve, Velká Lhota",
+    "organizer": null,
+    "summary": "Ekumenické modlitební setkání během adventu v modlitebně Českobratrské církve.",
+    "categories": [
+     "duchovni",
+     "ostatni"
+    ],
+    "tags": [
+     "ekumenické",
+     "modlitba",
+     "advent"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Adventní ekumenické modlitební setkání se bude konat v modlitebně Českobratrské církve na Velké Lhotě ve čtvrtek 3. prosince v 18:00 hodin."
+   }
+  ]
  },
  "ex-5039cf9acd": {
   "at": "2026-11-21T02:31:19.022Z",
@@ -9645,6 +9774,33 @@
    }
   ]
  },
+ "ex-7beb2941e1": {
+  "at": "2026-12-07T02:49:03.188Z",
+  "events": [
+   {
+    "title": "Předvánoční svátost smíření",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "fara Dolní Bečva",
+    "organizer": "farnost Dolní Bečva",
+    "summary": "Předvánoční svátost smíření v kostele sv. Antonína Padua v Dolní Bečvě, 17.12.2026 od 15:00 do 17:00.",
+    "categories": [
+     "zpoved",
+     "duchovni"
+    ],
+    "tags": [
+     "předvánoční",
+     "smíření",
+     "confession"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V NAŠEM KOSTELE PROBĚHNE VE ČTVRTEK 17. PROSINCE OD 15 DO 17 HODIN."
+   }
+  ]
+ },
  "ex-7c38ffce8f": {
   "at": "2026-11-21T19:57:32.379Z",
   "events": [
@@ -10874,6 +11030,37 @@
     ],
     "image": null,
     "quote": "12. června 2027\nTÉMA: Ženy, které mění svět"
+   }
+  ]
+ },
+ "ex-969a7efafb": {
+  "at": "2026-12-07T02:49:27.455Z",
+  "events": [
+   {
+    "title": "Setkání dětí – klub maminek",
+    "date": "2026-12-01",
+    "endDate": null,
+    "time": "09:00",
+    "endTime": "11:00",
+    "location": "fara Valašské Meziříčí; pastorační centrum Rožnov p. Radohoštěm",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Setkání dětí a sdílení v Klubu maminek, koná se každou středu od 9:00 do 11:00 v farní kostele Valašské Meziříčí i v pastoračním centru Rožnov pod Radohoštěm.",
+    "categories": [
+     "deti",
+     "rodina"
+    ],
+    "tags": [
+     "klub maminek",
+     "setkání",
+     "děti"
+    ],
+    "image": null,
+    "repeat": {
+     "weekday": "st",
+     "nth": null,
+     "until": null
+    },
+    "quote": null
    }
   ]
  },
@@ -15915,6 +16102,10 @@
   "at": "2026-12-01T02:30:09.887Z",
   "events": []
  },
+ "ex-e723b6fb03": {
+  "at": "2026-12-07T02:32:39.841Z",
+  "events": []
+ },
  "ex-e9e265d512": {
   "at": "2026-11-17T10:42:56.976Z",
   "events": []
@@ -17699,6 +17890,10 @@
   "at": "2026-11-17T10:43:52.861Z",
   "text": "Spolufinancováno\nEvropskou unií\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nTRÉNINK PAMĚTI\nPODZIM/ZIMA 2026\n17. září\n8. října\n5. listopadu\n3. prosince\nlektorka: MONIKA SANTOVJÁKOVÁ\n• trénink paměti vždy od 9.30-11 h\n• fara Valašské Meziříčí, Královského 60/8\n• zábavnou formou trénink a koncentrace vašeho mozku\nPOČET OSOB OMEZENÝ\nZDARMA PRO SENIORY\nNUTNÉ PŘIHLÁŠENÍ\nCENTRUM PRO RODINU\nTEL. 605 552 728, 733 741 636\nwww.valmez.dcpr.cz\nNázev projektu: MASR OPZ+2.projekt\nReg.č.projektu: CZ.03.02.01/00/25_084/0006322"
  },
+ "ocr-3d253b3d2e": {
+  "at": "2026-12-07T02:49:28.431Z",
+  "text": "SDÍLENÍ\nTRÉNINK PAMĚTI\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nSETKÁVÁNÍ SENIORŮ\nKDE: FARA VALAŠSKÉ MEZIRÍČÍ\nKDY: KAŽDÝ ČTVRTEK 9 - 11 h\nVÝLETY\nPROMÍTÁNÍ FILMŮ\nMODLITBA\nwww.valmez.dcpr.cz\n733 741 636\n605 552 728"
+ },
  "ocr-3d2d0789c6": {
   "at": "2026-11-17T11:48:13.496Z",
   "text": "ZVEME TĚ KE SPOLEČNÉMU ČASU V BOŽÍ PŘÍTOMNOSTI. NENECH SVOU DUŠI SPÁT!\nProbud' se, má duše!\n„PROBUĎ SE, CITERO A HARFO, CHCI VZBUDIT JITŘENKU!“\n(ŽALM 58,9)\nJE ČAS PROCITNOUT.\nJE ČAS POZVEDNOUT SVŮJ HLAS.\nJE ČAS CHVÁLIT HOSPODINA CELÝM SRDCEM!\n20.11.2026\nMŠE SVATÁ V 17:30\nVEČER CHVAL V 18:30\nKOSTEL NANEBEVZETÍ PANNY MARIE\nVALAŠSKÉ MEZÍŘÍČÍ\nPŘIJĎ OTEVŘÍT SVE SRDCE, NECHAT SE NAPLNIT\nBOŽÍ PŘÍTOMNOSTÍ A SPOLEČNĚ S NÁMI\nROZEZNÍT CHVÁLU, KTERÁ PROBOUZÍ DUŠI!"
@@ -17786,6 +17981,10 @@
  "ocr-8b525d07fc": {
   "at": "2026-11-17T12:58:57.943Z",
   "text": "2026/27\nKLUB MAMINEK\nZVEME TĚ NA SETKÁNÍ\nVE STŘEDU\nOD 9 DO 11 HODIN"
+ },
+ "ocr-8c327a9d87": {
+  "at": "2026-12-07T02:49:08.237Z",
+  "text": "SETKÁVÁNÍ DĚTÍ\nSDÍLENÍ\nKLUB MAMINEK\n9 - 11 h\nKAŽDOU STŘEDU\nFARA\nVALAŠSKÉ MEZÍŘÍČÍ\nKAŽDOU STŘEDU\nPASTORAČNÍ CENTRUM\nROŽNOV p./RADOHOŠTĚM\nMOŽNOST TVOŘENÍ\nKÁVA, ČAJ\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\n733 741 636, 605 552 728\nwww.valmez.dcpr.cz\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
  },
  "ocr-90882012f2": {
   "at": "2026-11-19T02:34:07.389Z",

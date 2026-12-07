@@ -3871,12 +3871,39 @@
   },
   {
    "organizers": [
-    "roznov"
+    "zubri"
+   ],
+   "id": "zubri-c8af98afb3",
+   "source": "zubri",
+   "sources": [
+    "zubri"
+   ],
+   "title": "Adventní koncert",
+   "start": "2026-12-12T16:00",
+   "end": "2026-12-12T18:00",
+   "allDay": false,
+   "location": "kostel sv. Kateřiny v Zubří",
+   "url": "https://www.farnostzubri.cz/udalosti/adventni-koncert-6/",
+   "image": "https://www.farnostzubri.cz/content/uploads/2026/12/2026-12-12-zubri_adventni-koncert.jpg",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "advent",
+    "koncert"
+   ]
+  },
+  {
+   "organizers": [
+    "roznov",
+    "hutisko"
    ],
    "id": "roznov-bf42479bd4",
    "source": "roznov",
    "sources": [
-    "roznov"
+    "roznov",
+    "hutisko"
    ],
    "title": "Navštívení – vánoční hra",
    "start": "2026-12-12T16:30",
@@ -3894,7 +3921,11 @@
     "vánoční hra",
     "tolstoj",
     "divadlo",
-    "Vánoce"
+    "Vánoce",
+    "navštívení"
+   ],
+   "altTitles": [
+    "Divadelní představení Navštívení"
    ]
   },
   {
@@ -3997,17 +4028,19 @@
    "allDay": false,
    "location": "fara Veselá",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční zpovídání v parafii Veselá vedené knězem Petrem Dujkou.",
+   "description": "Předvánoční svátost smíření v kostele sv. Antonína Padua v Dolní Bečvě, 17.12.2026 od 15:00 do 17:00.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
-    "zpoved"
+    "zpoved",
+    "duchovni"
    ],
    "tags": [
     "zpovídání",
     "předvánoční",
     "Vánoce",
-    "smíření"
+    "smíření",
+    "confession"
    ],
    "altTitles": [
     "Předvánoční svátost smíření"
