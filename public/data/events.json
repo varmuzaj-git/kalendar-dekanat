@@ -3703,6 +3703,7 @@
   {
    "organizers": [
     "cpr",
+    "zasova",
     "zubri",
     "roznov"
    ],
@@ -3710,6 +3711,7 @@
    "source": "cpr",
    "sources": [
     "cpr",
+    "zasova",
     "zubri",
     "roznov",
     "choryne"
@@ -3817,7 +3819,12 @@
    ],
    "tags": [
     "Vánoce",
-    "koncert"
+    "koncert",
+    "advent",
+    "rožnov"
+   ],
+   "altTitles": [
+    "2. adventní koncert"
    ]
   },
   {
@@ -3875,33 +3882,62 @@
   },
   {
    "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-8bfa5b69a6",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Vánoce, Chanuka a Purim – přednáška",
+   "start": "2026-12-12T16:00",
+   "end": "2026-12-12T18:00",
+   "allDay": false,
+   "url": "https://farnost-valmez.cz/blog_clanek/vanoce-chanuka-a-purim-28665",
+   "description": "Přednáška o vzniku, historii a vzájemném ovlivňování Vánoc, Chanuky a Purimu, doplněná ochutnávkou tradičních pochutin a vína.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1796675133_848x477.png",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "vzdelavani"
+   ],
+   "tags": [
+    "chanuka",
+    "purim",
+    "vánoce"
+   ]
+  },
+  {
+   "organizers": [
     "roznov",
     "hutisko"
    ],
-   "id": "roznov-bf42479bd4",
+   "id": "roznov-071359b878",
    "source": "roznov",
    "sources": [
     "roznov",
     "hutisko"
    ],
-   "title": "Navštívení – vánoční hra",
+   "title": "Navštívení",
    "start": "2026-12-12T16:30",
    "end": "2026-12-12T18:30",
    "allDay": false,
    "location": "Pastorační centrum, Rožnov pod Radhoštěm",
    "url": "https://www.farnostroznov.cz/blog_clanek/vanocni-hra-navstiveni-28319",
-   "description": "Vánoční hra 'Navštívení' inspirovaná povídkou Lva Nikolajeviče Tolstého, představení v Pastoračním centru farnosti Rožnov pod Radhoštěm.",
+   "description": "Vánoční hra inspirovaná povídkou Lva Nikolajeviče Tolstého, hrají Jan Chytíl, Kristián Chytíl, Anna Jurajdová a Vít Kratochvíl.",
    "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/blog/906_1795622059_848x477.jpg",
    "recurring": false,
    "categories": [
     "kultura"
    ],
    "tags": [
-    "vánoční hra",
-    "tolstoj",
-    "divadlo",
+    "vánoční",
+    "hra",
+    "rožnov",
     "Vánoce",
-    "navštívení"
+    "divadlo",
+    "představení",
+    "tolstoj"
    ],
    "altTitles": [
     "Divadelní představení Navštívení"
@@ -3936,6 +3972,33 @@
    "description": "Společná adventní aktivita pro děti i dospělé, během které se plní úkoly a každou neděli se na okna „domu farnosti“ nalepí žlutý papírek.",
    "altTitles": [
     "Adventní aktivita – rozsvěcování oken"
+   ]
+  },
+  {
+   "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-6c4a302e77",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "3. adventní koncert",
+   "start": "2026-12-13T16:30",
+   "end": "2026-12-13T18:30",
+   "allDay": false,
+   "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
+   "url": "https://www.farnostroznov.cz/blog_clanek/treti-adventni-koncert-28639",
+   "description": "Koncert žáků a souborů ZUŠ Rožnov pod Radhoštěm, jehož výtěžek bude věnován organizaci Iskéře o.p.s.",
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/blog/906_1796591424_848x477.png",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "advent",
+    "koncert",
+    "benefice"
    ]
   },
   {
@@ -3992,37 +4055,30 @@
   },
   {
    "organizers": [
-    "zasova",
     "dolnibecva"
    ],
-   "id": "zasova-c70e78950f",
-   "source": "zasova",
+   "id": "dolnibecva-28223db02c",
+   "source": "dolnibecva",
    "sources": [
-    "zasova",
     "dolnibecva"
    ],
-   "title": "Předvánoční zpovídání",
-   "start": "2026-12-17T15:30",
+   "title": "Předvánoční svátost smíření",
+   "start": "2026-12-17T15:00",
    "end": "2026-12-17T17:00",
    "allDay": false,
-   "location": "fara Veselá",
-   "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční svátost smíření v kostele sv. Antonína Padua v Dolní Bečvě, 17.12.2026 od 15:00 do 17:00.",
-   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
+   "location": "fara Dolní Bečva, kostel sv. Antonína Padua",
+   "url": "https://www.farnostdolnibecva.cz/aktuality/nedelni-ohlasky-6122026",
+   "description": "Předvánoční svátost smíření se koná ve čtvrtek 17. prosince od 15:00 do 17:00 v kostele sv. Antonína Padua.",
    "recurring": false,
    "categories": [
-    "zpoved",
-    "duchovni"
+    "duchovni",
+    "zpoved"
    ],
    "tags": [
-    "zpovídání",
     "předvánoční",
-    "Vánoce",
     "smíření",
-    "confession"
-   ],
-   "altTitles": [
-    "Předvánoční svátost smíření"
+    "svátost",
+    "Vánoce"
    ]
   },
   {
@@ -4132,33 +4188,6 @@
   },
   {
    "organizers": [
-    "zasova"
-   ],
-   "id": "zasova-5f41dc8135",
-   "source": "zasova",
-   "sources": [
-    "zasova"
-   ],
-   "title": "Předvánoční zpovídání",
-   "start": "2026-12-19T13:00",
-   "end": "2026-12-19T14:30",
-   "allDay": false,
-   "location": "fara Zašová",
-   "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční zpovídání v parafii Zašová.",
-   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
-   "recurring": false,
-   "categories": [
-    "zpoved"
-   ],
-   "tags": [
-    "zpovídání",
-    "předvánoční",
-    "Vánoce"
-   ]
-  },
-  {
-   "organizers": [
     "choryne"
    ],
    "id": "rucne-afae4e64b1",
@@ -4186,6 +4215,30 @@
    "description": "Společná adventní aktivita pro děti i dospělé, během které se plní úkoly a každou neděli se na okna „domu farnosti“ nalepí žlutý papírek.",
    "altTitles": [
     "Adventní aktivita – rozsvěcování oken"
+   ]
+  },
+  {
+   "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-4e61544660",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "Příležitost ke svátosti smíření",
+   "start": "2026-12-20T15:00",
+   "end": "2026-12-20T17:00",
+   "allDay": false,
+   "location": "Rožnov, farní kostel",
+   "url": "https://farnostroznov.cz/udalost_detail.php?id=444639",
+   "description": "Svátost smíření před Vánocemi. K dispozici bude více kněží.",
+   "recurring": false,
+   "categories": [
+    "zpoved"
+   ],
+   "tags": [
+    "Vánoce"
    ]
   },
   {
@@ -4249,29 +4302,26 @@
   },
   {
    "organizers": [
-    "zasova"
+    "roznov"
    ],
-   "id": "zasova-c5661b6ce0",
-   "source": "zasova",
+   "id": "roznov-4e4d9c0579",
+   "source": "roznov",
    "sources": [
-    "zasova"
+    "roznov"
    ],
-   "title": "Koncert Zašovského chrámového sboru",
-   "start": "2026-12-25T15:00",
-   "end": "2026-12-25T17:00",
+   "title": "Koncert",
+   "start": "2026-12-25T17:00",
+   "end": "2026-12-25T19:00",
    "allDay": false,
-   "location": "fara Zašová",
-   "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Koncert farního sboru v Zašově během vánočních svátků.",
-   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
+   "location": "cimbálové muziky Aldamáš náměstí v Rožnově",
+   "url": "https://farnostroznov.cz/udalost_detail.php?id=444497",
+   "description": "Koncert cimbálové muziky Aldamáš na náměstí v Rožnově.",
    "recurring": false,
    "categories": [
     "kultura"
    ],
    "tags": [
-    "koncert",
-    "hudba",
-    "vánoce"
+    "koncert"
    ]
   },
   {
@@ -4292,6 +4342,56 @@
    ]
   },
   {
+   "organizers": [
+    "zubri"
+   ],
+   "id": "zubri-586a1778a2",
+   "source": "zubri",
+   "sources": [
+    "zubri"
+   ],
+   "title": "Benefiční koncert",
+   "start": "2026-12-27T16:00",
+   "end": "2026-12-27T18:00",
+   "allDay": false,
+   "location": "kostel sv. Kateřiny v Zubří",
+   "url": "https://www.farnostzubri.cz/udalosti/beneficni-koncert-ten-vanocni-cas/",
+   "image": "https://www.farnostzubri.cz/content/uploads/2026/12/2026-12-27-vanocni-beneficni-koncert-ten-vanocni-cas-723x1024.png",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "charita"
+   ],
+   "tags": [
+    "malá schola",
+    "koncert"
+   ]
+  },
+  {
+   "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-3e9e31d536",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "Koncert",
+   "start": "2026-12-29T17:00",
+   "end": "2026-12-29T19:00",
+   "allDay": false,
+   "location": "Moniky Švandové Rožnov, farní kostel",
+   "url": "https://farnostroznov.cz/udalost_detail.php?id=444502",
+   "description": "Koncert Moniky Švandové v kostele",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "koncert"
+   ]
+  },
+  {
    "organizers": [],
    "id": "svatky-0086ca8b10",
    "source": "svatky",
@@ -4305,6 +4405,34 @@
    "recurring": false,
    "categories": [],
    "tags": []
+  },
+  {
+   "organizers": [
+    "charita"
+   ],
+   "id": "zasova-fd9f49aa21",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Tříkrálová sbírka – celková akce",
+   "start": "2027-01-01",
+   "end": "2027-01-14",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/trikralova-sbirka-2027-28647",
+   "description": "Tříkrálová sbírka probíhá od 1. do 14. ledna 2027 a sbírá dary pro seniory, osoby se zdravotním postižením, rodiny v nouzi i bezdomovce.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796633393_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "charita",
+    "rodina",
+    "seniori"
+   ],
+   "tags": [
+    "tříkrálová sbírka",
+    "charita",
+    "seniori"
+   ]
   },
   {
    "organizers": [
@@ -4332,6 +4460,31 @@
     "mládež",
     "spolčo",
     "pátek"
+   ]
+  },
+  {
+   "organizers": [
+    "zubri"
+   ],
+   "id": "zubri-7ddd7ca2bd",
+   "source": "zubri",
+   "sources": [
+    "zubri"
+   ],
+   "title": "Novoroční koledování",
+   "start": "2027-01-03T16:00",
+   "end": "2027-01-03T18:00",
+   "allDay": false,
+   "location": "kostel sv. Kateřiny v Zubří",
+   "url": "https://www.farnostzubri.cz/udalosti/novorocni-koledovani/",
+   "image": "https://www.farnostzubri.cz/content/uploads/2026/12/2027-01-03-novorocni-koledovani-724x1024.jpeg",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "duchovni"
+   ],
+   "tags": [
+    "schola katalaxa\nchrámový sbor"
    ]
   },
   {
@@ -4380,6 +4533,32 @@
    "tags": [
     "klub",
     "holky"
+   ]
+  },
+  {
+   "organizers": [
+    "charita"
+   ],
+   "id": "zasova-8a27749e72",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Tříkrálová sbírka – koledníci v Zašově",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/trikralova-sbirka-2027-28647",
+   "description": "Koledníci vyrazí 9. 1. 2027 do ulic Zašovy, aby rozdávali radost a sbírali dary na podporu potřebných.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796633393_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "charita"
+   ],
+   "tags": [
+    "tříkrálová sbírka",
+    "charita",
+    "seniori"
    ]
   },
   {
@@ -4476,9 +4655,9 @@
    "start": "2027-01-16T19:30",
    "end": "2027-01-16T21:30",
    "allDay": false,
-   "location": "KD Hrachovec",
+   "location": "KD HRACHOVEC, HRACHOVEC",
    "url": "https://farnost-valmez.cz/blog_clanek/farni-ples-28418",
-   "description": "Farní ples pořádá Římskokatolická farnost Valašské Meziříčí. Koná se 16. ledna 2027 od 19:30 v KD Hrachovec, vstupné 400 Kč (300 Kč pro studenty do 25 let).",
+   "description": "Parish ball organized by the Roman Catholic parish of Valašské Meziříčí, with dinner, drink and a raffle, held on 16 January 2027 at KD Hrachovec.",
    "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1795899182_848x477.png",
    "recurring": false,
    "categories": [
@@ -4487,7 +4666,7 @@
    "tags": [
     "ples",
     "hudba",
-    "taneční soutěž"
+    "taneční"
    ]
   },
   {
@@ -4546,6 +4725,33 @@
    "organizers": [
     "cpr"
    ],
+   "id": "cpr-08a286c42f",
+   "source": "cpr",
+   "sources": [
+    "cpr"
+   ],
+   "title": "Sebezkušenostní kurz Kniha mého života",
+   "start": "2027-02-01T17:00",
+   "end": "2027-02-01T19:30",
+   "allDay": false,
+   "location": "fara Valašské Meziříčí, místnost CPR",
+   "url": "https://www.valmez.dcpr.cz/programy/pro-deti/36-hlavni_strana/551-kniha-m%C3%A9ho-%C5%BEivota.html",
+   "description": "Sebezkušenostní kurz „Kniha mého života“ pro ženy, vedený psycholožkou Mgr. Irenou Smékalovou, proběhne v první termín.",
+   "image": "https://www.valmez.dcpr.cz/images/KNIHA_MHO_IVOTA_2.png",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "kurz",
+    "ženy",
+    "sebezkušenostní"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
    "id": "zasova-a19794d7bb",
    "source": "zasova",
    "sources": [
@@ -4566,6 +4772,32 @@
    "tags": [
     "manželství",
     "kurz"
+   ]
+  },
+  {
+   "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-b97332f7ec",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "Příprava snoubenců",
+   "start": "2027-02-02T00:00",
+   "end": "2027-02-02T02:00",
+   "allDay": false,
+   "location": "Valašské Meziříčí, Rožnov pod Radhoštěm",
+   "url": "https://www.farnostroznov.cz/oznameni/priprava-snoubencu-11221",
+   "description": "PŘÍPRAVA\nSNOUBENCŮ\n2027\nTERMÍNY KURZŮ\nValašské Meziříčí - fara 18.30-20.30 h\n2.2., 9. 2., 16. 2., 23. 2.",
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/akce/906_1796589446.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani",
+    "rodina"
+   ],
+   "tags": [
+    "snoubenci"
    ]
   },
   {

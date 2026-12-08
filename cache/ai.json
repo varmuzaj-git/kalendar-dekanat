@@ -3,6 +3,10 @@
   "keep": false,
   "categories": []
  },
+ "cl-014cc67bcf": {
+  "keep": false,
+  "categories": []
+ },
  "cl-017bb63157": {
   "keep": false,
   "categories": []
@@ -28,6 +32,19 @@
  "cl-0216d883be": {
   "keep": false,
   "categories": []
+ },
+ "cl-033236b1e3": {
+  "keep": true,
+  "categories": [
+   "kultura"
+  ]
+ },
+ "cl-046037069b": {
+  "keep": true,
+  "categories": [
+   "vzdelavani",
+   "rodina"
+  ]
  },
  "cl-04fce62768": {
   "keep": false,
@@ -639,6 +656,13 @@
   "keep": false,
   "categories": []
  },
+ "cl-5f94bed9fb": {
+  "keep": true,
+  "categories": [
+   "kultura",
+   "charita"
+  ]
+ },
  "cl-6015999d0f": {
   "keep": true,
   "categories": [
@@ -962,6 +986,10 @@
   "keep": false,
   "categories": []
  },
+ "cl-92da46c9f0": {
+  "keep": false,
+  "categories": []
+ },
  "cl-942c63a1bc": {
   "keep": false,
   "categories": []
@@ -1095,6 +1123,13 @@
    "charita"
   ]
  },
+ "cl-9f96c23586": {
+  "keep": true,
+  "categories": [
+   "kultura",
+   "duchovni"
+  ]
+ },
  "cl-a05bb23509": {
   "keep": true,
   "categories": [
@@ -1208,6 +1243,12 @@
  "cl-ace6ef1bd5": {
   "keep": false,
   "categories": []
+ },
+ "cl-ae207019c4": {
+  "keep": true,
+  "categories": [
+   "kultura"
+  ]
  },
  "cl-ae2c8c2618": {
   "keep": false,
@@ -1729,6 +1770,12 @@
    "duchovni"
   ]
  },
+ "cl-f0f120c182": {
+  "keep": true,
+  "categories": [
+   "zpoved"
+  ]
+ },
  "cl-f102e82227": {
   "keep": true,
   "categories": [
@@ -1868,6 +1915,7 @@
  "dup-3b88dc5d23": true,
  "dup-46e81ccaba": false,
  "dup-647c945843": false,
+ "dup-7b64939c0e": false,
  "dup-7d9b7e9a9a": false,
  "dup-7e157efc95": false,
  "dup-9aa441983f": false,
@@ -1875,6 +1923,9 @@
  "dup-a311531588": false,
  "dup-a4136bf1bc": false,
  "dup-a99341a208": false,
+ "dup-acf0db99d5": false,
+ "dup-b84068407b": false,
+ "dup-bc106776cd": false,
  "dup-c16d48c843": false,
  "dup-c28c1d879c": false,
  "dup-c45e672e95": true,
@@ -3315,6 +3366,95 @@
  "ex-1285f3aa1f": {
   "at": "2026-11-21T02:32:27.172Z",
   "events": []
+ },
+ "ex-1378d33de6": {
+  "at": "2026-12-08T02:36:26.325Z",
+  "events": [
+   {
+    "title": "Sebezkušenostní kurz Kniha mého života",
+    "date": "2027-02-01",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": "19:30",
+    "location": "fara Valašské Meziříčí, místnost CPR",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Sebezkušenostní kurz „Kniha mého života“ pro ženy, vedený psycholožkou Mgr. Irenou Smékalovou, proběhne v první termín.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "kurz",
+     "ženy",
+     "sebezkušenostní"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "termíny: 1. února 2027"
+   },
+   {
+    "title": "Sebezkušenostní kurz Kniha mého života",
+    "date": "2027-02-15",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": "19:30",
+    "location": "fara Valašské Meziříčí, místnost CPR",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Sebezkušenostní kurz „Kniha mého života“ pro ženy, vedený psycholožkou Mgr. Irenou Smékalovou, proběhne ve druhém termínu.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "kurz",
+     "ženy",
+     "sebezkušenostní"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "termíny: 15. února 2027"
+   },
+   {
+    "title": "Sebezkušenostní kurz Kniha mého života",
+    "date": "2027-03-01",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": "19:30",
+    "location": "fara Valašské Meziříčí, místnost CPR",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Sebezkušenostní kurz „Kniha mého života“ pro ženy, vedený psycholožkou Mgr. Irenou Smékalovou, proběhne ve třetím termínu.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "kurz",
+     "ženy",
+     "sebezkušenostní"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "termíny: 1. března 2027"
+   },
+   {
+    "title": "Sebezkušenostní kurz Kniha mého života",
+    "date": "2027-03-15",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": "19:30",
+    "location": "fara Valašské Meziříčí, místnost CPR",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Sebezkušenostní kurz „Kniha mého života“ pro ženy, vedený psycholožkou Mgr. Irenou Smékalovou, proběhne ve čtvrtém termínu.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "kurz",
+     "ženy",
+     "sebezkušenostní"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "termíny: 15. března 2027"
+   }
+  ]
  },
  "ex-155b39022c": {
   "at": "2026-12-01T02:32:46.307Z",
@@ -6730,6 +6870,32 @@
    }
   ]
  },
+ "ex-51c63b6b61": {
+  "at": "2026-12-08T02:31:44.450Z",
+  "events": [
+   {
+    "title": "Farní ples",
+    "date": "2027-01-16",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "KD HRACHOVEC, HRACHOVEC",
+    "organizer": "Římskokatolická farnost Valašské Meziříčí",
+    "summary": "Parish ball organized by the Roman Catholic parish of Valašské Meziříčí, with dinner, drink and a raffle, held on 16 January 2027 at KD Hrachovec.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "ples",
+     "hudba",
+     "taneční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "„16. LEDNA 2027“"
+   }
+  ]
+ },
  "ex-523626728f": {
   "at": "2026-12-02T02:30:22.692Z",
   "events": [
@@ -7266,6 +7432,53 @@
      "until": null
     },
     "quote": "Začínáme v pátek 2. 10. 2026 od 19:00 na faře Spolu"
+   }
+  ]
+ },
+ "ex-5599638826": {
+  "at": "2026-12-08T02:33:03.201Z",
+  "events": [
+   {
+    "title": "Tříkrálová sbírka – celková akce",
+    "date": "2027-01-01",
+    "endDate": "2027-01-14",
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Charita Valašské Meziříčí",
+    "summary": "Tříkrálová sbírka probíhá od 1. do 14. ledna 2027 a sbírá dary pro seniory, osoby se zdravotním postižením, rodiny v nouzi i bezdomovce.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "tříkrálová sbírka",
+     "charita",
+     "seniori"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "1.-14. ledna 2027"
+   },
+   {
+    "title": "Tříkrálová sbírka – koledníci v Zašově",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Charita Valašské Meziříčí",
+    "summary": "Koledníci vyrazí 9. 1. 2027 do ulic Zašovy, aby rozdávali radost a sbírali dary na podporu potřebných.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "tříkrálová sbírka",
+     "charita",
+     "seniori"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "9. 1. 2027"
    }
   ]
  },
@@ -8002,6 +8215,32 @@
     ],
     "image": null,
     "quote": "14. prosince v 18 h"
+   }
+  ]
+ },
+ "ex-61b70d9b23": {
+  "at": "2026-12-08T02:33:26.029Z",
+  "events": [
+   {
+    "title": "Adventní duchovní obnova pro ženy",
+    "date": "2026-12-05",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "Adventní duchovní obnova určená pro ženy.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "advent",
+     "obnova",
+     "ženy"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Adventní duchovní obnova pro ženy (5.12.2026)"
    }
   ]
  },
@@ -11326,6 +11565,10 @@
    }
   ]
  },
+ "ex-9b41a9f1b9": {
+  "at": "2026-12-08T02:32:20.469Z",
+  "events": []
+ },
  "ex-9d7c3a578a": {
   "at": "2026-11-22T08:00:16.739Z",
   "events": [
@@ -11586,6 +11829,31 @@
  "ex-a2375fd4a7": {
   "at": "2026-11-20T13:27:53.451Z",
   "events": []
+ },
+ "ex-a2a1fe4e7d": {
+  "at": "2026-12-08T02:36:00.902Z",
+  "events": [
+   {
+    "title": "Biblické tance I",
+    "date": "2021-01-18",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "Centrum pro rodinu, Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblický taneční program pro všechny věkové kategorie.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "biblické tance",
+     "taneční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "biblické tance I. (18. 1.)"
+   }
+  ]
  },
  "ex-a370e101ab": {
   "at": "2026-11-17T10:36:36.357Z",
@@ -11914,6 +12182,32 @@
     ],
     "image": null,
     "quote": "2.9., 9. 9., 16. 9., 23. 9."
+   }
+  ]
+ },
+ "ex-a5d7ce06e8": {
+  "at": "2026-12-08T02:30:22.589Z",
+  "events": [
+   {
+    "title": "3. adventní koncert",
+    "date": "2026-12-13",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "Koncert žáků a souborů ZUŠ Rožnov pod Radhoštěm, jehož výtěžek bude věnován organizaci Iskéře o.p.s.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "advent",
+     "koncert",
+     "benefice"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "13. 12. 2026 16:30"
    }
   ]
  },
@@ -12281,6 +12575,33 @@
     ],
     "image": null,
     "quote": "Trénink paměti vždy od 9.30-11 h – 3. prosince"
+   }
+  ]
+ },
+ "ex-acf93facca": {
+  "at": "2026-12-08T02:31:42.371Z",
+  "events": [
+   {
+    "title": "Vánoce, Chanuka a Purim – přednáška",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "Přednáška o vzniku, historii a vzájemném ovlivňování Vánoc, Chanuky a Purimu, doplněná ochutnávkou tradičních pochutin a vína.",
+    "categories": [
+     "kultura",
+     "vzdelavani"
+    ],
+    "tags": [
+     "vánoce",
+     "chanuka",
+     "purim"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "12. prosince 2026 v 16:00"
    }
   ]
  },
@@ -13811,6 +14132,32 @@
      "until": null
     },
     "quote": "V rámci jubilea bude zdůrazněn každý 5. den v měsíci jako den modliteb za arcidiecézi."
+   }
+  ]
+ },
+ "ex-bd37a81ef4": {
+  "at": "2026-12-08T02:31:03.707Z",
+  "events": [
+   {
+    "title": "Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "Pastorační centrum, Rožnov pod Radhoštěm",
+    "organizer": "fara Rožnov pod Radhoštěm",
+    "summary": "Vánoční hra inspirovaná povídkou Lva Nikolajeviče Tolstého, hrají Jan Chytíl, Kristián Chytíl, Anna Jurajdová a Vít Kratochvíl.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "vánoční",
+     "hra",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "12. 12. 2026"
    }
   ]
  },
@@ -16306,6 +16653,32 @@
    }
   ]
  },
+ "ex-eb47d5c131": {
+  "at": "2026-12-08T02:34:39.386Z",
+  "events": [
+   {
+    "title": "Předvánoční svátost smíření",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "fara Dolní Bečva, kostel sv. Antonína Padua",
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "Předvánoční svátost smíření se koná ve čtvrtek 17. prosince od 15:00 do 17:00 v kostele sv. Antonína Padua.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "předvánoční",
+     "smíření",
+     "svátost"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V NAŠEM KOSTELE PROBĚHNE VE ČTVRTEK 17. PROSINCE OD 15 DO 17 HODIN."
+   }
+  ]
+ },
  "ex-ed26097558": {
   "at": "2026-11-25T02:31:37.618Z",
   "events": [
@@ -16610,6 +16983,96 @@
    }
   ]
  },
+ "ex-eed1d1c6d4": {
+  "at": "2026-12-08T02:34:05.411Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "Biblická přednáška P. Bedřicha Horáka po mši svaté.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "biblická",
+     "horák"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zveme vás na další biblickou přednášku P. Bedřicha Horáka, která se bude konat příští pátek 11.12.2026 po mši svaté v 18:45 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": "Arcidiecéze Olomoucká",
+    "summary": "Benefiční akce s hudebními tělesy a hosty, součást jubilea vděčnosti.",
+    "categories": [
+     "charita",
+     "kultura"
+    ],
+    "tags": [
+     "benefiční",
+     "večer",
+     "hudba"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Večerem vás provedou tři hudební tělesa a hosté ... 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": null,
+    "summary": "Divadelní představení inspirované povídkou Lva Tolstého v provedení Nahého divadla.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "představení",
+     "tolstoj"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Můžete ho vidět v provedení Nahého divadla v pastoračním centru v Rožnově v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Adventní ekumenické modlitební setkání",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "modlitebna Českobratrské církve, Velká Lhota",
+    "organizer": null,
+    "summary": "Ekumenické modlitební setkání během adventu.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "ekumenické",
+     "modlitba",
+     "advent"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Adventní ekumenické modlitební setkání se bude konat v modlitebně Českobratrské církve na Velké Lhotě ve čtvrtek 3. prosince v 18:00 hodin."
+   }
+  ]
+ },
  "ex-f00e231362": {
   "at": "2026-11-21T20:04:13.169Z",
   "events": [
@@ -16777,6 +17240,10 @@
    }
   ]
  },
+ "ex-f4b83483f5": {
+  "at": "2026-12-08T02:30:23.523Z",
+  "events": []
+ },
  "ex-f543ce12b4": {
   "at": "2026-11-26T02:32:09.012Z",
   "events": []
@@ -16865,6 +17332,10 @@
     "quote": "V pátek po mši svaté v 18:45 bude v kostele v Rožnově biblická přednáška P. Bedřicha Horáka."
    }
   ]
+ },
+ "ex-f5e01ff63f": {
+  "at": "2026-12-08T02:33:26.753Z",
+  "events": []
  },
  "ex-f6a5914260": {
   "at": "2026-11-23T02:33:28.853Z",
@@ -17261,6 +17732,33 @@
     ],
     "image": null,
     "quote": "slavnostní žehnání proběhlo v sobotu 19. září"
+   }
+  ]
+ },
+ "ex-f7876c17f4": {
+  "at": "2026-12-08T02:31:02.229Z",
+  "events": [
+   {
+    "title": "2. adventní koncert",
+    "date": "2026-12-06",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Koncert žáků a souborů ZUŠ Rožnov pod Radhoštěm, výtěžek bude věnován Poradně Rožnov.",
+    "categories": [
+     "kultura",
+     "charita"
+    ],
+    "tags": [
+     "advent",
+     "koncert",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "6. 12. 2026"
    }
   ]
  },
@@ -17866,6 +18364,18 @@
   "at": "2026-11-17T11:22:02.532Z",
   "text": "Kosení farní zahrady\n30. května 7:00\nOBČERSTVENÍ ZAJIŠTĚNO\nKOSU S SEBOU!"
  },
+ "ocr-062f81b48b": {
+  "at": "2026-12-08T02:31:59.914Z",
+  "text": "TŘÍKRÁLOVÁ\nSBÍRKA\nKaždá koruna\npomáhá\nTŘÍKRÁLOVÁ\nSBÍRKA"
+ },
+ "ocr-0808238555": {
+  "at": "2026-12-08T02:32:38.994Z",
+  "text": "TŘÍKRÁLOVÁ\nSBÍRKA\nKaždá koruna\npomáhá\nTŘÍKRÁLOVÁ\nSBÍRKA"
+ },
+ "ocr-170eb03c3d": {
+  "at": "2026-12-08T02:31:41.077Z",
+  "text": "Další setkání v rámci cyklu „Jak číst Bibli“.\nVE SVĚTLE TRADIC\nVÁNOCE, CHANUKA A PURIM\njejich vznik, historie a případně\nvzájemné ovlivňování.\n12. prosince 2026 v 16:00\nna faře v místnosti CPR\nSoučástí setkání bude také ochutnávka vybraných\ntradičních pochutin a vína.\nTĚŠÍME SE NA VZÁJEMNĚ OBOHACUJÍCÍ POVÍDÁNÍ.\nKONTAKT: PETR FABIÁN, TEL.: 602 719 060"
+ },
  "ocr-1a011b70b3": {
   "at": "2026-11-17T11:23:58.746Z",
   "text": "POSTNÍ DUCHOVNÍ\nOBNOVA PRO MUŽE\nTéma: BOŽÍ PŘÍTOMNOST V MÉM ŽIVOTĚ\nPovede: o. JAN MACH\n14. března 2026"
@@ -17873,6 +18383,10 @@
  "ocr-1b5d81b8c4": {
   "at": "2026-12-01T02:30:23.577Z",
   "text": "CENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ Z.S."
+ },
+ "ocr-1eb3c159bb": {
+  "at": "2026-12-08T02:32:19.778Z",
+  "text": "Navrhni\ntříkrálový\nkelimek\nSoutěž pro\nkoledníky\nVeškeré informace najdeš na:\nwww.acho.charita.cz\nnebo tady"
  },
  "ocr-20e48b8aef": {
   "at": "2026-12-03T02:30:04.622Z",
@@ -17890,6 +18404,10 @@
   "at": "2026-11-17T10:43:52.861Z",
   "text": "Spolufinancováno\nEvropskou unií\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nTRÉNINK PAMĚTI\nPODZIM/ZIMA 2026\n17. září\n8. října\n5. listopadu\n3. prosince\nlektorka: MONIKA SANTOVJÁKOVÁ\n• trénink paměti vždy od 9.30-11 h\n• fara Valašské Meziříčí, Královského 60/8\n• zábavnou formou trénink a koncentrace vašeho mozku\nPOČET OSOB OMEZENÝ\nZDARMA PRO SENIORY\nNUTNÉ PŘIHLÁŠENÍ\nCENTRUM PRO RODINU\nTEL. 605 552 728, 733 741 636\nwww.valmez.dcpr.cz\nNázev projektu: MASR OPZ+2.projekt\nReg.č.projektu: CZ.03.02.01/00/25_084/0006322"
  },
+ "ocr-34d90d0e95": {
+  "at": "2026-12-08T02:33:24.810Z",
+  "text": "[prázdně]"
+ },
  "ocr-3d253b3d2e": {
   "at": "2026-12-07T02:49:28.431Z",
   "text": "SDÍLENÍ\nTRÉNINK PAMĚTI\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nSETKÁVÁNÍ SENIORŮ\nKDE: FARA VALAŠSKÉ MEZIRÍČÍ\nKDY: KAŽDÝ ČTVRTEK 9 - 11 h\nVÝLETY\nPROMÍTÁNÍ FILMŮ\nMODLITBA\nwww.valmez.dcpr.cz\n733 741 636\n605 552 728"
@@ -17902,6 +18420,14 @@
   "at": "2026-11-17T11:48:04.543Z",
   "text": "Žena ať v církvi"
  },
+ "ocr-405a518a59": {
+  "at": "2026-12-08T02:31:00.482Z",
+  "text": "ZUŠ\n2.\nadventní\nkoncert\n6. 12. 2026\n16.30\nV programu vystoupí žáci\na soubory ZUŠ Rožnov p. R.\nVýtěžek sbírky bude\nvěnován: Poradně Rožnov\nKostel Všech svatých\nRožnov p. R."
+ },
+ "ocr-425cb97f5d": {
+  "at": "2026-12-08T02:30:40.861Z",
+  "text": "2.\nadventní\nkoncert\nV programu vystoupí žáci\na soubory ZUŠ Rožnov p. R."
+ },
  "ocr-4b7125b1cc": {
   "at": "2026-11-17T11:22:41.226Z",
   "text": "MUSICA PRIBORIENSIS\nPŘÍBOR\nÚterý 26. 5. 2026 v 18 h\nKOSTEL VŠECH SVATÝCH, R. P. R.\nKONCERT\nPĚVECKÉHO SBORU\nMUSICA PRIBORIENSIS\nPAVEL RYBKÁ - varhany\nJéčko"
@@ -17909,6 +18435,10 @@
  "ocr-4eaadb8fdc": {
   "at": "2026-11-17T12:59:17.874Z",
   "text": "2026/27\nKLUB MAMINEK\nZVEME TĚ NA SETKÁNÍ\nVE STŘEDU\nOD 9 DO 11 HODIN\nNA FĚŘE\nPokud jsi doma s dětmi a přivítala bys\nobčas společnost nebo se chceš\nseznámit, rády tě kdykoliv uvítáme.\nKONTAKT CPR 733 741 636\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
+ },
+ "ocr-57a4224690": {
+  "at": "2026-12-08T02:30:07.672Z",
+  "text": "3.\nadventní\nkoncert\nV programu vystoupí žáci\na soubory ZUŠ Rožnov p. R."
  },
  "ocr-597aca406a": {
   "at": "2026-11-17T11:20:36.264Z",
@@ -17922,6 +18452,14 @@
   "at": "2026-11-17T12:59:36.925Z",
   "text": "PASTORAČNÍ RADA FARNOSTI\nÚKOLY PASTORAČNÍ RADY\nPastorační rada\nje důležitý orgán\nve správě farnosti.\nJe poradním orgánem faráře\na spolupracuje\nna vytváření\nspolečenství farnosti.\nspolu s farářem posuzovat otázky\ntýkající se farnosti a radit se o nich\nnalézat možnosti řešení\nusnášet se na opatřeních\nposkytovat součinnost\npři realizaci opatření\npřímo opatření realizovat"
  },
+ "ocr-5c9a6c4061": {
+  "at": "2026-12-08T02:36:23.440Z",
+  "text": "Centrum pro rodinu Valašské Meziříčí zve ženy na\nsebezkušenostní kurz\nKniha mého\nživota\nvede psycholožka\nMgr. Irena Smékalová\n• přijetí své minulosti\n• lepší poznání sebe sama,\nsvých motivů, pohnutek a postojů\n• nastavení užitečných změn\ntermíny:\n1. února 2027\n15. února 2027\n1. března 2027\n15. března 2027\n17.00-19.30 h\nfara\nValašské Meziříčí\nmístnost CPR\ncena kurzu:\n2200,- Kč\nPŘHLÁŠENÍ ZDE\ndo 17. ledna\n605 552 728\n733 741 636\nwww.valmez.dcpr.cz\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
+ },
+ "ocr-5d74756c85": {
+  "at": "2026-12-08T02:30:04.957Z",
+  "text": "PŘÍPRAVA\nSNOUBENCŮ\n2027\nTERMÍNY KURZŮ\nValašské Meziříčí - fara 18.30-20.30 h\n2.2., 9. 2., 16. 2., 23. 2."
+ },
  "ocr-664950413a": {
   "at": "2026-11-17T10:41:45.895Z",
   "text": "Centrum pro rodinu Valašské Meziříčí vás zve na\nADVENTNÍ DUCHOVNÍ OBNOVU\nPRO ŽENY\n\"V mých očích jsi drahá a vzácná\"\nPozvání obnovit se\npod Božím pohledem\nve svém\npovolání ženy.\nlektorka: Věra Kulišťáková\n5. prosince 2026\n9-16 h\nfara Zašová\nPŘIHLÁŠENÍ ZDE:\n605 552 728\n733 741 636\nwww.valmez.dcpr.cz\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
@@ -17933,6 +18471,10 @@
  "ocr-6cbedb9849": {
   "at": "2026-11-19T09:58:38.478Z",
   "text": "Benefiční\nARCIDIECÉZNÍ\nVEČER\nštědrosti\n8. LEDNA 2027 | 19:30\nKONGROSOVÉ CENTRUM ZLÍN\nJiří Pavlica\nIgor Bareš\nPavel Helan\nJosef Polášek, Mons. Antonín Basler a další hosté\nMODERUJÍ Petra Sedláčková a Pavel Helan\nPrestige Symphony Orchestra • Dechová hudba Hanačka\nTichá aukce • Videomapping • Půlnocní překvapení\nVečere a vino v ceně vstupenky\nVÝTĚŽEK PODPOŘÍ AKTIVITY JUBILEJNÍHO ROKU 2027\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nARCI\n250 1777\n2027\nVSTUPENKY:\nBenefiční\nARCIDIECÉZNÍ\nVEČER\nštědrosti\n8. LEDNA 2027 | 19:\nKONGROSOVÉ CENTRUM\nJiří Pavlica\nIgor\nJosef Polášek, Mons. An\nMODERUJÍ Petra Sedláčkov\nBareš\nPavel Helan\ntonín Basler a další hosté\nvá a Pavel Helan\nPrestige Symphony Orchestra\nTichá aukce • Videomapping\nVečere a vino v ceně vstupenk\nVÝTĚŽEK PODPOŘÍ AKTIVITY JUB\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nARCI\n250 1777\n2027\nVSTUPENKY:\n• Dechová hudba Hanačka\n• Půlnocní překvapení\nky\nBILEJNÍHO ROKU 2027\nVSTUPENKY:\nARCI\n250 1777\n2027"
+ },
+ "ocr-6dfbc2b88f": {
+  "at": "2026-12-08T02:34:46.212Z",
+  "text": "PŘIPRAVUJEME PRO VÁS NA ROK 2021\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\n\nLEDEN\npřednáška pro seniory\nbiblické tance I. (18. 1.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (12. 1.)\nklub pro holky (7-13 let), (9. 1.)\nmodlitby otců (25. 1.)\n\nÚNOR\nbiblické tance II. (8. 2.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (12. 2.)\nmodlitby otců (22. 2.)\nKNIHA MÉHO ŽIVOTA - kurz pro ženy, 4 setkání,\nvede Mgr. Irena Šmekalová, volné pokračování kurzu\nROSE I., ROSE II. (1. 2., 15. 2., 1. 3., 15. 3.)\nstezka pro manžele - připravená cesta pro páry\nsestry Markéta a Sofie z Kongregace Milosrdných\nsester sv. Kříže, (12.-14. 2.)\npoční duchovní obnova pro muže (27. 2.),\nvede Jan Zajíček\nKURZ PŘÍPRAVY NA MANŽELSTVÍ\n(2. 2., 9. 2., 16. 2., 23. 2.)\n\nBŘEZEN\nbiblické tance III. (22. 3.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (2. 3.)\nmodlitby otců (22. 3.)\nEKUSPACÍR Č. 1 - nedělní procházka (14. 3.)\nPŘÁZDNINOVÝ DEN PRO RODIČE/PRARODIČE\nS DĚTMI - společné pečení perníčků pro seniory a\nnemocné, doprovodný program: perníková stezka,\nvýtvarná dílna apod. (8. 3.)\n\nDUBEN\nbiblické tance IV. (12. 4.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\n(6. 4.)\nklub pro holky (7-13 let), (10. 4.)\nmodlitby otců (26. 4.)\nEKUSPACÍR Č. 2 - nedělní procházka (25. 4.)\nKURZ PŘÍPRAVY NA MANŽELSTVÍ (3. 4., 17. 4.)\n\nKVĚTEN\nbiblické tance V. (10. 5.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (11. 5.)\nklub pro holky (7-13 let), (22. 5.)\nmodlitby otců (24. 5.)\nPOUT VĚČNOSTI - Blatnice pod Svatým Antonínkem\n(29. 5.)\nDEN PRO HOLKY 13+, (8. 5.), den věnovaný mladým\ndívкам od 13 let, přednášky, duchovní program,\nbowling, beauty okénko, sdílení\nDEN PRO NEZADANÉ - křesťanská seznamka (15. 5.)\nKURZ PŘÍPRAVY NA MANŽELSTVÍ (15. 5., 5. 6.)\n\nPRAVIDELNÁ CELOROČNÍ SETKÁVÁNÍ\nklub seniorů - čtvrtek 9-11 h, fara Valašské Meziříčí\nklub maminek - středa 9-11 h, fara Valašské Meziříčí\nklub maminek - středa 9-11 h, pastorační centrum\nRožnov pod Radhoštěm\n\nČERVEN\nčlenská schůze spolku CPR\nbiblické tance VI. (14. 6.)\nklub pro holky (7-13 let), (12. 6.)\nmodlitby otců (21. 6.)\nEKUSPACÍR Č. 3 - nedělní procházka (20. 6.)\n\nČERVENEC\nSRPEN\npříměstský tábor pro děti (přihlašování\núnor/březen)\n\nZÁŘÍ\nbiblické tance VII. (13. 9.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (20. 9.)\nEKUSPACÍR Č. 4 - nedělní procházka (19. 9.)\nvíkend pro matku a syna (24.-26. 9.)\nKURZ PŘÍPRAVY NA MANŽELSTVÍ\n(2. 9., 9. 9., 16. 9., 23. 9.)\n\nŘÍJEN\nbiblické tance VIII. (10. 10.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (25. 10.)\nmanželské setkání s přednáškou a večírem I.\nDĚKÁNNÍ POUŤ RODIN OLOMOUC (9. 10.)\nDUŠÍKOVÉ TVOŘENÍ - aranžování na hroby\n(27. 10.)\n\nLISTOPAD\nbiblické tance IX. (8. 11.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (22. 11.)\nmanželské setkání s přednáškou a večírem II.\nEKUSPACÍR Č. 5 - nedělní procházka (14. 11.)\n\nPROSINEC\nbiblické tance X. (6. 12.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (20. 12.)\nADVENTNÍ DUCHOVNÍ OBNOVA PRO ŽENY\nADVENTNÍ PEČENÍ PERNÍČKŮ\n\nPozn.: klub pro holky (7-13 let) a termíny září-prosinec budou upřesněny v průběhu roku\ncprvalasskemezirici@ado.cz\n605 552 78, 733 741 636\nwww.valmez.dcpr.cz"
  },
  "ocr-6ebcd7e22c": {
   "at": "2026-11-26T02:30:06.192Z",
@@ -18006,6 +18548,10 @@
   "at": "2026-11-23T02:32:24.505Z",
   "text": "Zkoušky\nSCHOLY\nbudou vždy v sobotu před 1. a 3.\nnedělí v měsíci.\nOd 18. hod. v kostele.\nZveme všechny malé, velké i dospělé.\nPojďte svým zpěvem nebo hrou\noslavovat Boha."
  },
+ "ocr-9d889ec5c4": {
+  "at": "2026-12-08T02:33:01.074Z",
+  "text": "Charita\nValašské Meziříčí\nZAŠOVÁ\n9. 1. 2027\nTŘÍKRÁLOVÁ\nSBÍRKA\n1.-14. ledna 2027\nkaždá koruna\npomáhá\nTŘÍKRÁLOVÁ\nSBÍRKA\nTAKÉ V ROCE 2027 vyrazí do ulic tříkráloví koledníci, aby přinesli do vašich domovů radost a požehnání. Zároveň budou prosiť o dar na pomoc lidem, kteří se ocitli v těžké životní situaci.\nKOMU POMÁHÁME\nVýtěžek sbírky pomáhá seniorům, lidem se zdravotním postižením, jednotlivcům a rodinám v nouzi i lidem bez domova.\nJAK VAŠE DARY POMOHOU V ROCE 2027\n• Podpoříme provoz Centra sociálně-materiální pomoci a poskytneme přímou pomoc lidem v nouzi.\n• Budeme spolufinancovat pořízení automobilu pro služby terénní péče v rámci projektu IROP MAS.\n• Zajistíme vypracování projektové dokumentace pro nové zázemí Sociální rehabilitace Amika, která pomáhá lidem s duševním onemocněním.\n• Vybudujeme dvě nabíjecí stanice pro elektromobily.\nJAK MŮŽETE SBÍRKU PODPOŘIT\n• Přispěním do kasičky tříkrálových koledníků.\n• Online na www.trikralovabsbirka.cz.\n• Bankovním převodem na účet 66008822/0800, VS 7779700084.\n• Prostřednictvím SMS ve tvaru DMS KOLEDA 30 (60, 90 nebo 190) na číslo 87777.\nTrvalá podpora: DMS TRV KOLEDA 30 (60, 90 nebo 190) na číslo 87777.\nPŘÍDEJTE SE K TŘÍKRÁLOVÝM KOLEDNÍKŮM!\nStaňte se součástí Tříkrálové sbírky! Pomozte nám roznášet radost a požehnání a zároveň přinášet pomoc lidem, kteří ji potřebují.\nDĚKUJEME, ŽE POMÁHÁTE S NÁMI!\nKOORDINÁTOR PRO VAŠE MĚSTO: Lenka Princová, tel. 605 552 728\nCharita\nČeská republika\nHlavní koordinátorka sbírky: Mgr. Kateřina Kolajová,\nkaterina.kolajova@valmez.charita.cz, tel: 603 549 682\nWWW.VALMEZ.CHARITA.CZ\nTŘÍKRÁLOVÁ\nSBÍRKA\nQR platba"
+ },
  "ocr-a0122fbc8b": {
   "at": "2026-11-17T11:48:06.369Z",
   "text": "Probud' se, má duše!\n20.11.2026\nMŠE SVATÁ V 17:30\nVEČER CHVAL V 18:30"
@@ -18050,6 +18596,10 @@
   "at": "2026-11-17T11:52:01.943Z",
   "text": "Adventní duchovní obnova\ns o. Michaelem Špilarem\nJONÁŠ V NÁS – TAKY\nSE TI NECHCE JÍT?\nsobота 28. listopadu 2026\nfarní kostel Nanebevzetí Panný Marie\nPROGRAM:\n13:30–14:15 PROMLUVÁ\n14:15–14:45 PŘESTÁVKA\n14:45–15:30 PROMLUVÁ\n15:30–16:00 PŘESTÁVKA\n16:00–16:30 MODLITBA SV. RŮŽENCE\n16:30–17:30 MŠE SV. S NEDĚLNÍ PLATNOSTÍ\n17:30–18:30 SPOLEČNÁ VEČEŘE\n18:30–20:00 MODLITEBNÍ VEČER S CHVÁLAMI\nPŘÍLEŽITOST KE SV. SMÍŘENÍ: 15:30–16:30\nMožnost hlídání dětí od 13:15 do 16:30 v DS Rybicky.\nPřihlašování večeře a hlídání do 22.11. přes QR kód nebo v sakristii.\nPŘIJĎTE SPOLEČNĚ PROŽÍT VSTUP DO ADVENTNÍ DOBY!\nŘÍMSKOKATOLICKÁ FARNOST\nVALASSKÉ MEZÍRČÍ"
  },
+ "ocr-b76964b95d": {
+  "at": "2026-12-08T02:30:21.399Z",
+  "text": "3.\nadventní\nkoncert\n13. 12. 2026\n16.30\nV programu vystoupí žáci\na soubory ZUŠ Rožnov p. R.\nVýtěžek sbírky bude\nvěnován: Iskéře o.p.s.\nKostel Všech svatých\nRožnov p. R."
+ },
  "ocr-bee346aca9": {
   "at": "2026-11-17T12:58:21.161Z",
   "text": "Římskokatolická farnost Valašské Meziříčí\nPASTORAČNÍ RADA\nFARNOSTI VALAŠSKÉ MEZIRÍČÍ\nFUNKČNÍ OBDOBÍ LEDEN 2027 - PROSINEC 2030\nZVOLENÍ ČLENOVÉ"
@@ -18085,6 +18635,10 @@
  "ocr-d3a1ec0d9b": {
   "at": "2026-11-17T11:21:42.609Z",
   "text": "DĚKÁNÁTNÍ\nSETKÁNÍ RODIN\nZAŠOVÁ"
+ },
+ "ocr-d55a98d6fc": {
+  "at": "2026-12-08T02:31:20.025Z",
+  "text": "VE SVĚTLE TRADIC\nVÁNOCE, CHANUKA A PURIM\njejich vznik, historie a případně\nvzájemné ovlivňování.\n12. prosince 2026 v 16:00\nna faře v místnosti CPR"
  },
  "ocr-da7f8e8422": {
   "at": "2026-11-28T02:30:03.632Z",
