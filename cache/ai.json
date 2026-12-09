@@ -2461,6 +2461,94 @@
    }
   ]
  },
+ "ex-06b7110559": {
+  "at": "2026-12-09T02:30:19.167Z",
+  "events": [
+   {
+    "title": "Koncert Zašovského chrámového sboru",
+    "date": "2026-12-25",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "fara Zašová, Zašová",
+    "organizer": "fara Zašová",
+    "summary": "Koncert farního sboru v Zašově během Božího narození.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoce",
+     "sbor"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová - 15:00 hod. koncert Zašovského chrámového sboru"
+   },
+   {
+    "title": "Vánoční hra dětí",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "11:30",
+    "endTime": null,
+    "location": "fara Zašová, Zašová",
+    "organizer": "fara Zašová",
+    "summary": "Dětská vánoční hra během svátku sv. Štěpána.",
+    "categories": [
+     "kultura",
+     "deti"
+    ],
+    "tags": [
+     "hra",
+     "vánoce",
+     "děti"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "(11.30 vánoční hra dětí)"
+   },
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:30",
+    "endTime": "17:00",
+    "location": "fara Veselá, Veselá",
+    "organizer": "fara Veselá",
+    "summary": "Předvánoční zpověď v kostele ve Veselé, vedoucí kněz Petr Dujka.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Veselá: čtvrtek 17.12. od 15:30 do 17:00 hod. (P. Petr Dujka)"
+   },
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "13:00",
+    "endTime": "14:30",
+    "location": "fara Zašová, Zašová",
+    "organizer": "fara Zašová",
+    "summary": "Předvánoční zpověď v Zašově.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová: sobota 19.12. od 13:00 do 14:30 hod."
+   }
+  ]
+ },
  "ex-0716e0ac66": {
   "at": "2026-11-23T02:33:51.736Z",
   "events": [
@@ -7216,6 +7304,33 @@
   "at": "2026-11-19T02:31:52.132Z",
   "events": []
  },
+ "ex-5409a9dea3": {
+  "at": "2026-12-09T02:31:32.797Z",
+  "events": [
+   {
+    "title": "Předvánoční svátost smíření",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "fara Dolní Bečva",
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "Předvánoční svátost smíření proběhne ve čtvrtek 17. prosince od 15:00 do 17:00 v kostele fary Dolní Bečva.",
+    "categories": [
+     "duchovni",
+     "zpoved"
+    ],
+    "tags": [
+     "předvánoční",
+     "smíření",
+     "confession"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V NAŠEM KOSTELE PROBĚHNE VE ČTVRTEK 17. PROSINCE OD 15 DO 17 HODIN."
+   }
+  ]
+ },
  "ex-5445c69a00": {
   "at": "2026-11-26T02:32:41.875Z",
   "events": [
@@ -10261,6 +10376,74 @@
     "image": null,
     "repeat": null,
     "quote": "PONEDĚLÍ 28.12. 17:00 KLADERUBY - VÁNOČNÍ KONCERT"
+   }
+  ]
+ },
+ "ex-7fd594c6fb": {
+  "at": "2026-12-09T02:31:08.243Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "P. Bedřich Horák přednesel biblickou přednášku po mši svaté.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "biblická",
+     "horák"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11. 12. v 18:45 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": null,
+    "summary": "Benefiční akce spojená s hudebními tělesy a hosty, součást jubilea vděčnosti.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "benefice",
+     "večer",
+     "hudba"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Benefiční večer štědrosti ... 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": "Nahé divadlo",
+    "summary": "Divadelní inscenace inspirovaná Tolstého povídkou v pastoračním centru v Rožnově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "tolstoj",
+     "nahé divadlo"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Divadelní představení Navštívení ... v sobotu 12. prosince v 16:30 hodin."
    }
   ]
  },
