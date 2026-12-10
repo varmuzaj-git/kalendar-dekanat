@@ -3898,7 +3898,6 @@
    "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1796675133_848x477.png",
    "recurring": false,
    "categories": [
-    "kultura",
     "vzdelavani"
    ],
    "tags": [
@@ -4050,32 +4049,30 @@
     "zasova",
     "dolnibecva"
    ],
-   "id": "zasova-b10206c994",
+   "id": "zasova-c70e78950f",
    "source": "zasova",
    "sources": [
     "zasova",
     "dolnibecva"
    ],
-   "title": "Předvánoční zpověď",
+   "title": "Předvánoční zpovídání",
    "start": "2026-12-17T15:30",
    "end": "2026-12-17T17:00",
    "allDay": false,
-   "location": "fara Veselá, Veselá",
+   "location": "fara Veselá",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční svátost smíření proběhne ve čtvrtek 17. prosince od 15:00 do 17:00 v kostele fary Dolní Bečva.",
+   "description": "Předvánoční svátost smíření pro všechny věřící, koná se ve čtvrtek 17. prosince od 15 do 17 hodin.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
-    "zpoved",
-    "duchovni"
+    "zpoved"
    ],
    "tags": [
-    "zpověď",
-    "předvánoce",
-    "Vánoce",
+    "zpovídání",
     "předvánoční",
-    "smíření",
-    "confession"
+    "Vánoce",
+    "confession",
+    "pre-christmas"
    ],
    "altTitles": [
     "Předvánoční svátost smíření"
@@ -4134,34 +4131,6 @@
    "organizers": [
     "choryne"
    ],
-   "id": "choryne-1e13994ecb",
-   "source": "choryne",
-   "sources": [
-    "choryne"
-   ],
-   "title": "Spolčo mládeže",
-   "start": "2026-12-18T19:00",
-   "end": "2026-12-18T21:00",
-   "allDay": false,
-   "location": "fara Spolu",
-   "url": "https://www.farnost-choryne.cz/clanek/305",
-   "description": "Setkání mladých od 9. třídy, které se koná každý první a třetí pátek v měsíci od 19:00 v farní komunitě Spolu.",
-   "image": "https://www.farnost-choryne.cz/sites/default/files/clanek/obrazek/chatgptimage2992026205800.png?itok=j7HhVbQh",
-   "recurring": false,
-   "categories": [
-    "duchovni",
-    "deti"
-   ],
-   "tags": [
-    "mládež",
-    "spolčo",
-    "pátek"
-   ]
-  },
-  {
-   "organizers": [
-    "choryne"
-   ],
    "id": "choryne-b3d0c493b8",
    "source": "choryne",
    "sources": [
@@ -4188,28 +4157,55 @@
   },
   {
    "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-fe50d2baba",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Předvánoční zpovídání",
+   "start": "2026-12-19T09:00",
+   "end": "2026-12-19T11:00",
+   "allDay": false,
+   "location": "fara Valašské Meziříčí",
+   "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
+   "description": "Předvánoční zpovídání v rámci vánočních akcí farnosti Valašské Meziříčí.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
+   "recurring": false,
+   "categories": [
+    "zpoved"
+   ],
+   "tags": [
+    "confession",
+    "christmas",
+    "Vánoce"
+   ]
+  },
+  {
+   "organizers": [
     "zasova"
    ],
-   "id": "zasova-318992b000",
+   "id": "zasova-5f41dc8135",
    "source": "zasova",
    "sources": [
     "zasova"
    ],
-   "title": "Předvánoční zpověď",
+   "title": "Předvánoční zpovídání",
    "start": "2026-12-19T13:00",
    "end": "2026-12-19T14:30",
    "allDay": false,
-   "location": "fara Zašová, Zašová",
+   "location": "fara Zašová",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční zpověď v Zašově.",
+   "description": "Předvánoční zpovídání v farnosti Zašová.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
     "zpoved"
    ],
    "tags": [
-    "zpověď",
-    "předvánoce",
+    "zpovídání",
+    "předvánoční",
     "Vánoce"
    ]
   },
@@ -4242,6 +4238,33 @@
    "description": "Společná adventní aktivita pro děti i dospělé, během které se plní úkoly a každou neděli se na okna „domu farnosti“ nalepí žlutý papírek.",
    "altTitles": [
     "Adventní aktivita – rozsvěcování oken"
+   ]
+  },
+  {
+   "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-4d2c4a9c5e",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Živý betlém na náměstí",
+   "start": "2026-12-20T14:30",
+   "end": "2026-12-20T16:30",
+   "allDay": false,
+   "location": "náměstí, Valašské Meziříčí",
+   "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
+   "description": "Živý betlém vystavěný na náměstí ve Valašském Meziříčí jako součást vánočních oslav.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "betlem",
+    "christmas",
+    "Vánoce"
    ]
   },
   {
@@ -4342,9 +4365,9 @@
    "start": "2026-12-25T15:00",
    "end": "2026-12-25T17:00",
    "allDay": false,
-   "location": "fara Zašová, Zašová",
+   "location": "fara Zašová",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Koncert farního sboru v Zašově během Božího narození.",
+   "description": "Koncert Zašovského chrámového sboru v Zašově.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4353,7 +4376,7 @@
    "tags": [
     "koncert",
     "vánoce",
-    "sbor"
+    "hudba"
    ],
    "altTitles": [
     "Koncert"
@@ -4389,9 +4412,9 @@
    "start": "2026-12-26T11:30",
    "end": "2026-12-26T13:30",
    "allDay": false,
-   "location": "fara Zašová, Zašová",
+   "location": "fara Zašová",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Dětská vánoční hra během svátku sv. Štěpána.",
+   "description": "Vánoční hra dětí v Zašově.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4406,28 +4429,89 @@
   },
   {
    "organizers": [
-    "zubri"
+    "valmez"
    ],
-   "id": "zubri-586a1778a2",
-   "source": "zubri",
+   "id": "valmez-f2f2cb8908",
+   "source": "valmez",
    "sources": [
+    "valmez"
+   ],
+   "title": "Obnova manželských slibů",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "allDay": true,
+   "location": "fara Valašské Meziříčí",
+   "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
+   "description": "Mše svatá s obnovou manželských slibů, součást duchovních obnov farnosti.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
+   "recurring": false,
+   "categories": [
+    "duchovni",
+    "rodina"
+   ],
+   "tags": [
+    "renewal",
+    "marriage"
+   ]
+  },
+  {
+   "organizers": [
+    "valmez",
     "zubri"
    ],
-   "title": "Benefiční koncert",
-   "start": "2026-12-27T16:00",
-   "end": "2026-12-27T18:00",
+   "id": "valmez-5f785e1da2",
+   "source": "valmez",
+   "sources": [
+    "valmez",
+    "zubri"
+   ],
+   "title": "Koncert školy a školičky",
+   "start": "2026-12-27T15:30",
+   "end": "2026-12-27T17:30",
    "allDay": false,
-   "location": "kostel sv. Kateřiny v Zubří",
-   "url": "https://www.farnostzubri.cz/udalosti/beneficni-koncert-ten-vanocni-cas/",
-   "image": "https://www.farnostzubri.cz/content/uploads/2026/12/2026-12-27-vanocni-beneficni-koncert-ten-vanocni-cas-723x1024.png",
+   "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
+   "description": "Koncert dětí ze školy a školičky pořádaný farností Valašské Meziříčí.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
    "recurring": false,
    "categories": [
     "kultura",
+    "deti",
     "charita"
    ],
    "tags": [
-    "malá schola",
-    "koncert"
+    "concert",
+    "children",
+    "koncert",
+    "malá schola"
+   ],
+   "location": "kostel sv. Kateřiny v Zubří",
+   "altTitles": [
+    "Benefiční koncert"
+   ]
+  },
+  {
+   "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-450d8896bd",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Putování po kapličkách",
+   "start": "2026-12-28T10:00",
+   "end": "2026-12-28T12:00",
+   "allDay": false,
+   "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
+   "description": "Organizované putování po kapličkách v okolí Valašského Meziříčí.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
+   "recurring": false,
+   "categories": [
+    "pout"
+   ],
+   "tags": [
+    "pilgrimage",
+    "kapličky"
    ]
   },
   {
@@ -4495,34 +4579,6 @@
     "tříkrálová sbírka",
     "charita",
     "seniori"
-   ]
-  },
-  {
-   "organizers": [
-    "choryne"
-   ],
-   "id": "choryne-0f0d658516",
-   "source": "choryne",
-   "sources": [
-    "choryne"
-   ],
-   "title": "Spolčo mládeže",
-   "start": "2027-01-01T19:00",
-   "end": "2027-01-01T21:00",
-   "allDay": false,
-   "location": "fara Spolu",
-   "url": "https://www.farnost-choryne.cz/clanek/305",
-   "description": "Setkání mladých od 9. třídy, které se koná každý první a třetí pátek v měsíci od 19:00 v farní komunitě Spolu.",
-   "image": "https://www.farnost-choryne.cz/sites/default/files/clanek/obrazek/chatgptimage2992026205800.png?itok=j7HhVbQh",
-   "recurring": false,
-   "categories": [
-    "duchovni",
-    "deti"
-   ],
-   "tags": [
-    "mládež",
-    "spolčo",
-    "pátek"
    ]
   },
   {
@@ -4675,34 +4731,6 @@
    "tags": [
     "keramika",
     "rodina"
-   ]
-  },
-  {
-   "organizers": [
-    "choryne"
-   ],
-   "id": "choryne-adf00a1ab8",
-   "source": "choryne",
-   "sources": [
-    "choryne"
-   ],
-   "title": "Spolčo mládeže",
-   "start": "2027-01-15T19:00",
-   "end": "2027-01-15T21:00",
-   "allDay": false,
-   "location": "fara Spolu",
-   "url": "https://www.farnost-choryne.cz/clanek/305",
-   "description": "Setkání mladých od 9. třídy, které se koná každý první a třetí pátek v měsíci od 19:00 v farní komunitě Spolu.",
-   "image": "https://www.farnost-choryne.cz/sites/default/files/clanek/obrazek/chatgptimage2992026205800.png?itok=j7HhVbQh",
-   "recurring": false,
-   "categories": [
-    "duchovni",
-    "deti"
-   ],
-   "tags": [
-    "mládež",
-    "spolčo",
-    "pátek"
    ]
   },
   {
@@ -4894,34 +4922,6 @@
   },
   {
    "organizers": [
-    "choryne"
-   ],
-   "id": "choryne-59b4b5bbbd",
-   "source": "choryne",
-   "sources": [
-    "choryne"
-   ],
-   "title": "Spolčo mládeže",
-   "start": "2027-02-05T19:00",
-   "end": "2027-02-05T21:00",
-   "allDay": false,
-   "location": "fara Spolu",
-   "url": "https://www.farnost-choryne.cz/clanek/305",
-   "description": "Setkání mladých od 9. třídy, které se koná každý první a třetí pátek v měsíci od 19:00 v farní komunitě Spolu.",
-   "image": "https://www.farnost-choryne.cz/sites/default/files/clanek/obrazek/chatgptimage2992026205800.png?itok=j7HhVbQh",
-   "recurring": false,
-   "categories": [
-    "duchovni",
-    "deti"
-   ],
-   "tags": [
-    "mládež",
-    "spolčo",
-    "pátek"
-   ]
-  },
-  {
-   "organizers": [
     "cpr"
    ],
    "id": "zasova-29db77a3ad",
@@ -5027,34 +5027,6 @@
     "kurz",
     "2027",
     "snoubenci"
-   ]
-  },
-  {
-   "organizers": [
-    "choryne"
-   ],
-   "id": "choryne-7477959f1f",
-   "source": "choryne",
-   "sources": [
-    "choryne"
-   ],
-   "title": "Spolčo mládeže",
-   "start": "2027-02-19T19:00",
-   "end": "2027-02-19T21:00",
-   "allDay": false,
-   "location": "fara Spolu",
-   "url": "https://www.farnost-choryne.cz/clanek/305",
-   "description": "Setkání mladých od 9. třídy, které se koná každý první a třetí pátek v měsíci od 19:00 v farní komunitě Spolu.",
-   "image": "https://www.farnost-choryne.cz/sites/default/files/clanek/obrazek/chatgptimage2992026205800.png?itok=j7HhVbQh",
-   "recurring": false,
-   "categories": [
-    "duchovni",
-    "deti"
-   ],
-   "tags": [
-    "mládež",
-    "spolčo",
-    "pátek"
    ]
   },
   {

@@ -1907,6 +1907,7 @@
  "dup-08ca8df259": false,
  "dup-0c42a5b38e": false,
  "dup-15034f2087": false,
+ "dup-1e2973aa15": false,
  "dup-1fd1cd3955": false,
  "dup-231856046f": false,
  "dup-27830c6588": false,
@@ -5277,6 +5278,31 @@
   "at": "2026-11-24T02:32:14.818Z",
   "events": []
  },
+ "ex-2cdd9bc907": {
+  "at": "2026-12-10T02:32:10.932Z",
+  "events": [
+   {
+    "title": "Předvánoční svátost smíření",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "kostel sv. Antonína Padua, Dolní Bečva",
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "Předvánoční svátost smíření pro všechny věřící, koná se ve čtvrtek 17. prosince od 15 do 17 hodin.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "confession",
+     "pre-Christmas"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V NAŠEM KOSTELE PROBĚHNE VE ČTVRTEK 17. PROSINCE OD 15 DO 17 HODIN."
+   }
+  ]
+ },
  "ex-2cee25c4a0": {
   "at": "2026-11-22T07:59:45.567Z",
   "events": []
@@ -5938,6 +5964,111 @@
     ],
     "image": null,
     "quote": "5. prosince 2026"
+   }
+  ]
+ },
+ "ex-4675b780b5": {
+  "at": "2026-12-10T02:30:18.227Z",
+  "events": [
+   {
+    "title": "Předvánoční zpovídání",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "09:00",
+    "endTime": "11:00",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Předvánoční zpovídání v rámci vánočních akcí farnosti Valašské Meziříčí.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "confession",
+     "christmas"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "19. PROSINCE PŘEDVÁNOČNÍ ZPOVÍDÁNÍ 9:00 - 11:00"
+   },
+   {
+    "title": "Živý betlém na náměstí",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "14:30",
+    "endTime": null,
+    "location": "náměstí, Valašské Meziříčí",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Živý betlém vystavěný na náměstí ve Valašském Meziříčí jako součást vánočních oslav.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "betlem",
+     "christmas"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "20. PROSINCE ŽIVÝ BETLÉM NA NÁMĚSTÍ 14:30"
+   },
+   {
+    "title": "Koncert školy a školičky",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "15:30",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Koncert dětí ze školy a školičky pořádaný farností Valašské Meziříčí.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "concert",
+     "children"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "KONCERT SCHOLY A SCHOLIČKY 15:30"
+   },
+   {
+    "title": "Putování po kapličkách",
+    "date": "2026-12-28",
+    "endDate": null,
+    "time": "10:00",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Organizované putování po kapličkách v okolí Valašského Meziříčí.",
+    "categories": [
+     "pout"
+    ],
+    "tags": [
+     "pilgrimage",
+     "kapličky"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "28. PROSINCE PUTOVÁNÍ PO KAPLIČKÁCH 10:00"
+   },
+   {
+    "title": "Obnova manželských slibů",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "fara Valašské Meziříčí",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Mše svatá s obnovou manželských slibů, součást duchovních obnov farnosti.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "renewal",
+     "marriage"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "27. PROSINCE MŠE SVATÁ S OBNOVOU MANŽELSKÝCH SLIBŮ 6:30, 8:00, 9:30, 18:30"
    }
   ]
  },
@@ -8087,6 +8218,117 @@
     ],
     "image": null,
     "quote": "Tradiční Dušičková sbírka na Charitu bude příští neděli 1. listopadu."
+   }
+  ]
+ },
+ "ex-5a67242c04": {
+  "at": "2026-12-10T02:31:59.372Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "P. Bedřich Horák přednesel biblickou přednášku po mši svaté.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "biblická",
+     "horák"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11. 12. v 18:45 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": null,
+    "summary": "Benefiční večer štědrosti zahájí Jubilejní rok vděčnosti a spojí kulturní a duchovní osobnosti.",
+    "categories": [
+     "charita",
+     "kultura"
+    ],
+    "tags": [
+     "benefice",
+     "večer",
+     "září"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Večerem vás provedou tři hudební tělesa ... 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Nahé divadlo uvádí inscenaci Navštívení inspirovanou povídkou Lva Tolstého.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "navštívení",
+     "tolstoj"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Divadelní představení Navštívení ... v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Červená středa",
+    "date": "2026-11-25",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "Mezinárodní iniciativa Červená středa upozorňuje na pronásledování a diskriminaci náboženských skupin.",
+    "categories": [
+     "charita",
+     "ostatni"
+    ],
+    "tags": [
+     "červená středa",
+     "solidarita"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Devátý ročník mezinárodní iniciativy Červená středa se v České republice uskuteční ve středu 25. listopadu."
+   },
+   {
+    "title": "Adventní ekumenické modlitební setkání",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "modlitebna Českobratrské církve, Velká Lhota",
+    "organizer": null,
+    "summary": "Ekumenické modlitební setkání během adventu v modlitebně Českobratrské církve.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "advent",
+     "ekumenie",
+     "modlitba"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Adventní ekumenické modlitební setkání se bude konat v modlitebně Českobratrské církve na Velké Lhotě ve čtvrtek 3. prosince v 18:00 hodin."
    }
   ]
  },
@@ -10265,6 +10507,10 @@
    }
   ]
  },
+ "ex-7f296edb6a": {
+  "at": "2026-12-10T02:32:15.128Z",
+  "events": []
+ },
  "ex-7f2fc5b3f8": {
   "at": "2026-11-17T10:32:26.811Z",
   "events": []
@@ -10695,6 +10941,94 @@
    }
   ]
  },
+ "ex-879e97d554": {
+  "at": "2026-12-10T02:31:24.012Z",
+  "events": [
+   {
+    "title": "Koncert Zašovského chrámového sboru",
+    "date": "2026-12-25",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "fara Zašová",
+    "organizer": "farnost Zašová",
+    "summary": "Koncert Zašovského chrámového sboru v Zašově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoce",
+     "hudba"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová - 15:00 hod. koncert Zašovského chrámového sboru"
+   },
+   {
+    "title": "Vánoční hra dětí",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "11:30",
+    "endTime": null,
+    "location": "fara Zašová",
+    "organizer": "farnost Zašová",
+    "summary": "Vánoční hra dětí v Zašově.",
+    "categories": [
+     "kultura",
+     "deti"
+    ],
+    "tags": [
+     "hra",
+     "vánoce",
+     "děti"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "(11.30 vánoční hra dětí)"
+   },
+   {
+    "title": "Předvánoční zpovídání",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:30",
+    "endTime": "17:00",
+    "location": "fara Veselá",
+    "organizer": "farnost Veselá",
+    "summary": "Předvánoční zpovídání v farnosti Veselá.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpovídání",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Veselá: čtvrtek 17.12. od 15:30 do 17:00 hod. (P. Petr Dujka)"
+   },
+   {
+    "title": "Předvánoční zpovídání",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "13:00",
+    "endTime": "14:30",
+    "location": "fara Zašová",
+    "organizer": "farnost Zašová",
+    "summary": "Předvánoční zpovídání v farnosti Zašová.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpovídání",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová: sobota 19.12. od 13:00 do 14:30 hod."
+   }
+  ]
+ },
  "ex-881fd6634d": {
   "at": "2026-11-21T02:31:17.477Z",
   "events": [
@@ -11047,6 +11381,10 @@
  },
  "ex-8b1daa1957": {
   "at": "2026-11-19T09:58:39.378Z",
+  "events": []
+ },
+ "ex-8c19351d6c": {
+  "at": "2026-12-10T02:31:19.933Z",
   "events": []
  },
  "ex-8f36464ae3": {
@@ -16261,6 +16599,32 @@
   "at": "2026-11-23T02:32:10.807Z",
   "events": []
  },
+ "ex-de719ed882": {
+  "at": "2026-12-10T02:30:19.856Z",
+  "events": [
+   {
+    "title": "Vánoce, Chanuka a Purim – přednáška",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "Přednáška o vzniku, historii a vzájemném ovlivňování Vánoc, Chanuky a Purimu, doplněná ochutnávkou tradičních pochutin a vína.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "vánoce",
+     "chanuka",
+     "purim"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "12. prosince 2026 v 16:00"
+   }
+  ]
+ },
  "ex-e011795a4c": {
   "at": "2026-11-23T02:31:22.125Z",
   "events": []
@@ -18587,6 +18951,10 @@
   "at": "2026-11-17T10:43:52.861Z",
   "text": "Spolufinancováno\nEvropskou unií\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nTRÉNINK PAMĚTI\nPODZIM/ZIMA 2026\n17. září\n8. října\n5. listopadu\n3. prosince\nlektorka: MONIKA SANTOVJÁKOVÁ\n• trénink paměti vždy od 9.30-11 h\n• fara Valašské Meziříčí, Královského 60/8\n• zábavnou formou trénink a koncentrace vašeho mozku\nPOČET OSOB OMEZENÝ\nZDARMA PRO SENIORY\nNUTNÉ PŘIHLÁŠENÍ\nCENTRUM PRO RODINU\nTEL. 605 552 728, 733 741 636\nwww.valmez.dcpr.cz\nNázev projektu: MASR OPZ+2.projekt\nReg.č.projektu: CZ.03.02.01/00/25_084/0006322"
  },
+ "ocr-34d2eae76a": {
+  "at": "2026-12-10T02:30:32.557Z",
+  "text": "[prázdně]"
+ },
  "ocr-34d90d0e95": {
   "at": "2026-12-08T02:33:24.810Z",
   "text": "[prázdně]"
@@ -18618,6 +18986,10 @@
  "ocr-4eaadb8fdc": {
   "at": "2026-11-17T12:59:17.874Z",
   "text": "2026/27\nKLUB MAMINEK\nZVEME TĚ NA SETKÁNÍ\nVE STŘEDU\nOD 9 DO 11 HODIN\nNA FĚŘE\nPokud jsi doma s dětmi a přivítala bys\nobčas společnost nebo se chceš\nseznámit, rády tě kdykoliv uvítáme.\nKONTAKT CPR 733 741 636\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
+ },
+ "ocr-50bc9fd737": {
+  "at": "2026-12-10T02:30:13.509Z",
+  "text": "Vánoce 2026\nVÁNOČNÍ BOHOSLUŽBY A AKCE\nve farnosti Valašské Meziříčí\n19. PROSINCE PŘEDVÁNOČNÍ ZPOVÍDÁNÍ 9:00 - 11:00\n20. PROSINCE ŽIVÝ BETLÉM NA NÁMĚSTÍ 14:30\n24. PROSINCE MŠE SVATÁ S CIMBÁLOVKOU 15:00\nMŠE SVATÁ 22:00, 24:00\n25. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\n26. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30\nMŠE SVATÁ V HRACHOVCI 10:00\n27. PROSINCE MŠE SVATÁ S OBNOVOU MANŽELSKÝCH SLIBŮ\n6:30, 8:00, 9:30, 18:30\nKONCERT SCHOLY A SCHOLIČKY 15:30\n28. PROSINCE PUTOVÁNÍ PO KAPLIČKÁCH 10:00\n31. PROSINCE MŠE SVATÁ NA PODĚKOVÁNÍ\nZA UPLNÝLÝ ROK 15:30\n1. LEDNA MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\nMŠE SVATÁ V KRHOVÉ 16:00"
  },
  "ocr-57a4224690": {
   "at": "2026-12-08T02:30:07.672Z",
@@ -18674,6 +19046,10 @@
  "ocr-7442059da8": {
   "at": "2026-11-29T02:30:14.222Z",
   "text": "FARNÍ PLES\n16. LEDNA 2027\nOD 19:30\nKD HRACHOVEC"
+ },
+ "ocr-76a70a70e4": {
+  "at": "2026-12-10T02:31:19.344Z",
+  "text": ""
  },
  "ocr-7934a5bebb": {
   "at": "2026-11-17T10:43:12.007Z",
@@ -18755,6 +19131,10 @@
   "at": "2026-11-17T10:44:13.695Z",
   "text": "Biblické\ntance 2026\nPŘIHLÁŠENÍ\nTERMÍNY\n12. ledna v 18 h\n16. února v 17 h\n16. března v 18 h\n20. dubna v 18 h\n18. května v 18 h\n15. června v 18 h\n14. září v 18 h\n12. října v 18 h\n23. listopadu v 18 h\n14. prosince v 18 h\nNA KAŽDÝ\nTERMÍN\nJE NUTNÉ\nPŘIHLÁŠENÍ\nFARA VALAŠSKÉ MEZIRÍČÍ\nSPOLEČENSKÁ MÍSTNOST CPR\ncprvalasskemezirici@ado.cz\n605 552 728\n733 741 636\nwww.valmez.dcpr.cz\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
  },
+ "ocr-a7d57ec466": {
+  "at": "2026-12-10T02:30:07.644Z",
+  "text": "Vánoce 2026\nVÁNOČNÍ BOHOSLUŽBY A AKCE\nve farnosti Valašské Meziříčí\n19. PROSINCE PŘEDVÁNOČNÍ ZPOVÍDÁNÍ 9:00 - 11:00\n20. PROSINCE ŽIVÝ BETLÉM NA NÁMĚSTÍ 14:30\n24. PROSINCE MŠE SVATÁ S CIMBÁLOVKOU 15:00\nMŠE SVATÁ 22:00, 24:00\n25. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\n26. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30\nMŠE SVATÁ V HRACHOVCI 10:00\n27. PROSINCE MŠE SVATÁ S OBNOVOU MANŽELSKÝCH SLIBŮ\n6:30, 8:00, 9:30, 18:30\nKONCERT SCHOLY A SCHOLIČKY 15:30\n28. PROSINCE PUTOVÁNÍ PO KAPLIČKÁCH 10:00\n31. PROSINCE MŠE SVATÁ NA PODĚKOVÁNÍ\nZA UPLNULÝ ROK 15:30\n1. LEDNA MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\nMŠE SVATÁ V KRHOVÉ 16:00"
+ },
  "ocr-a7f8c76dc5": {
   "at": "2026-11-29T02:31:01.645Z",
   "text": "Farnost Choryně\nzve na\nRORÁTNÍ MŠE SVATÉ\nKaždou adventní sobotu v 6.45 hod.\nLucerničky budou k dispozici v chodbě kostela.\nPo mši bude na faře pro děti\npřipravená snídaně."
@@ -18835,6 +19215,10 @@
   "at": "2026-11-17T11:21:03.590Z",
   "text": "GALERIE\nKOSTNICE\n18. 7. - 16. 8. 2026\nNAD HLADINOU\nA POD HLADINOU ZEMĚ\nGABRIELA NOVÁKOVÁ\nVýstava probíhá v Galerii Kostnice\nve farské zahradě v Rožnově pod Radhoštěm"
  },
+ "ocr-e795b655aa": {
+  "at": "2026-12-10T02:32:12.506Z",
+  "text": "„Verím, že môj Vykupiteľ žije,\nverím, že v posledný deň\nvstanem z prachu zeme.\nVstanem z mŕtvych a uvidím Boha\nsvojho Spasiteľa“\n\nV nádeji na vzkriesenie Vám oznamujeme, že do večnosti\nbol Pánom povolaný náš drahý\nvdp. Marián Pagáč\nktorý zomrel zaopatrený svätostami\ndňa 08.12.2026, vo veku 75 rokov.\n\nSvätá omša za nášho drahého bude slávená\nvo štvrtok 10.12.2026 o 14:00 hod.\nvo farskom kostole v Horovciach.\n\nPohrebné obrady budú následne pokračovať\no 14:45 hod. v Dome smútku – Horovce.\n\n„Odpočinutie večné daj mu ó Pane“\n\nSmútiaca rodina\n\nADVENT"
+ },
  "ocr-e7b6a4fd09": {
   "at": "2026-11-20T13:22:37.430Z",
   "text": "IHS"
@@ -18846,6 +19230,10 @@
  "ocr-eda45c5eb7": {
   "at": "2026-11-29T02:30:15.783Z",
   "text": "ŘÍMSKOKATOLICKÁ FARNOST\nVALAŠSKÉ MEZÍŘÍČÍ\nVAS SRDEČNĚ ZVE NA\nFARNÍ PLES\n16. LEDNA 2027\nOD 19:30\nKD HRACHOVEC\n400 KČ PRO 1 OSOBU\n300 KČ STUDENTI SŠ A VŠ\nDO 25 LET\nV CENĚ JE ZAHRNUTO:\n• PŘÍPITEK\n• VEČEŘE\n• SLOSOVATELNÝ LÍSTEK DO TOMBOLY\nPŘEDPRODEJ VSTUPENEK:\nV NEDĚLI 6.12.2026\npo mši sv. v 8:00 a 9:30 na faře.\nProdej vstupenek 13.12. a 20.12.\npo mši sv. v 8:00 a 9:30 na faře.\nKontakt: Mária Pancisynová 775 115 894\nTANEČNÍ SOUTĚŽ\nO FARNÍ STŘEVÍČEK\nO HUDEBNÍ DOPROVOD SE POSTÁRA\nKAPELA CELEBRO\n„Ať se radují a veselí v tobě všichni, kdo tě hledají.“\n(Žalm 40,17)\nOFICIÁLNÍ WEB KAPELY ZDE:"
+ },
+ "ocr-ef96ded914": {
+  "at": "2026-12-10T02:30:53.084Z",
+  "text": ""
  },
  "ocr-fce88a1c47": {
   "at": "2026-12-01T02:30:09.275Z",
