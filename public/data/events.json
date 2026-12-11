@@ -3908,12 +3908,14 @@
   },
   {
    "organizers": [
-    "roznov"
+    "roznov",
+    "hutisko"
    ],
    "id": "roznov-071359b878",
    "source": "roznov",
    "sources": [
-    "roznov"
+    "roznov",
+    "hutisko"
    ],
    "title": "Navštívení",
    "start": "2026-12-12T16:30",
@@ -3931,7 +3933,13 @@
     "vánoční",
     "hra",
     "rožnov",
-    "Vánoce"
+    "Vánoce",
+    "divadlo",
+    "představení",
+    "tolstoj"
+   ],
+   "altTitles": [
+    "Divadelní představení Navštívení"
    ]
   },
   {
@@ -4061,7 +4069,7 @@
    "allDay": false,
    "location": "fara Veselá",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční svátost smíření pro všechny věřící, koná se ve čtvrtek 17. prosince od 15 do 17 hodin.",
+   "description": "Předvánoční svátost smíření otevřená všem věřícím, koná se ve čtvrtek 17. prosince od 15 do 17 hodin v kostele sv. Antonína Padua.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4071,8 +4079,8 @@
     "zpovídání",
     "předvánoční",
     "Vánoce",
-    "confession",
-    "pre-christmas"
+    "zpověď",
+    "smíření"
    ],
    "altTitles": [
     "Předvánoční svátost smíření"
@@ -4631,6 +4639,33 @@
   },
   {
    "organizers": [
+    "hutisko"
+   ],
+   "id": "hutisko-1ffbf5cefd",
+   "source": "hutisko",
+   "sources": [
+    "hutisko"
+   ],
+   "title": "Benefiční večer štědrosti",
+   "start": "2027-01-08T19:30",
+   "end": "2027-01-08T21:30",
+   "allDay": false,
+   "location": "Kongresové centrum, Zlín",
+   "url": "https://www.farnosthutisko.cz/aktuality/",
+   "description": "Benefiční večer s hudebními tělesy a hosty, součástí Jubilejního roku vděčnosti.",
+   "recurring": false,
+   "categories": [
+    "charita",
+    "kultura"
+   ],
+   "tags": [
+    "benefice",
+    "charita",
+    "hudba"
+   ]
+  },
+  {
+   "organizers": [
     "cpr"
    ],
    "id": "zasova-2dd04b74ca",
@@ -4998,6 +5033,35 @@
     "kurz",
     "2027",
     "snoubenci"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
+   "id": "cpr-bcc568c859",
+   "source": "cpr",
+   "sources": [
+    "cpr"
+   ],
+   "title": "Postní duchovní obnova pro dívky",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "allDay": true,
+   "location": "fara Kelč",
+   "url": "https://www.valmez.dcpr.cz/programy/pro-deti/36-hlavni_strana/554-duchovn%C3%AD-obnova-pro-d%C3%ADvky-9-15-let.html",
+   "description": "Postní duchovní obnova určená dívkám 9‑15 let, koná se ve farní obci Kelč. Přihlášky jsou otevřeny do 29. 1. 2027.",
+   "image": "https://www.valmez.dcpr.cz/images/_2027_DUCHOVN_OBNOVA_PRO_DVKY_1.png",
+   "recurring": false,
+   "categories": [
+    "duchovni",
+    "deti"
+   ],
+   "tags": [
+    "postni",
+    "obnova",
+    "divky",
+    "Velikonoce"
    ]
   },
   {

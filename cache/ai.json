@@ -3052,6 +3052,10 @@
    }
   ]
  },
+ "ex-0b3051907c": {
+  "at": "2026-12-11T02:30:09.169Z",
+  "events": []
+ },
  "ex-0e7e9f7eb3": {
   "at": "2026-11-21T02:32:00.515Z",
   "events": [
@@ -3294,6 +3298,74 @@
     ],
     "image": null,
     "quote": "23. 9."
+   }
+  ]
+ },
+ "ex-0f6a021cce": {
+  "at": "2026-12-11T02:30:48.095Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "P. Bedřich Horák přednesel biblickou přednášku po mši svaté. Akce je určena široké veřejnosti.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "biblická",
+     "horák"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "příští pátek 11.12.2026 ... v 18:45 hodin"
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": "Arcidiecéze Olomoucká",
+    "summary": "Benefiční večer s hudebními tělesy a hosty, součástí Jubilejního roku vděčnosti.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "benefice",
+     "charita",
+     "hudba"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně"
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": "Nahé divadlo",
+    "summary": "Divadelní představení inspirované povídkou Lva Tolstého v provedení Nahého divadla.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "představení",
+     "tolstoj"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "sobotu 12. prosince v 16:30 hodin"
    }
   ]
  },
@@ -3544,6 +3616,10 @@
     "quote": "termíny: 15. března 2027"
    }
   ]
+ },
+ "ex-150d1e2053": {
+  "at": "2026-12-11T02:30:08.514Z",
+  "events": []
  },
  "ex-155b39022c": {
   "at": "2026-12-01T02:32:46.307Z",
@@ -12441,6 +12517,33 @@
    }
   ]
  },
+ "ex-a37e9b79ce": {
+  "at": "2026-12-11T02:31:23.264Z",
+  "events": [
+   {
+    "title": "Postní duchovní obnova pro dívky",
+    "date": "2027-02-12",
+    "endDate": "2027-02-14",
+    "time": null,
+    "endTime": null,
+    "location": "fara Kelč",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Postní duchovní obnova určená dívkám 9‑15 let, koná se ve farní obci Kelč. Přihlášky jsou otevřeny do 29. 1. 2027.",
+    "categories": [
+     "duchovni",
+     "deti"
+    ],
+    "tags": [
+     "postni",
+     "obnova",
+     "divky"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "12.-14. února 2027"
+   }
+  ]
+ },
  "ex-a4f5bf05be": {
   "at": "2026-11-17T10:40:25.979Z",
   "events": []
@@ -16844,6 +16947,32 @@
    }
   ]
  },
+ "ex-e2cd46ed4e": {
+  "at": "2026-12-11T02:30:51.249Z",
+  "events": [
+   {
+    "title": "Předvánoční svátost smíření",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "farní kostel sv. Antonína Padua, Dolní Bečva",
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "Předvánoční svátost smíření otevřená všem věřícím, koná se ve čtvrtek 17. prosince od 15 do 17 hodin v kostele sv. Antonína Padua.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "předvánoční",
+     "zpověď",
+     "smíření"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V NAŠEM KOSTELE PROBĚHNE VE ČTVRTEK 17. PROSINCE OD 15 DO 17 HODIN."
+   }
+  ]
+ },
  "ex-e3c2fa8109": {
   "at": "2026-11-20T02:32:55.998Z",
   "events": [
@@ -19238,5 +19367,9 @@
  "ocr-fce88a1c47": {
   "at": "2026-12-01T02:30:09.275Z",
   "text": "Společenství živého růžence\nprosinec 2026\n1. skupina\n2. skupina\nRadostný růženec\nkterého jsi z Ducha Svatého počala\ns kterým jsi Alžbětu navštívila\nkterého jsi v Betlémě porodila\nkterého jsi v chrámě obětovala\nkterého jsi v chrámě nalezla\nKrůpová J.\nPospěchová Š.\nHajdová L.\nMaleňáková S.\nMaleňák M.\nPlandorová B.\nKutálek F.\nEremiášová J.\nKrůpa J.\nTkáčová T.\nRůženec světla\nkterý byl pokřtěn v Jordánu\nkterý zjevil v Káně svou božskou moc\nkterý hlásal Boží království a vyzýval k pokání\nkterý na hoře Proměnění zjevil svou slávu\nkterý ustanovil Eucharistii\nFajtová L.\nMikulenková A.\nSadílková V.\nBorovičková B.\nPavlica Č.\nLegnavský J.\nMachová Z.\nReková M.\nChládková A.\nKoleček M.\nBolestný růženec\nkterý se pro nás krví potil\nkterý byl pro nás bičován\nkterý byl pro nás trním korunován\nkterý pro nás nesl těžký kříž\nkterý byl pro nás ukřižován\nZátopková V.\nKolečková Jan.\nHošťálková A.\nJakešová V.\nPavlicová I.\nZátopek J.\nFilustková B.\nBorovička M.\nMachová B.\nHrubá I.\nSlavný růženec\nkterý z mrtvých vstal\nkterý na nebe vstoupil\nkterý Ducha Svatého seslal\nkterý tě, Panno, do nebe vzal\nkterý tě v nebi korunoval\nPoláchová Z.\nKolečková Jar.\nZvoníčková V.\nVojkůvková M.\nPečenková V.\nTkáč V.\nTkáčová E.\nDobešová M.\nFilustková L.\nTkáčová M.\nKaždý člen se modlí v jednom měsíci denně jeden desátek živého růžence.\nObvyklý úvod a závěr se modlí jen první a poslední z pětice."
+ },
+ "ocr-ff8966d5cd": {
+  "at": "2026-12-11T02:30:57.283Z",
+  "text": "Centrum pro rodinu Valašské Meziříčí zve na\npostní duchovní obnovu\npro dívky\nmotto:\nStaň se\nPOPELkou!\n12.-14. února 2027\n(pro dívky 9-15 let)\nfara Kelč\npovede: s. Markéta a s. Sofie z Kongregace\nMilosrdných sester sv. Kříže\nPŘIHLÁŠENÍ do 29. 1. 2027 zde\n(nebo do naplnění kapacity)\nplná cena: 900,- Kč\nsponzorovaná cena: 700,- Kč\n605 552 728\n733 741 636\ncprvalasskemezirici@ado.cz\nwww.valmez.dcpr.cz\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
  }
 }
