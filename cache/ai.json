@@ -131,6 +131,12 @@
    "duchovni"
   ]
  },
+ "cl-15396d60b9": {
+  "keep": true,
+  "categories": [
+   "charita"
+  ]
+ },
  "cl-15f8838a0d": {
   "keep": true,
   "categories": [
@@ -12423,6 +12429,10 @@
    }
   ]
  },
+ "ex-9e0ae51f0c": {
+  "at": "2026-12-12T02:30:49.580Z",
+  "events": []
+ },
  "ex-a2375fd4a7": {
   "at": "2026-11-20T13:27:53.451Z",
   "events": []
@@ -17822,6 +17832,71 @@
  "ex-f1a292176a": {
   "at": "2026-11-20T13:25:22.718Z",
   "events": []
+ },
+ "ex-f1ef9d51fa": {
+  "at": "2026-12-12T02:30:46.222Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "P. Bedřich Horák přednesel biblickou přednášku po mši svaté.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "bedřich horák"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11. 12. v 18:45 hodin."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": null,
+    "summary": "Benefiční večer spojený s hudebními tělesy a hosty, součástí Jubilejního roku vděčnosti.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "benefice",
+     "hudba"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Benefiční večer štědrosti ... 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": "Nahé divadlo",
+    "summary": "Divadelní představení inspirované povídkou Lva Tolstého v podání Nahého divadla.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "nahé divadlo"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Divadelní představení Navštívení ... v sobotu 12. prosince v 16:30 hodin."
+   }
+  ]
  },
  "ex-f45126a634": {
   "at": "2026-11-26T09:48:58.596Z",

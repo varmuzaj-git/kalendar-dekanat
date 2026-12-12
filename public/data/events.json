@@ -3908,14 +3908,12 @@
   },
   {
    "organizers": [
-    "roznov",
-    "hutisko"
+    "roznov"
    ],
    "id": "roznov-071359b878",
    "source": "roznov",
    "sources": [
-    "roznov",
-    "hutisko"
+    "roznov"
    ],
    "title": "Navštívení",
    "start": "2026-12-12T16:30",
@@ -3933,13 +3931,7 @@
     "vánoční",
     "hra",
     "rožnov",
-    "Vánoce",
-    "divadlo",
-    "představení",
-    "tolstoj"
-   ],
-   "altTitles": [
-    "Divadelní představení Navštívení"
+    "Vánoce"
    ]
   },
   {
@@ -4054,14 +4046,12 @@
   },
   {
    "organizers": [
-    "zasova",
-    "dolnibecva"
+    "zasova"
    ],
    "id": "zasova-c70e78950f",
    "source": "zasova",
    "sources": [
-    "zasova",
-    "dolnibecva"
+    "zasova"
    ],
    "title": "Předvánoční zpovídání",
    "start": "2026-12-17T15:30",
@@ -4069,7 +4059,7 @@
    "allDay": false,
    "location": "fara Veselá",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční svátost smíření otevřená všem věřícím, koná se ve čtvrtek 17. prosince od 15 do 17 hodin v kostele sv. Antonína Padua.",
+   "description": "Předvánoční zpovídání v farnosti Veselá.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4078,12 +4068,7 @@
    "tags": [
     "zpovídání",
     "předvánoční",
-    "Vánoce",
-    "zpověď",
-    "smíření"
-   ],
-   "altTitles": [
-    "Předvánoční svátost smíření"
+    "Vánoce"
    ]
   },
   {
@@ -4616,6 +4601,30 @@
   },
   {
    "organizers": [
+    "vb"
+   ],
+   "id": "vb-c712a2c421",
+   "source": "vb",
+   "sources": [
+    "vb"
+   ],
+   "title": "Tříkrálová sbírka 2027 – Valašská Bystřice",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "allDay": true,
+   "url": "https://farnostvb.cz/akce/trikralova-sbirka-2027-valasska-bystrice/",
+   "description": "se v naší obci koná v pátek 8. ledna 2027.\n\nV 16.00 je pro koledníky mše svatá ve farním kostele, poté se jednotlivé skupinky s vedoucími rozejdou do vašich domovů.",
+   "image": "https://farnostvb.cz/wp-content/uploads/2026/12/trikralova_sbirka_2027_web-400x500.webp",
+   "recurring": false,
+   "categories": [
+    "charita"
+   ],
+   "tags": [
+    "tříkrálová sbírka"
+   ]
+  },
+  {
+   "organizers": [
     "roznov"
    ],
    "id": "roznov-dbcd5e9295",
@@ -4636,33 +4645,6 @@
     "charita"
    ],
    "tags": []
-  },
-  {
-   "organizers": [
-    "hutisko"
-   ],
-   "id": "hutisko-1ffbf5cefd",
-   "source": "hutisko",
-   "sources": [
-    "hutisko"
-   ],
-   "title": "Benefiční večer štědrosti",
-   "start": "2027-01-08T19:30",
-   "end": "2027-01-08T21:30",
-   "allDay": false,
-   "location": "Kongresové centrum, Zlín",
-   "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Benefiční večer s hudebními tělesy a hosty, součástí Jubilejního roku vděčnosti.",
-   "recurring": false,
-   "categories": [
-    "charita",
-    "kultura"
-   ],
-   "tags": [
-    "benefice",
-    "charita",
-    "hudba"
-   ]
   },
   {
    "organizers": [
