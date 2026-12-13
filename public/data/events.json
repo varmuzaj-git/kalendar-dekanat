@@ -3829,6 +3829,31 @@
   },
   {
    "organizers": [
+    "hutisko"
+   ],
+   "id": "hutisko-dd4dbef9c9",
+   "source": "hutisko",
+   "sources": [
+    "hutisko"
+   ],
+   "title": "Biblická přednáška P. Bedřicha Horáka",
+   "start": "2026-12-11T18:45",
+   "end": "2026-12-11T20:45",
+   "allDay": false,
+   "url": "https://www.farnosthutisko.cz/aktuality/",
+   "description": "Biblická přednáška pana Bedřicha Horáka se uskuteční v pátek 11. prosince 2026 v 18:45.",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "přednáška",
+    "biblická",
+    "horák"
+   ]
+  },
+  {
+   "organizers": [
     "choryne"
    ],
    "id": "choryne-36a4f9e27c",
@@ -3908,12 +3933,14 @@
   },
   {
    "organizers": [
-    "roznov"
+    "roznov",
+    "hutisko"
    ],
    "id": "roznov-071359b878",
    "source": "roznov",
    "sources": [
-    "roznov"
+    "roznov",
+    "hutisko"
    ],
    "title": "Navštívení",
    "start": "2026-12-12T16:30",
@@ -3931,7 +3958,13 @@
     "vánoční",
     "hra",
     "rožnov",
-    "Vánoce"
+    "Vánoce",
+    "divadlo",
+    "navštívení",
+    "nahé divadlo"
+   ],
+   "altTitles": [
+    "Divadelní představení Navštívení"
    ]
   },
   {
@@ -3994,34 +4027,6 @@
   },
   {
    "organizers": [
-    "cpr"
-   ],
-   "id": "cpr-4b5cc56b69",
-   "source": "cpr",
-   "sources": [
-    "cpr"
-   ],
-   "title": "Biblické tance",
-   "start": "2026-12-14T18:00",
-   "end": "2026-12-14T20:00",
-   "allDay": false,
-   "location": "Společenská místnost CPR, Valašské Meziříčí",
-   "url": "https://www.valmez.dcpr.cz/nekategorizovan%C3%BD-obsah/440-biblick%C3%A9-tance-2026.html",
-   "description": "Biblické tance – společenská taneční setkání s biblickou tematikou, konané v společenské místnosti CPR v Valašském Meziříčí.",
-   "image": "https://www.valmez.dcpr.cz/images/obrazky/BIBLICK_TANCE_2026_1.png",
-   "recurring": false,
-   "categories": [
-    "kultura",
-    "vzdelavani"
-   ],
-   "tags": [
-    "biblické tance",
-    "tance",
-    "společenská"
-   ]
-  },
-  {
-   "organizers": [
     "dekanat"
    ],
    "id": "rucne-8b124eac70",
@@ -4046,12 +4051,14 @@
   },
   {
    "organizers": [
-    "zasova"
+    "zasova",
+    "dolnibecva"
    ],
    "id": "zasova-c70e78950f",
    "source": "zasova",
    "sources": [
-    "zasova"
+    "zasova",
+    "dolnibecva"
    ],
    "title": "Předvánoční zpovídání",
    "start": "2026-12-17T15:30",
@@ -4059,16 +4066,23 @@
    "allDay": false,
    "location": "fara Veselá",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Předvánoční zpovídání v farnosti Veselá.",
+   "description": "Předvánoční svátost smíření pro všechny věřící, konaná v kostele sv. Antonína Padua v Dolní Bečvě.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
-    "zpoved"
+    "zpoved",
+    "duchovni"
    ],
    "tags": [
     "zpovídání",
     "předvánoční",
-    "Vánoce"
+    "Vánoce",
+    "confession",
+    "pre-christmas",
+    "dolni-becva"
+   ],
+   "altTitles": [
+    "Předvánoční svátost smíření"
    ]
   },
   {
@@ -5128,6 +5142,34 @@
     "kurz",
     "2027",
     "snoubenci"
+   ]
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
+   "id": "cpr-77c45cf354",
+   "source": "cpr",
+   "sources": [
+    "cpr"
+   ],
+   "title": "Zimní duchovní obnova pro rodiny",
+   "start": "2027-03-11",
+   "end": "2027-03-14",
+   "allDay": true,
+   "location": "Chata u Rotterů, Dolní Moravice, Rýmařov",
+   "url": "https://www.valmez.dcpr.cz/programy/pro-deti/36-hlavni_strana/555-zimn%C3%AD-duchovn%C3%AD-obnova.html",
+   "description": "Vícedenní duchovní obnova na sjezdovce určená rodinám s dětmi i dospělými. Program zahrnuje modlitby, společné aktivity a ubytování v chatě u Rotterů.",
+   "image": "https://www.valmez.dcpr.cz/images/Zimn_pobyt_pro_rodiny_4_1.jpg",
+   "recurring": false,
+   "categories": [
+    "duchovni",
+    "rodina"
+   ],
+   "tags": [
+    "duchovni",
+    "rodiny",
+    "zimni"
    ]
   },
   {
