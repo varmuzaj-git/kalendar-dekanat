@@ -1933,6 +1933,7 @@
  "dup-acf0db99d5": false,
  "dup-b84068407b": false,
  "dup-bc106776cd": false,
+ "dup-bcdc6d2752": false,
  "dup-c16d48c843": false,
  "dup-c28c1d879c": false,
  "dup-c45e672e95": true,
@@ -7430,6 +7431,33 @@
    }
   ]
  },
+ "ex-5299adadf7": {
+  "at": "2026-12-14T02:30:09.219Z",
+  "events": [
+   {
+    "title": "Adventní koncert",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "13:30",
+    "endTime": null,
+    "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
+    "organizer": "fara Rožnov pod Radhoštěm",
+    "summary": "Adventní koncert s Beskydským orchestrem a Coro Valacco, jehož výtěžek bude věnován neziskové organizaci Naděje, pobočka Rožnov pod Radhoštěm.",
+    "categories": [
+     "kultura",
+     "charita"
+    ],
+    "tags": [
+     "advent",
+     "koncert",
+     "naděje"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "20. 12. 2026"
+   }
+  ]
+ },
  "ex-52d71d35c1": {
   "at": "2026-11-17T10:43:00.086Z",
   "events": [
@@ -12488,6 +12516,74 @@
   "at": "2026-12-12T02:30:49.580Z",
   "events": []
  },
+ "ex-a1c29215a4": {
+  "at": "2026-12-14T02:30:51.718Z",
+  "events": [
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": "Arcidiecéze",
+    "summary": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti 2027, s hudebními tělesy a hosty, proběhne 8. ledna 2027 v Kongresovém centru ve Zlíně.",
+    "categories": [
+     "kultura",
+     "charita"
+    ],
+    "tags": [
+     "benefice",
+     "hudba",
+     "charita"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Těšíme se na společné setkání 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov pod Radhoštěm",
+    "organizer": "Nahé divadlo",
+    "summary": "Divadelní představení Navštívení, inspirované povídkou Lva Tolstého, v provedení Nahého divadla, se uskuteční 12. prosince 2026 v 16:30 v pastoračním centru v Rožnově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "tolstoj",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Můžete ho vidět v provedení Nahého divadla v pastoračním centru v Rožnově v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Biblická přednáška Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "Biblická přednáška P. Bedřicha Horáka se koná po mši svaté v pátek 11. prosince 2026 v 18:45.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "biblická",
+     "přednáška"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zveme vás na další biblickou přednášku P. Bedřicha Horáka, která se bude konat příští pátek 11.12.2026 po mši svaté v 18:45 hodin."
+   }
+  ]
+ },
  "ex-a2375fd4a7": {
   "at": "2026-11-20T13:27:53.451Z",
   "events": []
@@ -16511,6 +16607,33 @@
   "at": "2026-11-18T02:41:52.925Z",
   "events": []
  },
+ "ex-d94be7fc9e": {
+  "at": "2026-12-14T02:30:11.064Z",
+  "events": [
+   {
+    "title": "3. adventní koncert",
+    "date": "2026-12-13",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Koncert žáků a souborů ZUŠ Rožnov pod Radhoštěm v Kostele Všech svatých. Výtěžek bude věnován charitativní organizaci Iskéře o.p.s.",
+    "categories": [
+     "kultura",
+     "charita"
+    ],
+    "tags": [
+     "advent",
+     "koncert",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "13. 12. 2026"
+   }
+  ]
+ },
  "ex-d97342fbc8": {
   "at": "2026-11-20T13:28:45.412Z",
   "events": []
@@ -19293,6 +19416,10 @@
   "at": "2026-11-17T12:59:17.874Z",
   "text": "2026/27\nKLUB MAMINEK\nZVEME TĚ NA SETKÁNÍ\nVE STŘEDU\nOD 9 DO 11 HODIN\nNA FĚŘE\nPokud jsi doma s dětmi a přivítala bys\nobčas společnost nebo se chceš\nseznámit, rády tě kdykoliv uvítáme.\nKONTAKT CPR 733 741 636\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
  },
+ "ocr-4ec5ea0902": {
+  "at": "2026-12-14T02:30:07.556Z",
+  "text": "ZuS\n4.\nadventní\nkoncert\n20. 12. 2026\n13.30\nV programu vystoupí\nBeskydský orchestr\na Coro Valacco\nVýtěžek sbírky bude\nvěnován: neziskové\norganizaci Naděje,\npobočka Rožnov p. R.\nKostel Všech svatých\nRožnov p. R."
+ },
  "ocr-50bc9fd737": {
   "at": "2026-12-10T02:30:13.509Z",
   "text": "Vánoce 2026\nVÁNOČNÍ BOHOSLUŽBY A AKCE\nve farnosti Valašské Meziříčí\n19. PROSINCE PŘEDVÁNOČNÍ ZPOVÍDÁNÍ 9:00 - 11:00\n20. PROSINCE ŽIVÝ BETLÉM NA NÁMĚSTÍ 14:30\n24. PROSINCE MŠE SVATÁ S CIMBÁLOVKOU 15:00\nMŠE SVATÁ 22:00, 24:00\n25. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\n26. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30\nMŠE SVATÁ V HRACHOVCI 10:00\n27. PROSINCE MŠE SVATÁ S OBNOVOU MANŽELSKÝCH SLIBŮ\n6:30, 8:00, 9:30, 18:30\nKONCERT SCHOLY A SCHOLIČKY 15:30\n28. PROSINCE PUTOVÁNÍ PO KAPLIČKÁCH 10:00\n31. PROSINCE MŠE SVATÁ NA PODĚKOVÁNÍ\nZA UPLNÝLÝ ROK 15:30\n1. LEDNA MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\nMŠE SVATÁ V KRHOVÉ 16:00"
@@ -19392,6 +19519,10 @@
  "ocr-8c327a9d87": {
   "at": "2026-12-07T02:49:08.237Z",
   "text": "SETKÁVÁNÍ DĚTÍ\nSDÍLENÍ\nKLUB MAMINEK\n9 - 11 h\nKAŽDOU STŘEDU\nFARA\nVALAŠSKÉ MEZÍŘÍČÍ\nKAŽDOU STŘEDU\nPASTORAČNÍ CENTRUM\nROŽNOV p./RADOHOŠTĚM\nMOŽNOST TVOŘENÍ\nKÁVA, ČAJ\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\n733 741 636, 605 552 728\nwww.valmez.dcpr.cz\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
+ },
+ "ocr-902e587756": {
+  "at": "2026-12-14T02:30:06.299Z",
+  "text": "4.\nadventní\nkoncert\n20. 12. 2026\n13.30\nV programu vystoupí\nBeskydský orchestr\na Coro Valacco\nVýtěžek sbírky bude\nvěnován: neziskové\norganizaci Naděje,\npobočka Rožnov p. R.\nKostel Všech svatých\nRožnov p. R."
  },
  "ocr-90882012f2": {
   "at": "2026-11-19T02:34:07.389Z",

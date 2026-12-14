@@ -3935,8 +3935,7 @@
     "rožnov",
     "Vánoce",
     "divadlo",
-    "navštívení",
-    "nahé divadlo"
+    "tolstoj"
    ],
    "altTitles": [
     "Divadelní představení Navštívení"
@@ -3988,16 +3987,17 @@
    "allDay": false,
    "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
    "url": "https://www.farnostroznov.cz/blog_clanek/treti-adventni-koncert-28639",
-   "description": "Koncert žáků a souborů ZUŠ Rožnov pod Radhoštěm, jehož výtěžek bude věnován organizaci Iskéře o.p.s.",
+   "description": "Koncert žáků a souborů ZUŠ Rožnov pod Radhoštěm v Kostele Všech svatých. Výtěžek bude věnován charitativní organizaci Iskéře o.p.s.",
    "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/blog/906_1796591424_848x477.png",
    "recurring": false,
    "categories": [
-    "kultura"
+    "kultura",
+    "charita"
    ],
    "tags": [
     "advent",
     "koncert",
-    "benefice"
+    "rožnov"
    ]
   },
   {
@@ -4220,6 +4220,34 @@
    "description": "Společná adventní aktivita pro děti i dospělé, během které se plní úkoly a každou neděli se na okna „domu farnosti“ nalepí žlutý papírek.",
    "altTitles": [
     "Adventní aktivita – rozsvěcování oken"
+   ]
+  },
+  {
+   "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-a9e20bbc7c",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "Adventní koncert",
+   "start": "2026-12-20T13:30",
+   "end": "2026-12-20T15:30",
+   "allDay": false,
+   "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
+   "url": "https://www.farnostroznov.cz/blog_clanek/adventni-koncert-pro-nadeji-28848",
+   "description": "Adventní koncert s Beskydským orchestrem a Coro Valacco, jehož výtěžek bude věnován neziskové organizaci Naděje, pobočka Rožnov pod Radhoštěm.",
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/blog/906_1797188164_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "charita"
+   ],
+   "tags": [
+    "advent",
+    "koncert",
+    "naděje"
    ]
   },
   {
@@ -4634,6 +4662,33 @@
     "charita"
    ],
    "tags": []
+  },
+  {
+   "organizers": [
+    "hutisko"
+   ],
+   "id": "hutisko-1ffbf5cefd",
+   "source": "hutisko",
+   "sources": [
+    "hutisko"
+   ],
+   "title": "Benefiční večer štědrosti",
+   "start": "2027-01-08T19:30",
+   "end": "2027-01-08T21:30",
+   "allDay": false,
+   "location": "Kongresové centrum, Zlín",
+   "url": "https://www.farnosthutisko.cz/aktuality/",
+   "description": "Benefiční večer štědrosti, součást zahájení Jubilejního roku vděčnosti 2027, s hudebními tělesy a hosty, proběhne 8. ledna 2027 v Kongresovém centru ve Zlíně.",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "charita"
+   ],
+   "tags": [
+    "benefice",
+    "hudba",
+    "charita"
+   ]
   },
   {
    "organizers": [
