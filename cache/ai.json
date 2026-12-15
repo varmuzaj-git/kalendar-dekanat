@@ -11548,6 +11548,33 @@
   "at": "2026-11-19T09:58:39.378Z",
   "events": []
  },
+ "ex-8b37d074dc": {
+  "at": "2026-12-15T02:30:07.670Z",
+  "events": [
+   {
+    "title": "Adventní koncert",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "13:30",
+    "endTime": null,
+    "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Adventní koncert s Beskydským orchestrem a Coro Valacco, konající se v Kostele Všech svatých v Rožnově pod Radhoštěm. Výtěžek bude věnován neziskové organizaci Naděje, pobočka Rožnov.",
+    "categories": [
+     "kultura",
+     "charita"
+    ],
+    "tags": [
+     "advent",
+     "koncert",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "20. 12. 2026"
+   }
+  ]
+ },
  "ex-8c19351d6c": {
   "at": "2026-12-10T02:31:19.933Z",
   "events": []
@@ -11986,6 +12013,91 @@
      "until": null
     },
     "quote": null
+   }
+  ]
+ },
+ "ex-97834f5419": {
+  "at": "2026-12-15T02:30:54.981Z",
+  "events": [
+   {
+    "title": "Předvánoční svátost smíření",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "kostel sv. Antonína, Dolní Bečva",
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "Předvánoční svátost smíření v kostele sv. Antonína v Dolní Bečvě.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "confession",
+     "pre-christmas"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "OD 15.00 DO 17.00 - PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V NAŠEM KOSTELE"
+   },
+   {
+    "title": "Předvánoční svátost smíření",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": "18:00",
+    "location": "kostel sv. Antonína, Zubří",
+    "organizer": null,
+    "summary": "Předvánoční svátost smíření v Zubří s třemi zpovědníky.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "confession",
+     "pre-christmas"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "OD 16.00 DO 18.00 - PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V ZUBŘÍ (3 ZPOVĚDNÍCI)"
+   },
+   {
+    "title": "Předvánoční svátost smíření",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "kostel sv. Antonína, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Předvánoční svátost smíření v Rožnově s devíti zpovědníky.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "confession",
+     "pre-christmas"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "OD 15.00 DO 17.00 - PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V ROŽNOVĚ (9 ZPOVĚDNÍKŮ)"
+   },
+   {
+    "title": "Tříkrálová sbírka",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "fara Dolní Bečva",
+    "organizer": null,
+    "summary": "Koledníci se mohou hlásit na Tříkrálovou sbírku, která proběhne 9. ledna 2027.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "charity",
+     "three-kings"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "KOLEDNÍCI NA TŘÍKRÁLOVOU SBÍRKU (9. LEDNA 2027) SE MOHOU HLÁSIT U ANTONÍNA PORUBY."
    }
   ]
  },
@@ -18894,6 +19006,74 @@
     ],
     "image": null,
     "quote": "5. prosince 2026"
+   }
+  ]
+ },
+ "ex-fcc0c231d0": {
+  "at": "2026-12-15T02:30:48.426Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "P. Bedřich Horák přednáší biblické téma v pátek po mši svaté.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "biblická",
+     "přednáška",
+     "horák"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11.12.2026 v 18:45 hodin."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov pod Radhoštěm",
+    "organizer": "farnost Rožnov",
+    "summary": "Divadelní představení inspirované Tolstého povídkou v pastoračním centru.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "navštívení",
+     "tolstoj"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Divadelní představení Navštívení ... v sobotu 12. prosince v 16:30 hodin."
+   },
+   {
+    "title": "Návštěva biskupa svatého Mikuláše",
+    "date": "2026-11-29",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "kostel, Hutisko",
+    "organizer": "farnost Hutisko",
+    "summary": "Biskup svatý Mikuláš přijde po mši svaté navštívit farní kostel.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "biskup",
+     "návštěva",
+     "mikuláš"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "28.11.2026 Příští neděli přijde do našeho kostela po mši svaté biskup svatý Mikuláš."
    }
   ]
  },
