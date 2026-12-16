@@ -50,6 +50,12 @@
   "keep": false,
   "categories": []
  },
+ "cl-085e6ece9b": {
+  "keep": true,
+  "categories": [
+   "kultura"
+  ]
+ },
  "cl-0a5ccae87d": {
   "keep": true,
   "categories": [
@@ -99,6 +105,12 @@
  "cl-1102b17aa2": {
   "keep": false,
   "categories": []
+ },
+ "cl-1212d6bdf2": {
+  "keep": true,
+  "categories": [
+   "kultura"
+  ]
  },
  "cl-12d2778273": {
   "keep": true,
@@ -425,6 +437,12 @@
   "keep": true,
   "categories": [
    "charita"
+  ]
+ },
+ "cl-3db09b98b4": {
+  "keep": true,
+  "categories": [
+   "kultura"
   ]
  },
  "cl-3ea8bfc2fb": {
@@ -1034,6 +1052,12 @@
   "keep": true,
   "categories": [
    "charita"
+  ]
+ },
+ "cl-97b8c7545f": {
+  "keep": true,
+  "categories": [
+   "kultura"
   ]
  },
  "cl-97fcffe488": {
@@ -1913,6 +1937,7 @@
  "dup-08ca8df259": false,
  "dup-0c42a5b38e": false,
  "dup-15034f2087": false,
+ "dup-1c12e0ad52": false,
  "dup-1e2973aa15": false,
  "dup-1fd1cd3955": false,
  "dup-231856046f": false,
@@ -11544,6 +11569,71 @@
    }
   ]
  },
+ "ex-89d421a982": {
+  "at": "2026-12-16T02:30:51.327Z",
+  "events": [
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": "farnost Hutisko",
+    "summary": "Benefiční akce spojená se zahájením Jubilejního roku vděčnosti 2027, otevřená veřejnosti.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "benefice",
+     "charita"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Těšíme se na společné setkání 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   },
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko",
+    "summary": "Biblická přednáška po mši svaté, určená široké veřejnosti.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "prednasky",
+     "bible"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "biblickou přednášku P. Bedřicha Horáka, která se bude konat příští pátek 11.12.2026 po mši svaté v 18:45 hodin."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov",
+    "organizer": "Nahé divadlo",
+    "summary": "Divadelní představení inspirované povídkou Lva Nikolajeviče Tolstého, otevřené veřejnosti.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "kultura"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Můžete ho vidět v provedení Nahého divadla v pastoračním centru v Rožnově v sobotu 12. prosince v 16:30 hodin."
+   }
+  ]
+ },
  "ex-8b1daa1957": {
   "at": "2026-11-19T09:58:39.378Z",
   "events": []
@@ -19812,6 +19902,10 @@
   "at": "2026-11-17T11:23:20.167Z",
   "text": "PODVODY\nA BEZPEČNOST\nSENIORŮ V SOUČASNÉ\nDOBĚ"
  },
+ "ocr-d27ba797d2": {
+  "at": "2026-12-16T02:30:04.173Z",
+  "text": "Vánoční\nkoncert\ncimbálové muziky\nALDAMÁŠ"
+ },
  "ocr-d3a1ec0d9b": {
   "at": "2026-11-17T11:21:42.609Z",
   "text": "DĚKÁNÁTNÍ\nSETKÁNÍ RODIN\nZAŠOVÁ"
@@ -19843,6 +19937,10 @@
  "ocr-e7b6a4fd09": {
   "at": "2026-11-20T13:22:37.430Z",
   "text": "IHS"
+ },
+ "ocr-ed47a27f5f": {
+  "at": "2026-12-16T02:30:04.789Z",
+  "text": "VÁNOČNÍ\nKONCERT\n29.12.2026\nv 17:00"
  },
  "ocr-ed9a4a7f7a": {
   "at": "2026-11-23T02:32:12.048Z",

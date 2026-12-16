@@ -3816,15 +3816,14 @@
    "end": "2026-12-11T20:45",
    "allDay": false,
    "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Biblická přednáška pana Bedřicha Horáka se uskuteční v pátek 11. prosince 2026 v 18:45.",
+   "description": "Biblická přednáška po mši svaté, určená široké veřejnosti.",
    "recurring": false,
    "categories": [
     "vzdelavani"
    ],
    "tags": [
-    "přednáška",
-    "biblická",
-    "horák"
+    "prednasky",
+    "bible"
    ]
   },
   {
@@ -3935,7 +3934,7 @@
     "rožnov",
     "Vánoce",
     "divadlo",
-    "tolstoj"
+    "kultura"
    ],
    "altTitles": [
     "Divadelní představení Navštívení"
@@ -4437,7 +4436,7 @@
    "allDay": false,
    "location": "fara Zašová",
    "url": "https://www.zasova.net/blog_clanek/program-na-vanoce-2026-a-novy-rok-2027-28129",
-   "description": "Koncert Zašovského chrámového sboru v Zašově.",
+   "description": "Jako host vystoupí Rožnovská schola.\nVánoční\nkoncert\ncimbálové muziky\nALDAMÁŠ",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1795068332_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4446,10 +4445,12 @@
    "tags": [
     "koncert",
     "vánoce",
-    "hudba"
+    "hudba",
+    "Vánoce"
    ],
    "altTitles": [
-    "Koncert"
+    "Koncert",
+    "Koncert cimbálové muziky Aldamáš"
    ]
   },
   {
@@ -4599,13 +4600,18 @@
    "allDay": false,
    "location": "Moniky Švandové Rožnov, farní kostel",
    "url": "https://farnostroznov.cz/udalost_detail.php?id=444502",
-   "description": "Koncert Moniky Švandové v kostele",
    "recurring": false,
    "categories": [
     "kultura"
    ],
    "tags": [
-    "koncert"
+    "koncert",
+    "Vánoce"
+   ],
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/akce/954_1797372058.jpg",
+   "description": "VÁNOČNÍ\nKONCERT\n29.12.2026\nv 17:00",
+   "altTitles": [
+    "Vánoční koncert"
    ]
   },
   {
@@ -4722,6 +4728,32 @@
     "charita"
    ],
    "tags": []
+  },
+  {
+   "organizers": [
+    "hutisko"
+   ],
+   "id": "hutisko-1ffbf5cefd",
+   "source": "hutisko",
+   "sources": [
+    "hutisko"
+   ],
+   "title": "Benefiční večer štědrosti",
+   "start": "2027-01-08T19:30",
+   "end": "2027-01-08T21:30",
+   "allDay": false,
+   "location": "Kongresové centrum, Zlín",
+   "url": "https://www.farnosthutisko.cz/aktuality/",
+   "description": "Benefiční akce spojená se zahájením Jubilejního roku vděčnosti 2027, otevřená veřejnosti.",
+   "recurring": false,
+   "categories": [
+    "charita",
+    "kultura"
+   ],
+   "tags": [
+    "benefice",
+    "charita"
+   ]
   },
   {
    "organizers": [
