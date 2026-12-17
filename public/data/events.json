@@ -3816,14 +3816,15 @@
    "end": "2026-12-11T20:45",
    "allDay": false,
    "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Biblická přednáška po mši svaté, určená široké veřejnosti.",
+   "description": "Biblická přednáška P. Bedřicha Horáka po mši svaté.",
    "recurring": false,
    "categories": [
     "vzdelavani"
    ],
    "tags": [
-    "prednasky",
-    "bible"
+    "biblická",
+    "přednáška",
+    "horák"
    ]
   },
   {
@@ -4744,7 +4745,7 @@
    "allDay": false,
    "location": "Kongresové centrum, Zlín",
    "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Benefiční akce spojená se zahájením Jubilejního roku vděčnosti 2027, otevřená veřejnosti.",
+   "description": "Benefiční akce spojená se zahájením Jubilejního roku vděčnosti 2027, s hudebními tělesy a hosty.",
    "recurring": false,
    "categories": [
     "charita",
@@ -4752,6 +4753,7 @@
    ],
    "tags": [
     "benefice",
+    "hudba",
     "charita"
    ]
   },
