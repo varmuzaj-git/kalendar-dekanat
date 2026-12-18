@@ -297,28 +297,6 @@
   },
   {
    "organizers": [
-    "vidce"
-   ],
-   "id": "vidce-7ce991bdaa",
-   "source": "vidce",
-   "sources": [
-    "vidce"
-   ],
-   "title": "Předvánoční zpovídání",
-   "start": "2025-12-18",
-   "end": "2025-12-18",
-   "allDay": true,
-   "url": "https://www.farnostvidce.cz/udalosti/predvanocni-zpovidani-3/",
-   "recurring": false,
-   "categories": [
-    "zpoved"
-   ],
-   "tags": [
-    "Vánoce"
-   ]
-  },
-  {
-   "organizers": [
     "vb"
    ],
    "id": "vb-f540effae7",
