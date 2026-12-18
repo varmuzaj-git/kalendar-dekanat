@@ -4150,15 +4150,15 @@
    "allDay": false,
    "location": "fara Valašské Meziříčí",
    "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
-   "description": "Předvánoční zpovídání v rámci vánočních akcí farnosti Valašské Meziříčí.",
+   "description": "Předvánoční zpovídání otevřené všem věřícím. Proběhne v prostorách farnosti Valašské Meziříčí.",
    "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
    "recurring": false,
    "categories": [
     "zpoved"
    ],
    "tags": [
-    "confession",
-    "christmas",
+    "zpoved",
+    "duchovni",
     "Vánoce"
    ]
   },
@@ -4318,16 +4318,15 @@
    "allDay": false,
    "location": "náměstí, Valašské Meziříčí",
    "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
-   "description": "Živý betlém vystavěný na náměstí ve Valašském Meziříčí jako součást vánočních oslav.",
+   "description": "Živý betlém bude vystaven na hlavním náměstí města. Akce je součástí vánočních tradic farnosti.",
    "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
    "recurring": false,
    "categories": [
     "kultura"
    ],
    "tags": [
-    "betlem",
-    "christmas",
-    "Vánoce"
+    "betlém",
+    "vánoce"
    ]
   },
   {
@@ -4514,7 +4513,7 @@
    "allDay": true,
    "location": "fara Valašské Meziříčí",
    "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
-   "description": "Mše svatá s obnovou manželských slibů, součást duchovních obnov farnosti.",
+   "description": "Duchovní obnova manželských slibů během mše svaté. Účastníci mohou obnovit své manželské závazky.",
    "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
    "recurring": false,
    "categories": [
@@ -4522,43 +4521,34 @@
     "rodina"
    ],
    "tags": [
-    "renewal",
-    "marriage"
+    "obnova",
+    "manželství"
    ]
   },
   {
    "organizers": [
-    "valmez",
     "zubri"
    ],
-   "id": "valmez-5f785e1da2",
-   "source": "valmez",
+   "id": "zubri-586a1778a2",
+   "source": "zubri",
    "sources": [
-    "valmez",
     "zubri"
    ],
-   "title": "Koncert školy a školičky",
-   "start": "2026-12-27T15:30",
-   "end": "2026-12-27T17:30",
+   "title": "Benefiční koncert",
+   "start": "2026-12-27T16:00",
+   "end": "2026-12-27T18:00",
    "allDay": false,
-   "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
-   "description": "Koncert dětí ze školy a školičky pořádaný farností Valašské Meziříčí.",
-   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
+   "location": "kostel sv. Kateřiny v Zubří",
+   "url": "https://www.farnostzubri.cz/udalosti/beneficni-koncert-ten-vanocni-cas/",
+   "image": "https://www.farnostzubri.cz/content/uploads/2026/12/2026-12-27-vanocni-beneficni-koncert-ten-vanocni-cas-723x1024.png",
    "recurring": false,
    "categories": [
     "kultura",
-    "deti",
     "charita"
    ],
    "tags": [
-    "concert",
-    "children",
-    "koncert",
-    "malá schola"
-   ],
-   "location": "kostel sv. Kateřiny v Zubří",
-   "altTitles": [
-    "Benefiční koncert"
+    "malá schola",
+    "koncert"
    ]
   },
   {
@@ -4574,15 +4564,17 @@
    "start": "2026-12-28T10:00",
    "end": "2026-12-28T12:00",
    "allDay": false,
+   "location": "Valašské Meziříčí",
    "url": "https://farnost-valmez.cz/blog_clanek/vanocni-bohosluzby-2026-28711",
-   "description": "Organizované putování po kapličkách v okolí Valašského Meziříčí.",
+   "description": "Pěší výprava po místních kapličkách v okolí Valašského Meziříčí. Vhodné pro rodiny i jednotlivce.",
    "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1796842372_848x477.png",
    "recurring": false,
    "categories": [
-    "pout"
+    "pout",
+    "rodina"
    ],
    "tags": [
-    "pilgrimage",
+    "pilgrimáž",
     "kapličky"
    ]
   },
@@ -4729,33 +4721,6 @@
     "charita"
    ],
    "tags": []
-  },
-  {
-   "organizers": [
-    "hutisko"
-   ],
-   "id": "hutisko-1ffbf5cefd",
-   "source": "hutisko",
-   "sources": [
-    "hutisko"
-   ],
-   "title": "Benefiční večer štědrosti",
-   "start": "2027-01-08T19:30",
-   "end": "2027-01-08T21:30",
-   "allDay": false,
-   "location": "Kongresové centrum, Zlín",
-   "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Benefiční akce spojená se zahájením Jubilejního roku vděčnosti 2027, s hudebními tělesy a hosty.",
-   "recurring": false,
-   "categories": [
-    "charita",
-    "kultura"
-   ],
-   "tags": [
-    "benefice",
-    "hudba",
-    "charita"
-   ]
   },
   {
    "organizers": [
@@ -4946,6 +4911,33 @@
    "tags": [
     "modlitby",
     "otců"
+   ]
+  },
+  {
+   "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-515842e6eb",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Jak číst Bibli",
+   "start": "2027-01-27T18:30",
+   "end": "2027-01-27T20:30",
+   "allDay": false,
+   "location": "fara, CPR",
+   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
+   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "přednáška",
+    "bible",
+    "čtení"
    ]
   },
   {
@@ -5251,6 +5243,33 @@
   },
   {
    "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-6f63e70bce",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Jak číst Bibli",
+   "start": "2027-02-26T18:30",
+   "end": "2027-02-26T20:30",
+   "allDay": false,
+   "location": "fara, CPR",
+   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
+   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "přednáška",
+    "bible",
+    "čtení"
+   ]
+  },
+  {
+   "organizers": [
     "cpr"
    ],
    "id": "cpr-77c45cf354",
@@ -5275,6 +5294,33 @@
     "duchovni",
     "rodiny",
     "zimni"
+   ]
+  },
+  {
+   "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-69c796b217",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Jak číst Bibli",
+   "start": "2027-03-19T18:30",
+   "end": "2027-03-19T20:30",
+   "allDay": false,
+   "location": "fara, CPR",
+   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
+   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "přednáška",
+    "bible",
+    "čtení"
    ]
   },
   {
@@ -5396,6 +5442,33 @@
    ]
   },
   {
+   "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-4d5781566d",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Jak číst Bibli",
+   "start": "2027-04-30T18:30",
+   "end": "2027-04-30T20:30",
+   "allDay": false,
+   "location": "fara, CPR",
+   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
+   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "přednáška",
+    "bible",
+    "čtení"
+   ]
+  },
+  {
    "organizers": [],
    "id": "svatky-3c110541e3",
    "source": "svatky",
@@ -5484,6 +5557,33 @@
   },
   {
    "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-bb4d061e2a",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Jak číst Bibli",
+   "start": "2027-05-28T18:30",
+   "end": "2027-05-28T20:30",
+   "allDay": false,
+   "location": "fara, CPR",
+   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
+   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "přednáška",
+    "bible",
+    "čtení"
+   ]
+  },
+  {
+   "organizers": [
     "cpr"
    ],
    "id": "choryne-d2b7b41bf5",
@@ -5537,6 +5637,33 @@
     "klub",
     "holky",
     "zeny"
+   ]
+  },
+  {
+   "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-5edf823a0b",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Jak číst Bibli",
+   "start": "2027-06-25T18:30",
+   "end": "2027-06-25T20:30",
+   "allDay": false,
+   "location": "fara, CPR",
+   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
+   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "vzdelavani"
+   ],
+   "tags": [
+    "přednáška",
+    "bible",
+    "čtení"
    ]
   },
   {

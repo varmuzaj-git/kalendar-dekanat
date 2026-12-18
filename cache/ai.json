@@ -11020,6 +11020,51 @@
    }
   ]
  },
+ "ex-8109c611d2": {
+  "at": "2026-12-18T02:31:07.058Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": "fara Hutisko",
+    "organizer": "farnost Hutisko",
+    "summary": "Biblická přednáška P. Bedřicha Horáka po mši svaté v hutiském kostele.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "biblická",
+     "přednáška"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka, která se bude konat příští pátek 11.12.2026 po mši svaté v 18:45 hodin."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Divadelní představení Navštívení v provedení Nahého divadla v pastoračním centru v Rožnově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "kultura"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Divadelní představení Navštívení, inspirované povídkou Lva Nikolajeviče Tolstého, můžete vidět v sobotu 12. prosince v 16:30 hodin."
+   }
+  ]
+ },
  "ex-81fcd533b9": {
   "at": "2026-11-27T02:33:19.356Z",
   "events": [
@@ -12824,6 +12869,111 @@
     ],
     "image": null,
     "quote": "2.9., 9. 9., 16. 9., 23. 9."
+   }
+  ]
+ },
+ "ex-9db62b7e20": {
+  "at": "2026-12-18T02:30:28.888Z",
+  "events": [
+   {
+    "title": "Předvánoční zpovídání",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "09:00",
+    "endTime": "11:00",
+    "location": "fara Valašské Meziříčí",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Předvánoční zpovídání otevřené všem věřícím. Proběhne v prostorách farnosti Valašské Meziříčí.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpoved",
+     "duchovni"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "19. PROSINCE PŘEDVÁNOČNÍ ZPOVÍDÁNÍ 9:00 - 11:00"
+   },
+   {
+    "title": "Živý betlém na náměstí",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "14:30",
+    "endTime": null,
+    "location": "náměstí, Valašské Meziříčí",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Živý betlém bude vystaven na hlavním náměstí města. Akce je součástí vánočních tradic farnosti.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "betlém",
+     "vánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "20. PROSINCE ŽIVÝ BETLÉM NA NÁMĚSTÍ 14:30"
+   },
+   {
+    "title": "Obnova manželských slibů",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "fara Valašské Meziříčí",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Duchovní obnova manželských slibů během mše svaté. Účastníci mohou obnovit své manželské závazky.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "obnova",
+     "manželství"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "27. PROSINCE MŠE SVATÁ S OBNOVOU MANŽELSKÝCH SLIBŮ 6:30, 8:00, 9:30, 18:30"
+   },
+   {
+    "title": "Koncert Scholy a scholíčky",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "15:30",
+    "endTime": null,
+    "location": "fara Valašské Meziříčí",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Koncert dětí z farní školy a scholíčků. Přijďte podpořit mladé talenty a nasát vánoční atmosféru.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "děti"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "27. PROSINCE KONCERT SCHOLY A SCHOLIČKY 15:30"
+   },
+   {
+    "title": "Putování po kapličkách",
+    "date": "2026-12-28",
+    "endDate": null,
+    "time": "10:00",
+    "endTime": null,
+    "location": "Valašské Meziříčí",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "Pěší výprava po místních kapličkách v okolí Valašského Meziříčí. Vhodné pro rodiny i jednotlivce.",
+    "categories": [
+     "pout"
+    ],
+    "tags": [
+     "pilgrimáž",
+     "kapličky"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "28. PROSINCE PUTOVÁNÍ PO KAPLIČKÁCH 10:00"
    }
   ]
  },
@@ -15426,6 +15576,137 @@
    }
   ]
  },
+ "ex-c158c85503": {
+  "at": "2026-12-18T02:30:09.915Z",
+  "events": [
+   {
+    "title": "Jak číst Bibli",
+    "date": "2027-01-27",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": null,
+    "location": "fara, CPR",
+    "organizer": null,
+    "summary": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "bible",
+     "čtení"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "27. LEDEN"
+   },
+   {
+    "title": "Jak číst Bibli",
+    "date": "2027-02-26",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": null,
+    "location": "fara, CPR",
+    "organizer": null,
+    "summary": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "bible",
+     "čtení"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "26. ÚNOR"
+   },
+   {
+    "title": "Jak číst Bibli",
+    "date": "2027-03-19",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": null,
+    "location": "fara, CPR",
+    "organizer": null,
+    "summary": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "bible",
+     "čtení"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "19. BŘEZEN"
+   },
+   {
+    "title": "Jak číst Bibli",
+    "date": "2027-04-30",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": null,
+    "location": "fara, CPR",
+    "organizer": null,
+    "summary": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "bible",
+     "čtení"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "30. DUBEN"
+   },
+   {
+    "title": "Jak číst Bibli",
+    "date": "2027-05-28",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": null,
+    "location": "fara, CPR",
+    "organizer": null,
+    "summary": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "bible",
+     "čtení"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "28. KVĚTEN"
+   },
+   {
+    "title": "Jak číst Bibli",
+    "date": "2027-06-25",
+    "endDate": null,
+    "time": "18:30",
+    "endTime": null,
+    "location": "fara, CPR",
+    "organizer": null,
+    "summary": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "bible",
+     "čtení"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "25. ČERVEN"
+   }
+  ]
+ },
  "ex-c2f7c0ab5b": {
   "at": "2026-11-18T02:40:12.989Z",
   "events": [
@@ -17547,6 +17828,10 @@
     "quote": "5. prosince 2026"
    }
   ]
+ },
+ "ex-e4336cbf2a": {
+  "at": "2026-12-18T02:30:24.075Z",
+  "events": []
  },
  "ex-e4c94da3de": {
   "at": "2026-11-19T02:32:35.083Z",
@@ -19807,6 +20092,10 @@
   "at": "2026-12-10T02:30:13.509Z",
   "text": "Vánoce 2026\nVÁNOČNÍ BOHOSLUŽBY A AKCE\nve farnosti Valašské Meziříčí\n19. PROSINCE PŘEDVÁNOČNÍ ZPOVÍDÁNÍ 9:00 - 11:00\n20. PROSINCE ŽIVÝ BETLÉM NA NÁMĚSTÍ 14:30\n24. PROSINCE MŠE SVATÁ S CIMBÁLOVKOU 15:00\nMŠE SVATÁ 22:00, 24:00\n25. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\n26. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30\nMŠE SVATÁ V HRACHOVCI 10:00\n27. PROSINCE MŠE SVATÁ S OBNOVOU MANŽELSKÝCH SLIBŮ\n6:30, 8:00, 9:30, 18:30\nKONCERT SCHOLY A SCHOLIČKY 15:30\n28. PROSINCE PUTOVÁNÍ PO KAPLIČKÁCH 10:00\n31. PROSINCE MŠE SVATÁ NA PODĚKOVÁNÍ\nZA UPLNÝLÝ ROK 15:30\n1. LEDNA MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\nMŠE SVATÁ V KRHOVÉ 16:00"
  },
+ "ocr-5601f23884": {
+  "at": "2026-12-18T02:30:06.741Z",
+  "text": "JAK ČÍST BIBLI\nO. THLIC. BEDŘICH HORÁK, PH.D."
+ },
  "ocr-57a4224690": {
   "at": "2026-12-08T02:30:07.672Z",
   "text": "3.\nadventní\nkoncert\nV programu vystoupí žáci\na soubory ZUŠ Rožnov p. R."
@@ -19818,6 +20107,10 @@
  "ocr-5addd2387a": {
   "at": "2026-11-20T13:26:40.189Z",
   "text": "SVÁTOST\nSMÍŘENÍ\nV KELČI\n19.12.2026\n13:00 - 15:00\nVE FARNÍM KOSTELE\nKELČ\nPřijďte se\nsmířit s Bohem..."
+ },
+ "ocr-5aeb895c09": {
+  "at": "2026-12-18T02:30:23.517Z",
+  "text": "KDE ZAČÍNÁ BUDOUCNOST\nPříběh základní školy Salvátor"
  },
  "ocr-5bf77db597": {
   "at": "2026-11-17T12:59:36.925Z",
@@ -19846,6 +20139,10 @@
  "ocr-6dfbc2b88f": {
   "at": "2026-12-08T02:34:46.212Z",
   "text": "PŘIPRAVUJEME PRO VÁS NA ROK 2021\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\n\nLEDEN\npřednáška pro seniory\nbiblické tance I. (18. 1.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (12. 1.)\nklub pro holky (7-13 let), (9. 1.)\nmodlitby otců (25. 1.)\n\nÚNOR\nbiblické tance II. (8. 2.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (12. 2.)\nmodlitby otců (22. 2.)\nKNIHA MÉHO ŽIVOTA - kurz pro ženy, 4 setkání,\nvede Mgr. Irena Šmekalová, volné pokračování kurzu\nROSE I., ROSE II. (1. 2., 15. 2., 1. 3., 15. 3.)\nstezka pro manžele - připravená cesta pro páry\nsestry Markéta a Sofie z Kongregace Milosrdných\nsester sv. Kříže, (12.-14. 2.)\npoční duchovní obnova pro muže (27. 2.),\nvede Jan Zajíček\nKURZ PŘÍPRAVY NA MANŽELSTVÍ\n(2. 2., 9. 2., 16. 2., 23. 2.)\n\nBŘEZEN\nbiblické tance III. (22. 3.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (2. 3.)\nmodlitby otců (22. 3.)\nEKUSPACÍR Č. 1 - nedělní procházka (14. 3.)\nPŘÁZDNINOVÝ DEN PRO RODIČE/PRARODIČE\nS DĚTMI - společné pečení perníčků pro seniory a\nnemocné, doprovodný program: perníková stezka,\nvýtvarná dílna apod. (8. 3.)\n\nDUBEN\nbiblické tance IV. (12. 4.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\n(6. 4.)\nklub pro holky (7-13 let), (10. 4.)\nmodlitby otců (26. 4.)\nEKUSPACÍR Č. 2 - nedělní procházka (25. 4.)\nKURZ PŘÍPRAVY NA MANŽELSTVÍ (3. 4., 17. 4.)\n\nKVĚTEN\nbiblické tance V. (10. 5.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi (11. 5.)\nklub pro holky (7-13 let), (22. 5.)\nmodlitby otců (24. 5.)\nPOUT VĚČNOSTI - Blatnice pod Svatým Antonínkem\n(29. 5.)\nDEN PRO HOLKY 13+, (8. 5.), den věnovaný mladým\ndívкам od 13 let, přednášky, duchovní program,\nbowling, beauty okénko, sdílení\nDEN PRO NEZADANÉ - křesťanská seznamka (15. 5.)\nKURZ PŘÍPRAVY NA MANŽELSTVÍ (15. 5., 5. 6.)\n\nPRAVIDELNÁ CELOROČNÍ SETKÁVÁNÍ\nklub seniorů - čtvrtek 9-11 h, fara Valašské Meziříčí\nklub maminek - středa 9-11 h, fara Valašské Meziříčí\nklub maminek - středa 9-11 h, pastorační centrum\nRožnov pod Radhoštěm\n\nČERVEN\nčlenská schůze spolku CPR\nbiblické tance VI. (14. 6.)\nklub pro holky (7-13 let), (12. 6.)\nmodlitby otců (21. 6.)\nEKUSPACÍR Č. 3 - nedělní procházka (20. 6.)\n\nČERVENEC\nSRPEN\npříměstský tábor pro děti (přihlašování\núnor/březen)\n\nZÁŘÍ\nbiblické tance VII. (13. 9.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (20. 9.)\nEKUSPACÍR Č. 4 - nedělní procházka (19. 9.)\nvíkend pro matku a syna (24.-26. 9.)\nKURZ PŘÍPRAVY NA MANŽELSTVÍ\n(2. 9., 9. 9., 16. 9., 23. 9.)\n\nŘÍJEN\nbiblické tance VIII. (10. 10.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (25. 10.)\nmanželské setkání s přednáškou a večírem I.\nDĚKÁNNÍ POUŤ RODIN OLOMOUC (9. 10.)\nDUŠÍKOVÉ TVOŘENÍ - aranžování na hroby\n(27. 10.)\n\nLISTOPAD\nbiblické tance IX. (8. 11.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (22. 11.)\nmanželské setkání s přednáškou a večírem II.\nEKUSPACÍR Č. 5 - nedělní procházka (14. 11.)\n\nPROSINEC\nbiblické tance X. (6. 12.)\ntvoření KERAMIKA - rodičů/prarodičů s dětmi\nmodlitby otců (20. 12.)\nADVENTNÍ DUCHOVNÍ OBNOVA PRO ŽENY\nADVENTNÍ PEČENÍ PERNÍČKŮ\n\nPozn.: klub pro holky (7-13 let) a termíny září-prosinec budou upřesněny v průběhu roku\ncprvalasskemezirici@ado.cz\n605 552 78, 733 741 636\nwww.valmez.dcpr.cz"
+ },
+ "ocr-6e9aa91546": {
+  "at": "2026-12-18T02:30:07.591Z",
+  "text": "JAK ČÍST BIBLI\nO. THLIC. BEDŘICH HORÁK, PH.D.\nV 18:30\nNA FAŘE\nV PROSTORÁCH CPR\n27. LEDEN\n26. ÚNOR\n19. BŘEZEN\n30. DUBEN\n28. KVĚTEN\n25. ČERVEN\nKONTAKT: PETR FABIAN\nTEL.: 602 719 060\nSLOVO BOŽÍ JE STROM ŽIVOTA, KTERÝ NÁM NABÍZÍ\nPOŽEHNANÉ OVOCE Z KAŽDÉ SVÉ VĚTVE. (SV. EFRÉM SYRSKÝ)"
  },
  "ocr-6ebcd7e22c": {
   "at": "2026-11-26T02:30:06.192Z",
