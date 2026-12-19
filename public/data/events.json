@@ -4763,34 +4763,6 @@
    "organizers": [
     "cpr"
    ],
-   "id": "cpr-5125864c74",
-   "source": "cpr",
-   "sources": [
-    "cpr"
-   ],
-   "title": "Mé talenty",
-   "start": "2027-01-09T14:00",
-   "end": "2027-01-09T18:00",
-   "allDay": false,
-   "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
-   "url": "https://www.valmez.dcpr.cz/programy/pro-deti/36-hlavni_strana/526-klub-pro-holky-2026-27.html",
-   "description": "Klub pro holky (7‑13 let) s přednáškou a prací s vlněmi.",
-   "image": "https://www.valmez.dcpr.cz/images/202627_KLUB_PRO_HOLKY_od_7_do_13_let__1.png",
-   "recurring": false,
-   "categories": [
-    "deti",
-    "vzdelavani"
-   ],
-   "tags": [
-    "klub",
-    "holky",
-    "talenty"
-   ]
-  },
-  {
-   "organizers": [
-    "cpr"
-   ],
    "id": "zasova-286412b21f",
    "source": "zasova",
    "sources": [
@@ -4889,33 +4861,6 @@
    "tags": [
     "modlitby",
     "otců"
-   ]
-  },
-  {
-   "organizers": [
-    "valmez"
-   ],
-   "id": "valmez-515842e6eb",
-   "source": "valmez",
-   "sources": [
-    "valmez"
-   ],
-   "title": "Jak číst Bibli",
-   "start": "2027-01-27T18:30",
-   "end": "2027-01-27T20:30",
-   "allDay": false,
-   "location": "fara, CPR",
-   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
-   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
-   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
-   "recurring": false,
-   "categories": [
-    "vzdelavani"
-   ],
-   "tags": [
-    "přednáška",
-    "bible",
-    "čtení"
    ]
   },
   {
@@ -5220,88 +5165,6 @@
    ]
   },
   {
-   "organizers": [
-    "valmez"
-   ],
-   "id": "valmez-6f63e70bce",
-   "source": "valmez",
-   "sources": [
-    "valmez"
-   ],
-   "title": "Jak číst Bibli",
-   "start": "2027-02-26T18:30",
-   "end": "2027-02-26T20:30",
-   "allDay": false,
-   "location": "fara, CPR",
-   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
-   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
-   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
-   "recurring": false,
-   "categories": [
-    "vzdelavani"
-   ],
-   "tags": [
-    "přednáška",
-    "bible",
-    "čtení"
-   ]
-  },
-  {
-   "organizers": [
-    "cpr"
-   ],
-   "id": "cpr-77c45cf354",
-   "source": "cpr",
-   "sources": [
-    "cpr"
-   ],
-   "title": "Zimní duchovní obnova pro rodiny",
-   "start": "2027-03-11",
-   "end": "2027-03-14",
-   "allDay": true,
-   "location": "Chata u Rotterů, Dolní Moravice, Rýmařov",
-   "url": "https://www.valmez.dcpr.cz/programy/pro-deti/36-hlavni_strana/555-zimn%C3%AD-duchovn%C3%AD-obnova.html",
-   "description": "Vícedenní duchovní obnova na sjezdovce určená rodinám s dětmi i dospělými. Program zahrnuje modlitby, společné aktivity a ubytování v chatě u Rotterů.",
-   "image": "https://www.valmez.dcpr.cz/images/Zimn_pobyt_pro_rodiny_4_1.jpg",
-   "recurring": false,
-   "categories": [
-    "duchovni",
-    "rodina"
-   ],
-   "tags": [
-    "duchovni",
-    "rodiny",
-    "zimni"
-   ]
-  },
-  {
-   "organizers": [
-    "valmez"
-   ],
-   "id": "valmez-69c796b217",
-   "source": "valmez",
-   "sources": [
-    "valmez"
-   ],
-   "title": "Jak číst Bibli",
-   "start": "2027-03-19T18:30",
-   "end": "2027-03-19T20:30",
-   "allDay": false,
-   "location": "fara, CPR",
-   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
-   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
-   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
-   "recurring": false,
-   "categories": [
-    "vzdelavani"
-   ],
-   "tags": [
-    "přednáška",
-    "bible",
-    "čtení"
-   ]
-  },
-  {
    "organizers": [],
    "id": "svatky-9d3d463470",
    "source": "svatky",
@@ -5366,34 +5229,6 @@
    "organizers": [
     "cpr"
    ],
-   "id": "cpr-7480d144db",
-   "source": "cpr",
-   "sources": [
-    "cpr"
-   ],
-   "title": "Síla laskavosti a dobrých skutků",
-   "start": "2027-04-10T14:00",
-   "end": "2027-04-10T18:00",
-   "allDay": false,
-   "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
-   "url": "https://www.valmez.dcpr.cz/programy/pro-deti/36-hlavni_strana/526-klub-pro-holky-2026-27.html",
-   "description": "Klub pro holky (7‑13 let) s přednáškou a dobrovolnickou činností na faře.",
-   "image": "https://www.valmez.dcpr.cz/images/202627_KLUB_PRO_HOLKY_od_7_do_13_let__1.png",
-   "recurring": false,
-   "categories": [
-    "deti",
-    "vzdelavani"
-   ],
-   "tags": [
-    "klub",
-    "holky",
-    "laskavost"
-   ]
-  },
-  {
-   "organizers": [
-    "cpr"
-   ],
    "id": "choryne-fd4f6255e2",
    "source": "choryne",
    "sources": [
@@ -5417,33 +5252,6 @@
     "kurz",
     "2027",
     "snoubenci"
-   ]
-  },
-  {
-   "organizers": [
-    "valmez"
-   ],
-   "id": "valmez-4d5781566d",
-   "source": "valmez",
-   "sources": [
-    "valmez"
-   ],
-   "title": "Jak číst Bibli",
-   "start": "2027-04-30T18:30",
-   "end": "2027-04-30T20:30",
-   "allDay": false,
-   "location": "fara, CPR",
-   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
-   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
-   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
-   "recurring": false,
-   "categories": [
-    "vzdelavani"
-   ],
-   "tags": [
-    "přednáška",
-    "bible",
-    "čtení"
    ]
   },
   {
@@ -5509,61 +5317,6 @@
    "organizers": [
     "cpr"
    ],
-   "id": "cpr-3fcd79d42f",
-   "source": "cpr",
-   "sources": [
-    "cpr"
-   ],
-   "title": "V jednoduchosti je krása",
-   "start": "2027-05-22T14:00",
-   "end": "2027-05-22T18:00",
-   "allDay": false,
-   "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
-   "url": "https://www.valmez.dcpr.cz/programy/pro-deti/36-hlavni_strana/526-klub-pro-holky-2026-27.html",
-   "description": "Klub pro holky (7‑13 let) s přednáškou a výrobou visaček a etiket na letní zavařování.",
-   "image": "https://www.valmez.dcpr.cz/images/202627_KLUB_PRO_HOLKY_od_7_do_13_let__1.png",
-   "recurring": false,
-   "categories": [
-    "deti",
-    "vzdelavani"
-   ],
-   "tags": [
-    "klub",
-    "holky",
-    "krasa"
-   ]
-  },
-  {
-   "organizers": [
-    "valmez"
-   ],
-   "id": "valmez-bb4d061e2a",
-   "source": "valmez",
-   "sources": [
-    "valmez"
-   ],
-   "title": "Jak číst Bibli",
-   "start": "2027-05-28T18:30",
-   "end": "2027-05-28T20:30",
-   "allDay": false,
-   "location": "fara, CPR",
-   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
-   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
-   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
-   "recurring": false,
-   "categories": [
-    "vzdelavani"
-   ],
-   "tags": [
-    "přednáška",
-    "bible",
-    "čtení"
-   ]
-  },
-  {
-   "organizers": [
-    "cpr"
-   ],
    "id": "choryne-d2b7b41bf5",
    "source": "choryne",
    "sources": [
@@ -5587,61 +5340,6 @@
     "kurz",
     "2027",
     "snoubenci"
-   ]
-  },
-  {
-   "organizers": [
-    "cpr"
-   ],
-   "id": "cpr-28a0761ccd",
-   "source": "cpr",
-   "sources": [
-    "cpr"
-   ],
-   "title": "Ženy, které mění svět",
-   "start": "2027-06-12T14:00",
-   "end": "2027-06-12T18:00",
-   "allDay": false,
-   "location": "SPOLEČENSKÁ MÍSTNOST CPR, Valašské Meziříčí",
-   "url": "https://www.valmez.dcpr.cz/programy/pro-deti/36-hlavni_strana/526-klub-pro-holky-2026-27.html",
-   "description": "Klub pro holky (7‑13 let) s přednáškou a výletem inspirovaným ženami měnícími svět.",
-   "image": "https://www.valmez.dcpr.cz/images/202627_KLUB_PRO_HOLKY_od_7_do_13_let__1.png",
-   "recurring": false,
-   "categories": [
-    "deti",
-    "vzdelavani"
-   ],
-   "tags": [
-    "klub",
-    "holky",
-    "zeny"
-   ]
-  },
-  {
-   "organizers": [
-    "valmez"
-   ],
-   "id": "valmez-5edf823a0b",
-   "source": "valmez",
-   "sources": [
-    "valmez"
-   ],
-   "title": "Jak číst Bibli",
-   "start": "2027-06-25T18:30",
-   "end": "2027-06-25T20:30",
-   "allDay": false,
-   "location": "fara, CPR",
-   "url": "https://farnost-valmez.cz/blog_clanek/jak-cist-bibli-28965",
-   "description": "Přednáška O. Thlic a Bedřich Horák, Ph.D. o čtení Bible.",
-   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/862_1797547651_848x477.jpg",
-   "recurring": false,
-   "categories": [
-    "vzdelavani"
-   ],
-   "tags": [
-    "přednáška",
-    "bible",
-    "čtení"
    ]
   },
   {
@@ -5805,6 +5503,34 @@
    "recurring": false,
    "categories": [],
    "tags": []
+  },
+  {
+   "organizers": [
+    "cpr"
+   ],
+   "id": "cpr-a192673f7d",
+   "source": "cpr",
+   "sources": [
+    "cpr"
+   ],
+   "title": "Biblické tance 2027",
+   "start": "2027-12-06T18:00",
+   "end": "2027-12-06T19:00",
+   "allDay": false,
+   "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+   "url": "https://www.valmez.dcpr.cz/programy/pro-deti/36-hlavni_strana/560-biblick%C3%A9-tance-2027.html",
+   "description": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+   "image": "https://www.valmez.dcpr.cz/images/_BIBLICK_TANCE_2027_1.png",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "rodina",
+    "vzdelavani"
+   ],
+   "tags": [
+    "biblické tance",
+    "tance"
+   ]
   },
   {
    "organizers": [],

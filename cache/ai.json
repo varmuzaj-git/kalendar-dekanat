@@ -2718,6 +2718,10 @@
    }
   ]
  },
+ "ex-08a3ff15da": {
+  "at": "2026-12-19T02:30:50.857Z",
+  "events": []
+ },
  "ex-09363af5e7": {
   "at": "2026-12-01T02:35:12.635Z",
   "events": [
@@ -4872,6 +4876,51 @@
    }
   ]
  },
+ "ex-1e08c86cba": {
+  "at": "2026-12-19T02:30:45.839Z",
+  "events": [
+   {
+    "title": "Biblická přednáška P. Bedřicha Horáka",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": "fara Hutisko, Hutisko",
+    "organizer": "farnost Hutisko",
+    "summary": "Biblická přednáška P. Bedřicha Horáka po mši svaté.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "biblicka",
+     "prednasky"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Biblická přednáška P. Bedřicha Horáka se bude konat v pátek 11.12.2026 po mši svaté v 18:45 hodin."
+   },
+   {
+    "title": "Divadelní představení Navštívení",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "16:30",
+    "endTime": null,
+    "location": "pastorační centrum, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Divadelní představení inspirované povídkou Lva Nikolajeviče Tolstého.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "kultura"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Divadelní představení Navštívení ... v sobotu 12. prosince v 16:30 hodin."
+   }
+  ]
+ },
  "ex-1e18799c42": {
   "at": "2026-12-07T02:49:32.736Z",
   "events": [
@@ -5383,6 +5432,221 @@
     ],
     "image": null,
     "quote": "Jak číst Bibli 20.7.2026"
+   }
+  ]
+ },
+ "ex-270b7b6570": {
+  "at": "2026-12-19T02:31:01.737Z",
+  "events": [
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-01-18",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "18. ledna – 18 -19 h"
+   },
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-02-08",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "8. února – 18 -19 h"
+   },
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-03-22",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "22. března – 18 -19 h"
+   },
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-04-12",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "12. dubna – 18 -19 h"
+   },
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-05-10",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "10. května – 18 -19 h"
+   },
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-06-14",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "14. června – 18 -19 h"
+   },
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-09-13",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "13. září – 18 -19 h"
+   },
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-10-18",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "18. října – 18 -19 h"
+   },
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-11-08",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "8. listopadu – 18 -19 h"
+   },
+   {
+    "title": "Biblické tance 2027",
+    "date": "2027-12-06",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": "19:00",
+    "location": "společenská místnost CPR, farnost Valašské Meziříčí",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Biblické tance pro rodiny, konají se v komunitní místnosti farnosti Valašské Meziříčí.",
+    "categories": [
+     "kultura",
+     "rodina"
+    ],
+    "tags": [
+     "biblické tance",
+     "tance"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "6. prosince – 18 -19 h"
    }
   ]
  },
@@ -15265,6 +15529,10 @@
    }
   ]
  },
+ "ex-bab986e43c": {
+  "at": "2026-12-19T02:30:07.662Z",
+  "events": []
+ },
  "ex-baf73170b4": {
   "at": "2026-11-20T13:25:35.672Z",
   "events": []
@@ -20016,6 +20284,10 @@
   "at": "2026-12-08T02:32:38.994Z",
   "text": "TŘÍKRÁLOVÁ\nSBÍRKA\nKaždá koruna\npomáhá\nTŘÍKRÁLOVÁ\nSBÍRKA"
  },
+ "ocr-0b1323282a": {
+  "at": "2026-12-19T02:30:53.182Z",
+  "text": "Biblické\ntance 2027\nNUTNÉ\nPŘIHLÁŠENÍ\n18. ledna\n8. února\n22. března\n12. dubna\n10. května\n14. června\n13. září\n18. října\n8. listopadu\n6. prosince\n18 -19 h\nFARA VALAŠSKÉ MEZÍŘÍČÍ\nSPOLEČENSKÁ MÍSTNOST CPR\ncprvalasskemezirici@ado.cz\n605 552 728\n733 741 636\nwww.valmez.dcpr.cz\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
+ },
  "ocr-170eb03c3d": {
   "at": "2026-12-08T02:31:41.077Z",
   "text": "Další setkání v rámci cyklu „Jak číst Bibli“.\nVE SVĚTLE TRADIC\nVÁNOCE, CHANUKA A PURIM\njejich vznik, historie a případně\nvzájemné ovlivňování.\n12. prosince 2026 v 16:00\nna faře v místnosti CPR\nSoučástí setkání bude také ochutnávka vybraných\ntradičních pochutin a vína.\nTĚŠÍME SE NA VZÁJEMNĚ OBOHACUJÍCÍ POVÍDÁNÍ.\nKONTAKT: PETR FABIÁN, TEL.: 602 719 060"
@@ -20131,6 +20403,10 @@
  "ocr-6715197a53": {
   "at": "2026-11-17T12:58:22.887Z",
   "text": "Římskokatolická farnost Valašské Meziříčí\nPASTORAČNÍ RADA\nFARNOSTI VALAŠSKÉ MEZIŘÍČÍ\nFUNKČNÍ OBDOBÍ LEDEN 2027 – PROSINEC 2030\nZVOLENÍ ČLENOVÉ\nLEV JIŘÍ\nŽILINSKÁ JANA\nMIKUŠEK BOHDAN\nVRÁNA JINDŘICH\nDRÍMALOVÁ ALŽBĚTA"
+ },
+ "ocr-6a33c611f7": {
+  "at": "2026-12-19T02:30:50.323Z",
+  "text": "Kéž světlo betlémské\nhvězdy prozáří vaše\ndny, naplní pokojem\na připomene vám radost\nz narození Ježíše Krista.\nPožehnané a milostiplné\nVánoce a šťastný nový\nrok 2027.\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ"
  },
  "ocr-6cbedb9849": {
   "at": "2026-11-19T09:58:38.478Z",
