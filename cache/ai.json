@@ -5435,6 +5435,115 @@
    }
   ]
  },
+ "ex-2607d7b0ac": {
+  "at": "2026-12-20T02:30:50.774Z",
+  "events": [
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-22",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:00",
+    "location": "kostel, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Předvánoční zpověď v našem kostele bude v úterý 22.12.2026 od 15:00 do 16:00, zpovídat budou čtyři kněží.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00-16:00"
+   },
+   {
+    "title": "Betlémské světlo – vyzvednutí",
+    "date": "2026-12-23",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "centrum obce, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Betlémské světlo bude k vyzvednutí ve středu 23. prosince od 15:00 do 17:00 v Hutisku‑Solanci – centrum obce.",
+    "categories": [
+     "charita",
+     "kultura"
+    ],
+    "tags": [
+     "betlémské",
+     "světlo"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Betlémské světlo bude k vyzvednutí ve středu 23. prosince od 15:00 do 17:00 v Hutisku‑Solanci - centrum obce."
+   },
+   {
+    "title": "Zpívání u jesliček s malou scholou",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "kostel sv. Štěpána, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Po mši svaté na svátek sv. Štěpána zveme děti, rodiče i prarodiče na „Zpívání u jesliček s malou scholou“.",
+    "categories": [
+     "kultura",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "jesličky",
+     "děti",
+     "rodina"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Srdečně zveme v sobotu 26. 12. 2026, po mši svaté na svátek sv. Štěpána, všechny děti, rodiče i prarodiče na „Zpívání u jesliček s malou scholou“."
+   },
+   {
+    "title": "Vánoční koncert",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "V neděli 27.12.2026 od 15:00 se v našem kostele sv. Josefa v Hutisku‑Solanci koná vánoční koncert s Anetou, Josefem a Antonínem Kratochvílovými.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte také srdečné pozvání na vánoční koncert v neděli 27. 12. 2026 od 15:00 v našem kostele sv. Josefa v Hutisku‑Solanci, vystoupí Aneta, Josef a Antonín Kratochvílovi."
+   },
+   {
+    "title": "Biblická přednáška",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": "kostel, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "P. Bedřich Horák přednáší biblickou přednášku v pátek 11.12.2026 po mši svaté v 18:45.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "biblická"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zveme vás na další biblickou přednášku P. Bedřicha Horáka, která se bude konat příští pátek 11.12.2026 po mši svaté v 18:45 hodin."
+   }
+  ]
+ },
  "ex-270b7b6570": {
   "at": "2026-12-19T02:31:01.737Z",
   "events": [

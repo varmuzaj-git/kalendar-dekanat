@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:05:03.625Z",
+ "generatedAt": "2026-12-20T02:30:56.469Z",
  "sources": [
   {
    "id": "rucne",
@@ -7,7 +7,7 @@
    "error": null,
    "count": 50,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T23:05:03.586Z"
+   "lastSuccess": "2026-12-20T02:30:04.044Z"
   },
   {
    "id": "roznov",
@@ -15,7 +15,7 @@
    "error": null,
    "count": 25,
    "excluded": 3,
-   "lastSuccess": "2026-12-19T02:30:06.944Z"
+   "lastSuccess": "2026-12-20T02:30:06.822Z"
   },
   {
    "id": "valmez",
@@ -23,7 +23,7 @@
    "error": null,
    "count": 6,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:30:08.083Z"
+   "lastSuccess": "2026-12-20T02:30:07.591Z"
   },
   {
    "id": "kelc",
@@ -31,7 +31,7 @@
    "error": null,
    "count": 2,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:30:08.665Z"
+   "lastSuccess": "2026-12-20T02:30:08.112Z"
   },
   {
    "id": "zasova",
@@ -39,7 +39,7 @@
    "error": null,
    "count": 15,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:30:10.494Z"
+   "lastSuccess": "2026-12-20T02:30:09.982Z"
   },
   {
    "id": "loucka",
@@ -47,7 +47,7 @@
    "error": null,
    "count": 0,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:30:10.737Z"
+   "lastSuccess": "2026-12-20T02:30:10.196Z"
   },
   {
    "id": "zubri",
@@ -55,7 +55,7 @@
    "error": null,
    "count": 28,
    "excluded": 4,
-   "lastSuccess": "2026-12-19T02:30:31.390Z"
+   "lastSuccess": "2026-12-20T02:30:31.321Z"
   },
   {
    "id": "vidce",
@@ -63,15 +63,15 @@
    "error": null,
    "count": 5,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:30:39.868Z"
+   "lastSuccess": "2026-12-20T02:30:39.125Z"
   },
   {
    "id": "vb",
    "ok": true,
    "error": null,
-   "count": 14,
+   "count": 13,
    "excluded": 28,
-   "lastSuccess": "2026-12-19T02:30:40.750Z"
+   "lastSuccess": "2026-12-20T02:30:40.122Z"
   },
   {
    "id": "hutisko",
@@ -79,7 +79,7 @@
    "error": null,
    "count": 0,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:30:45.840Z"
+   "lastSuccess": "2026-12-20T02:30:50.774Z"
   },
   {
    "id": "dolnibecva",
@@ -87,7 +87,7 @@
    "error": null,
    "count": 4,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:30:46.850Z"
+   "lastSuccess": "2026-12-20T02:30:51.745Z"
   },
   {
    "id": "choryne",
@@ -95,7 +95,7 @@
    "error": null,
    "count": 19,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:30:47.792Z"
+   "lastSuccess": "2026-12-20T02:30:53.327Z"
   },
   {
    "id": "cpr",
@@ -103,7 +103,7 @@
    "error": null,
    "count": 3,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:31:01.738Z"
+   "lastSuccess": "2026-12-20T02:30:56.432Z"
   },
   {
    "id": "svatky",
@@ -111,7 +111,7 @@
    "error": null,
    "count": 39,
    "excluded": 0,
-   "lastSuccess": "2026-12-19T02:31:01.742Z"
+   "lastSuccess": "2026-12-20T02:30:56.434Z"
   }
  ]
 }
