@@ -4481,28 +4481,34 @@
   },
   {
    "organizers": [
+    "vb",
     "zubri"
    ],
-   "id": "zubri-586a1778a2",
-   "source": "zubri",
+   "id": "rucne-455dcd174b",
+   "source": "rucne",
    "sources": [
+    "rucne",
     "zubri"
    ],
-   "title": "Benefiční koncert",
-   "start": "2026-12-27T16:00",
-   "end": "2026-12-27T18:00",
+   "title": "Vánoční koncert Valašská Bystřice",
+   "start": "2026-12-27T15:00",
+   "end": "2026-12-27T16:00",
    "allDay": false,
-   "location": "kostel sv. Kateřiny v Zubří",
-   "url": "https://www.farnostzubri.cz/udalosti/beneficni-koncert-ten-vanocni-cas/",
-   "image": "https://www.farnostzubri.cz/content/uploads/2026/12/2026-12-27-vanocni-beneficni-koncert-ten-vanocni-cas-723x1024.png",
+   "location": "kostel Nanebevzetí Panny Marie ve Valašské Bystřici",
+   "image": "https://dekanatvalmez.cz/wp-content/uploads/2026/12/VANOCNI_KONCERT_26-637x900.webp",
    "recurring": false,
    "categories": [
     "kultura",
     "charita"
    ],
    "tags": [
-    "malá schola",
-    "koncert"
+    "koncert",
+    "vánoce",
+    "malá schola"
+   ],
+   "url": "https://www.farnostzubri.cz/udalosti/beneficni-koncert-ten-vanocni-cas/",
+   "altTitles": [
+    "Benefiční koncert"
    ]
   },
   {
