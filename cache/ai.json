@@ -1954,6 +1954,7 @@
  "dup-7b64939c0e": false,
  "dup-7d9b7e9a9a": false,
  "dup-7e157efc95": false,
+ "dup-97aed63284": false,
  "dup-9aa441983f": false,
  "dup-9c67dced68": true,
  "dup-a311531588": false,
@@ -3565,6 +3566,32 @@
   "at": "2026-11-20T02:32:24.216Z",
   "events": []
  },
+ "ex-1276faf34f": {
+  "at": "2026-12-21T02:30:11.586Z",
+  "events": [
+   {
+    "title": "Janáčkové kvarteto – koncert",
+    "date": "2027-05-16",
+    "endDate": null,
+    "time": "18:00",
+    "endTime": null,
+    "location": "Chrám Navštívení Panny Marie, Zašová",
+    "organizer": null,
+    "summary": "Koncert Janáčkového kvarteta v Chrámu Navštívení Panny Marie v Zašově. Program zahrnuje mistrovská díla Antonína Dvořáka, Josefa Suka a Leoše Janáčka.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "kvarteto",
+     "zašová"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Neděle 16. května 2027 | 18 hod."
+   }
+  ]
+ },
  "ex-1285f3aa1f": {
   "at": "2026-11-21T02:32:27.172Z",
   "events": []
@@ -3655,6 +3682,93 @@
     "image": null,
     "repeat": null,
     "quote": "termíny: 15. března 2027"
+   }
+  ]
+ },
+ "ex-142f2832f9": {
+  "at": "2026-12-21T02:31:40.391Z",
+  "events": [
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-22",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:00",
+    "location": "kostel, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00 do 16:00, zpovídat budou čtyři kněží.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00-16:00"
+   },
+   {
+    "title": "Betlémské světlo – vyzvednutí",
+    "date": "2026-12-23",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "centrum obce, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Betlémské světlo bude k vyzvednutí ve středu 23. prosince od 15:00 do 17:00 v Hutisku‑Solanci – centrum obce.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "betlémské světlo",
+     "advent"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Betlémské světlo bude k vyzvednutí ve středu 23. prosince od 15:00 do 17:00 v Hutisku‑Solanci - centrum obce."
+   },
+   {
+    "title": "Zpívání u jesliček s malou scholou",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "kostel sv. Štěpána, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Po mši svaté na svátek sv. Štěpána 26.12.2026 pozvání pro děti, rodiče i prarodiče na „Zpívání u jesliček s malou scholou“.",
+    "categories": [
+     "kultura",
+     "deti",
+     "rodina"
+    ],
+    "tags": [
+     "jesličky",
+     "píseň"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Srdečně zveme v sobotu 26. 12. 2026, po mši svaté na svátek sv. Štěpána, všechny děti, rodiče i prarodiče na „Zpívání u jesliček s malou scholou“."
+   },
+   {
+    "title": "Vánoční koncert",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Vánoční koncert v neděli 27.12.2026 od 15:00 v kostele sv. Josefa v Hutisku‑Solanci, vystoupí Aneta, Josef a Antonín Kratochvílovi.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte také srdečné pozvání na vánoční koncert v neděli 27. 12. 2026 od 15:00 v našem kostele sv. Josefa v Hutisku‑Solanci, vystoupí Aneta, Josef a Antonín Kratochvílovi."
    }
   ]
  },
@@ -4876,6 +4990,96 @@
    }
   ]
  },
+ "ex-1d7a31304e": {
+  "at": "2026-12-21T02:30:14.536Z",
+  "events": [
+   {
+    "title": "Koncert Zašovského chrámového sboru",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "Zašová",
+    "organizer": "fara Zašová",
+    "summary": "Koncert Zašovského chrámového sboru v Zašově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "chrámový sbor",
+     "kultura"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová - 15:00 hod. koncert Zašovského chrámového sboru"
+   },
+   {
+    "title": "Předvánoční zpovídání",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "15:30",
+    "endTime": "17:00",
+    "location": "Veselá",
+    "organizer": "fara Veselá",
+    "summary": "Předvánoční zpovídání v obci Veselá s knězem Petrem Dujkou.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "předvánoční",
+     "zpovídání",
+     "veselá"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Veselá: čtvrtek 17.12. od 15:30 do 17:00 hod. (P. Petr Dujka)"
+   },
+   {
+    "title": "Předvánoční zpovídání",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "13:00",
+    "endTime": "14:30",
+    "location": "Zašová",
+    "organizer": "fara Zašová",
+    "summary": "Předvánoční zpovídání v obci Zašová.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "předvánoční",
+     "zpovídání",
+     "zašová"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová: sobota 19.12. od 13:00 do 14:30 hod."
+   },
+   {
+    "title": "Vánoční hra dětí",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "11:30",
+    "endTime": null,
+    "location": "Zašová",
+    "organizer": "fara Zašová",
+    "summary": "Vánoční hra dětí v Zašově během svátku Sv. Štěpána.",
+    "categories": [
+     "kultura",
+     "deti"
+    ],
+    "tags": [
+     "vánoční",
+     "hra",
+     "děti"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová - 7:30 hod., 10:30 hod. (11.30 vánoční hra dětí)"
+   }
+  ]
+ },
  "ex-1e08c86cba": {
   "at": "2026-12-19T02:30:45.839Z",
   "events": [
@@ -5940,6 +6144,10 @@
     "quote": "5. prosince 2026"
    }
   ]
+ },
+ "ex-390a446a32": {
+  "at": "2026-12-21T02:30:29.345Z",
+  "events": []
  },
  "ex-39355563a2": {
   "at": "2026-11-27T02:35:33.290Z",
@@ -11894,6 +12102,10 @@
     "quote": "24.10.2026 Dušičková pobožnost na hřbitově bude v neděli 1.11. po mši svaté."
    }
   ]
+ },
+ "ex-89452769cd": {
+  "at": "2026-12-21T02:30:30.019Z",
+  "events": []
  },
  "ex-8947bf01cd": {
   "at": "2026-11-18T02:43:50.583Z",
@@ -20401,6 +20613,10 @@
   "at": "2026-12-08T02:31:41.077Z",
   "text": "Další setkání v rámci cyklu „Jak číst Bibli“.\nVE SVĚTLE TRADIC\nVÁNOCE, CHANUKA A PURIM\njejich vznik, historie a případně\nvzájemné ovlivňování.\n12. prosince 2026 v 16:00\nna faře v místnosti CPR\nSoučástí setkání bude také ochutnávka vybraných\ntradičních pochutin a vína.\nTĚŠÍME SE NA VZÁJEMNĚ OBOHACUJÍCÍ POVÍDÁNÍ.\nKONTAKT: PETR FABIÁN, TEL.: 602 719 060"
  },
+ "ocr-19300a45f0": {
+  "at": "2026-12-21T02:30:09.587Z",
+  "text": "JANÁČKOVO\nKVARTETO\nChrám Navštívení Panny Marie Zašová\nNeděle 16. května 2027 | 18 hod.\nMistrovská díla Antonína Dvořáka, Josefa Suka a Leoše Janáčka.\nSoubor, který patří k absolutní špičce české kvartetní školy,\noslaví úctyhodných 80 let svého působení na scéně.\nVstupenky zakoupíte v iCafé nebo na www.kultura.zasova.cz"
+ },
  "ocr-1a011b70b3": {
   "at": "2026-11-17T11:23:58.746Z",
   "text": "POSTNÍ DUCHOVNÍ\nOBNOVA PRO MUŽE\nTéma: BOŽÍ PŘÍTOMNOST V MÉM ŽIVOTĚ\nPovede: o. JAN MACH\n14. března 2026"
@@ -20649,6 +20865,10 @@
   "at": "2026-11-17T10:41:25.089Z",
   "text": "PŘÍPRAVA\nSNOUBENCŮ\n2027\nTERMÍNY KURZŮ\nValašské Meziříčí - fara 18.30-20.30 h\n2.2., 9. 2., 16. 2., 23. 2.\nRožnov pod Radhoštěm - pastorační\ncentrum\n(vždy po 2 lekcích) 13.30-18.30 h\n3. 4., 17. 4.\nValašské Meziříčí - fara\n(vždy po 2 lekcích) 13.30-18.30 h\n15.5., 5. 6.\nValašské Meziříčí - fara 18.30-20.30 h\n2.9., 9. 9., 16. 9., 23. 9.\nPŘIHLÁŠENÍ ZDE\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\n605 552 728\n733 741 636\nwww.valmez.dcpr.cz\ncprvalasskomezirici@ado.cz\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
  },
+ "ocr-af94815bea": {
+  "at": "2026-12-21T02:30:10.339Z",
+  "text": "JANÁČKOVO\nKVARTETO\nChrám Navštívení Panny Marie Zašová\nNeděle 16. května 2027 | 18 hod.\nMistrovská díla Antonína Dvořáka, Josefa Suka a Leoše Janáčka.\nSoubor, který patří k absolutní špičce české kvartetní školy,\noslaví úctyhodných 80 let svého působení na scéně.\nVstupenky zakoupíte v iCafé nebo na www.kultura.zasova.cz"
+ },
  "ocr-b0563c6de7": {
   "at": "2026-11-25T02:30:27.019Z",
   "text": "1.\nadventní\nkoncert\n29. 11. 2026\n16.30\nV programu\nvystoupí učitelé a hosté\nZUŠ Rožnov p. R.\nVýtěžek sbírky bude\nvěnován: neziskové\norganizaci Kamarád\nRožnov o.p.s.\nKostel Všech svatých\nRožnov p. R."
@@ -20752,6 +20972,10 @@
  "ocr-fce88a1c47": {
   "at": "2026-12-01T02:30:09.275Z",
   "text": "Společenství živého růžence\nprosinec 2026\n1. skupina\n2. skupina\nRadostný růženec\nkterého jsi z Ducha Svatého počala\ns kterým jsi Alžbětu navštívila\nkterého jsi v Betlémě porodila\nkterého jsi v chrámě obětovala\nkterého jsi v chrámě nalezla\nKrůpová J.\nPospěchová Š.\nHajdová L.\nMaleňáková S.\nMaleňák M.\nPlandorová B.\nKutálek F.\nEremiášová J.\nKrůpa J.\nTkáčová T.\nRůženec světla\nkterý byl pokřtěn v Jordánu\nkterý zjevil v Káně svou božskou moc\nkterý hlásal Boží království a vyzýval k pokání\nkterý na hoře Proměnění zjevil svou slávu\nkterý ustanovil Eucharistii\nFajtová L.\nMikulenková A.\nSadílková V.\nBorovičková B.\nPavlica Č.\nLegnavský J.\nMachová Z.\nReková M.\nChládková A.\nKoleček M.\nBolestný růženec\nkterý se pro nás krví potil\nkterý byl pro nás bičován\nkterý byl pro nás trním korunován\nkterý pro nás nesl těžký kříž\nkterý byl pro nás ukřižován\nZátopková V.\nKolečková Jan.\nHošťálková A.\nJakešová V.\nPavlicová I.\nZátopek J.\nFilustková B.\nBorovička M.\nMachová B.\nHrubá I.\nSlavný růženec\nkterý z mrtvých vstal\nkterý na nebe vstoupil\nkterý Ducha Svatého seslal\nkterý tě, Panno, do nebe vzal\nkterý tě v nebi korunoval\nPoláchová Z.\nKolečková Jar.\nZvoníčková V.\nVojkůvková M.\nPečenková V.\nTkáč V.\nTkáčová E.\nDobešová M.\nFilustková L.\nTkáčová M.\nKaždý člen se modlí v jednom měsíci denně jeden desátek živého růžence.\nObvyklý úvod a závěr se modlí jen první a poslední z pětice."
+ },
+ "ocr-fefce95de7": {
+  "at": "2026-12-21T02:30:29.124Z",
+  "text": ""
  },
  "ocr-ff8966d5cd": {
   "at": "2026-12-11T02:30:57.283Z",
