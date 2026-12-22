@@ -4246,7 +4246,7 @@
    "allDay": false,
    "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
    "url": "https://www.farnostroznov.cz/blog_clanek/adventni-koncert-pro-nadeji-28848",
-   "description": "Adventní koncert s Beskydským orchestrem a Coro Valacco, konající se v Kostele Všech svatých v Rožnově pod Radhoštěm. Výtěžek bude věnován neziskové organizaci Naděje, pobočka Rožnov.",
+   "description": "Adventní koncert v Kostele Všech svatých v Rožnově pod Radhoštěm, kde vystoupí Beskydský orchestr a Coro Valacco; výtěžek bude věnován neziskové organizaci Naděje, pobočka Rožnov p. R.",
    "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/blog/906_1797188164_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4256,7 +4256,7 @@
    "tags": [
     "advent",
     "koncert",
-    "rožnov"
+    "naděje"
    ]
   },
   {
@@ -4340,7 +4340,12 @@
    "tags": [
     "koncert",
     "kelč",
-    "vánoce"
+    "vánoce",
+    "vanoce",
+    "moravska-veselka"
+   ],
+   "altTitles": [
+    "Skalička Sokolovna – koncert Moravské veselky"
    ]
   },
   {
@@ -4513,6 +4518,7 @@
    "source": "rucne",
    "sources": [
     "rucne",
+    "vb",
     "zubri"
    ],
    "title": "Vánoční koncert Valašská Bystřice",
@@ -4529,10 +4535,12 @@
    "tags": [
     "koncert",
     "vánoce",
+    "Vánoce",
     "malá schola"
    ],
-   "url": "https://www.farnostzubri.cz/udalosti/beneficni-koncert-ten-vanocni-cas/",
+   "url": "https://farnostvb.cz/akce/vanocni-koncert-3/",
    "altTitles": [
+    "Vánoční koncert",
     "Benefiční koncert"
    ]
   },
@@ -4584,11 +4592,14 @@
    ],
    "tags": [
     "koncert",
+    "monika",
+    "švandová",
     "Vánoce"
    ],
-   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/akce/954_1797372058.jpg",
-   "description": "VÁNOČNÍ\nKONCERT\n29.12.2026\nv 17:00",
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/blog/906_1797837164_848x477.jpg",
+   "description": "Koncert Moniky Švandové se uskuteční 29. prosince 2026 v kostele rožnovské farnosti.",
    "altTitles": [
+    "Koncert Moniky Švandové",
     "Vánoční koncert"
    ]
   },
@@ -4790,6 +4801,30 @@
     "keramika",
     "rodina"
    ]
+  },
+  {
+   "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-979bba599a",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "Setkání kultur a náboženství aneb na čaj s židem, křesťanem a muslimem",
+   "start": "2027-01-13T19:00",
+   "end": "2027-01-13T20:30",
+   "allDay": false,
+   "location": "Vrátnice, Rožnov pod Radhoštěm",
+   "url": "https://www.farnostroznov.cz/oznameni/setkani-kultur-a-nabozenstvi-aneb-na-caj-s-zidem-krestanem-a-muslimem-11447",
+   "description": "Besedování Aleny Čípoové\nSetkání kultur a náboženství\nna čaj s židem, křesťanem a muslimem\nstředa 13. 1. 2027 19:00\nsál klubu Vrátnice Rožnov pod Radhoštěm\nVečer otevřeného dialogu\ns představiteli tří abrahámovských náboženství a kultur.",
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/akce/906_1797841403.jpg",
+   "recurring": false,
+   "categories": [
+    "kultura",
+    "duchovni"
+   ],
+   "tags": []
   },
   {
    "organizers": [

@@ -235,6 +235,12 @@
   "keep": false,
   "categories": []
  },
+ "cl-1ee8c81634": {
+  "keep": true,
+  "categories": [
+   "kultura"
+  ]
+ },
  "cl-1ee9f32bd2": {
   "keep": true,
   "categories": [
@@ -1337,6 +1343,13 @@
    "duchovni"
   ]
  },
+ "cl-b4542808b9": {
+  "keep": true,
+  "categories": [
+   "kultura",
+   "duchovni"
+  ]
+ },
  "cl-b45f551673": {
   "keep": true,
   "categories": [
@@ -1945,6 +1958,7 @@
  "dup-1e2973aa15": false,
  "dup-1fd1cd3955": false,
  "dup-231856046f": false,
+ "dup-27351731c3": false,
  "dup-27830c6588": false,
  "dup-35cd5fe1fa": false,
  "dup-369ef1f368": false,
@@ -6023,6 +6037,53 @@
  "ex-2cee25c4a0": {
   "at": "2026-11-22T07:59:45.567Z",
   "events": []
+ },
+ "ex-2dac5394ba": {
+  "at": "2026-12-22T02:30:56.744Z",
+  "events": [
+   {
+    "title": "Koncert cimbalové muziky Aldamáš",
+    "date": "2026-12-25",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "Koncert cimbalové muziky Aldamáš se koná 25. prosince 2026 v rožnovské farnosti.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "cimbálová",
+     "aldamáš"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "17.00 | Koncert cimbalové muziky Aldamáš"
+   },
+   {
+    "title": "Koncert Moniky Švandové",
+    "date": "2026-12-29",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "Koncert Moniky Švandové se uskuteční 29. prosince 2026 v kostele rožnovské farnosti.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "monika",
+     "švandová"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "17.00 | Koncert Moniky Švandové v kostele"
+   }
+  ]
  },
  "ex-3197fd0b6e": {
   "at": "2026-11-25T02:32:20.386Z",
@@ -11826,6 +11887,31 @@
    }
   ]
  },
+ "ex-864ed54d76": {
+  "at": "2026-12-22T02:32:08.323Z",
+  "events": [
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-22",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:00",
+    "location": "kostel, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00‑16:00, zpovídat budou čtyři kněží.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00-16:00"
+   }
+  ]
+ },
  "ex-8796fdf06d": {
   "at": "2026-11-26T02:30:53.149Z",
   "events": [
@@ -12377,6 +12463,116 @@
    }
   ]
  },
+ "ex-8a5ab9c317": {
+  "at": "2026-12-22T02:31:21.505Z",
+  "events": [
+   {
+    "title": "Skalička Sokolovna – koncert Moravské veselky",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "Skalička, Kelč",
+    "organizer": "farnost Kelč",
+    "summary": "Koncert Moravské veselky se uskuteční v Skaličce v Kelci. Akci pořádá farnost Kelč.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vanoce",
+     "moravska-veselka"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "NEDĚLE 20.12. 17:00 SKALIČKA SOKOLOVNA KONCERT MORAVSKÉ VESELKY"
+   },
+   {
+    "title": "Živý betlém – náměstí Kelč",
+    "date": "2026-12-24",
+    "endDate": null,
+    "time": "12:00",
+    "endTime": null,
+    "location": "náměstí Kelč",
+    "organizer": "farnost Kelč",
+    "summary": "Na náměstí v Kelci bude 24. prosince vystavený živý betlém. Akci pořádá farnost Kelč.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "betlem",
+     "vanoce",
+     "kultura"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "ČTVRTEK 24.12. 12:00 ŽIVÝ BETLÉM - NÁMĚSTÍ KELČ"
+   },
+   {
+    "title": "Štěpánský koncert – Schol a Scholický",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "fara Kelč",
+    "organizer": "farnost Kelč",
+    "summary": "V Kelci se 26. prosince koná Štěpánský koncert s účinkem Schol a Scholický. Pořádá farnost Kelč.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "stěpánský",
+     "kultura"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "SOBOTA 26.12. 15:00 KELČ - ŠTĚPÁNSKÝ KONCERT SCHOLY A SCHOLICKÝ"
+   },
+   {
+    "title": "Koncert Regruti Kelč",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "kostel sv. Zámrsky, Kelč",
+    "organizer": "farnost Kelč",
+    "summary": "V Kelci se 27. prosince koná koncert Regruti Kelč v kostele sv. Zámrsky. Pořádá farnost Kelč.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "regruti",
+     "kultura"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "NEDĚLE 27.12. 17:00 KELČ KOSTEL KONCERT REGRUTI KELČ"
+   },
+   {
+    "title": "Kladeruby – vánoční koncert",
+    "date": "2026-12-28",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "fara Kladeruby",
+    "organizer": "farnost Kelč",
+    "summary": "V Kladerubách se 28. prosince koná vánoční koncert. Akci pořádá farnost Kelč.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vanoce",
+     "kladeruby"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "PONEDĚLÍ 28.12. 17:00 KLADERUBY - VÁNOČNÍ KONCERT"
+   }
+  ]
+ },
  "ex-8b1daa1957": {
   "at": "2026-11-19T09:58:39.378Z",
   "events": []
@@ -12659,6 +12855,89 @@
     "image": null,
     "repeat": null,
     "quote": "V pátek po mši svaté v 18:45 bude v kostele v Rožnově biblická přednáška P. Bedřicha Horáka."
+   }
+  ]
+ },
+ "ex-949ebc9b66": {
+  "at": "2026-12-22T02:30:18.723Z",
+  "events": [
+   {
+    "title": "Prohlídka betlému a koncert souboru Aldamáš",
+    "date": "2026-12-25",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:30",
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "V kostele se 25. 12. 2026 koná prohlídka betlému a koncert souboru Aldamáš.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "betlém",
+     "koncert",
+     "aldamáš"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Pátek 25. 12. 2026 … 15:00 – 16:30 Koncert souboru Aldamáš"
+   },
+   {
+    "title": "Prohlídka betlému",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "26. 12. 2026 je otevřen betlém k prohlídkám.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "betlém"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Sobota 26. 12. 2026 … 17:00"
+   },
+   {
+    "title": "Prohlídka betlému",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "14:00",
+    "endTime": "17:00",
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "27. 12. 2026 je otevřen betlém k prohlídkám.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "betlém"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Neděle Sv. Svaté Rodiny 27. 12. 2026 … 14:00 – 17:00"
+   },
+   {
+    "title": "Prohlídka betlému",
+    "date": "2026-12-28",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "28. 12. 2026 je otevřen betlém k prohlídkám.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "betlém"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Pondělí 28. 12. 2026 … 15:00 – 17:00"
    }
   ]
  },
@@ -16663,6 +16942,33 @@
    }
   ]
  },
+ "ex-ce2f152271": {
+  "at": "2026-12-22T02:30:57.846Z",
+  "events": [
+   {
+    "title": "Adventní koncert",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "13:30",
+    "endTime": null,
+    "location": "Kostel Všech svatých, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Adventní koncert v Kostele Všech svatých v Rožnově pod Radhoštěm, kde vystoupí Beskydský orchestr a Coro Valacco; výtěžek bude věnován neziskové organizaci Naděje, pobočka Rožnov p. R.",
+    "categories": [
+     "kultura",
+     "charita"
+    ],
+    "tags": [
+     "advent",
+     "koncert",
+     "naděje"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "20. 12. 2026"
+   }
+  ]
+ },
  "ex-cea51f626d": {
   "at": "2026-11-22T08:00:05.589Z",
   "events": []
@@ -20629,6 +20935,10 @@
   "at": "2026-12-08T02:32:19.778Z",
   "text": "Navrhni\ntříkrálový\nkelimek\nSoutěž pro\nkoledníky\nVeškeré informace najdeš na:\nwww.acho.charita.cz\nnebo tady"
  },
+ "ocr-1efb82ec4d": {
+  "at": "2026-12-22T02:30:55.337Z",
+  "text": "VÁNOCE\nv rožnovské farnosti\n\nČTVRTEK 24. PROSINCE 2026 • ŠTĚDRÝ DEN\n16.00 | Pastýřská mše sv. ve farním kostele\n16.00 | Dětská mše sv. ve Vigantiích\n24.00 | Půlnoční mše sv. ve farním kostele\n\nPÁTEK 25. 12. 2026 • SLAVNOST NAROZENÍ PÁNE\n7.00, 8.15 a 10.00 | Vánoční bohoslužby\n10.30 | Mše svatá ve Vigantiích\n17.00 | Koncert cimbalové muziky Aldamáš\n\nSOBOTA 26. 12. 2026 • SVÁTEK SVATÉHO ŠTĚPANA\n7.00, 8.15 a 10.00 | Bohoslužby\n\nNEDĚLE 27. 12. 2026 • SVÁTEK SVATÉ RODINY\n7.00, 8.15 a 10.00 | Mše sv. ze Svatku Svaté Rodiny, žehnání vína\n10.30 | Mše svatá ve Vigantiích\n\nPONEDĚLÍ 28. 12. 2026 • SVÁTEK SVATÝCH MLÁDĚTEK\n18.00 | Mše svatá\n\nÚTERÝ 29. 12. 2026 • 5. DEN V OKTÁVU NAROZENÍ PÁNE\n7.00 | Mše svatá\n17.00 | Koncert Moniky Švandové v kostele\n\nSTŘEDA 30. 12. 2026 • 6. DEN V OKTÁVU NAROZENÍ PÁNE\n18.00 | Mše svatá\n\nČTVRTEK 31. PROSINCE 2026 • SV. SILVESTRA\n16.00 | Děkovná mše svatá\n\nPÁTEK 1.1. 2027 • NOVÝ ROK | MATKY BOŽÍ P. MARIE\n7.00, 8.15 a 10.00 | Mše svaté\n10.30 | Mše svatá ve Vigantiích\n\nBěhem vánočních svátků bude možnost PROHLÍDKY JESLIČEK.\nMateřské a základní školy si mohou domluvit prohlídku jesliček po vánočních\nsvátcích na tel.: +420 731 402 085."
+ },
  "ocr-20e48b8aef": {
   "at": "2026-12-03T02:30:04.622Z",
   "text": "Charita\nValašské Meziříčí\nROŽNOV POD RADHOŠTĚM\n8. - 9. 1. 2027\nTŘÍKRÁLOVÁ\nSBÍRKA\n1.-14. ledna 2027\nkaždá koruna\npomáhá\nTŘÍKRÁLOVÁ\nSBÍRKA"
@@ -20652,6 +20962,10 @@
  "ocr-34d90d0e95": {
   "at": "2026-12-08T02:33:24.810Z",
   "text": "[prázdně]"
+ },
+ "ocr-391956c925": {
+  "at": "2026-12-22T02:30:06.983Z",
+  "text": "Besedování Aleny Čípoové\nSetkání kultur a náboženství\nna čaj s židem, křesťanem a muslimem\nstředa 13. 1. 2027 19:00\nsál klubu Vrátnice Rožnov pod Radhoštěm\nVečer otevřeného dialogu\ns představiteli tří abrahámovských náboženství a kultur."
  },
  "ocr-3d253b3d2e": {
   "at": "2026-12-07T02:49:28.431Z",
@@ -20773,6 +21087,10 @@
   "at": "2026-11-17T10:42:19.203Z",
   "text": "EKUŠPACÍR Č. 5/2026\nNA ZŘÍCENINU ŠOSTÝN\n8. listopadu 2026 od 14 h\nTrasa dlouhá 4km\nsraz na parkovišti u koupaliště v Kopřivnici\nBlíží informace tel. 733 741 636\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nADRA"
  },
+ "ocr-7bdd53612a": {
+  "at": "2026-12-22T02:30:08.962Z",
+  "text": "[Prázdná odpověď]"
+ },
  "ocr-7fda597aed": {
   "at": "2026-11-17T11:23:00.727Z",
   "text": "2. Moravská pouť seniorů\nna Svatém Hostýně\n21. 5. 2026\nPROGRAM :"
@@ -20857,6 +21175,10 @@
   "at": "2026-11-29T02:31:01.645Z",
   "text": "Farnost Choryně\nzve na\nRORÁTNÍ MŠE SVATÉ\nKaždou adventní sobotu v 6.45 hod.\nLucerničky budou k dispozici v chodbě kostela.\nPo mši bude na faře pro děti\npřipravená snídaně."
  },
+ "ocr-a855c7df83": {
+  "at": "2026-12-22T02:30:33.846Z",
+  "text": "KŘEST"
+ },
  "ocr-a8e8cd7c63": {
   "at": "2026-11-17T11:20:44.240Z",
   "text": "Centrum pro rodinu Valašské Meziříčí vás zve na\nADVENTNÍ DUCHOVNÍ OBNOVU\nPRO ŽENY\n\"V mých očích jsi drahá a vzácná\""
@@ -20880,6 +21202,10 @@
  "ocr-b3047d9e97": {
   "at": "2026-11-17T11:52:01.943Z",
   "text": "Adventní duchovní obnova\ns o. Michaelem Špilarem\nJONÁŠ V NÁS – TAKY\nSE TI NECHCE JÍT?\nsobота 28. listopadu 2026\nfarní kostel Nanebevzetí Panný Marie\nPROGRAM:\n13:30–14:15 PROMLUVÁ\n14:15–14:45 PŘESTÁVKA\n14:45–15:30 PROMLUVÁ\n15:30–16:00 PŘESTÁVKA\n16:00–16:30 MODLITBA SV. RŮŽENCE\n16:30–17:30 MŠE SV. S NEDĚLNÍ PLATNOSTÍ\n17:30–18:30 SPOLEČNÁ VEČEŘE\n18:30–20:00 MODLITEBNÍ VEČER S CHVÁLAMI\nPŘÍLEŽITOST KE SV. SMÍŘENÍ: 15:30–16:30\nMožnost hlídání dětí od 13:15 do 16:30 v DS Rybicky.\nPřihlašování večeře a hlídání do 22.11. přes QR kód nebo v sakristii.\nPŘIJĎTE SPOLEČNĚ PROŽÍT VSTUP DO ADVENTNÍ DOBY!\nŘÍMSKOKATOLICKÁ FARNOST\nVALASSKÉ MEZÍRČÍ"
+ },
+ "ocr-b71b5a5c1b": {
+  "at": "2026-12-22T02:30:14.554Z",
+  "text": "DEN\nPátek 25. 12. 2026, Boží narození\nSobota 26. 12. 2026, sv. Štěpána\nNeděle Sv. Svaté Rodiny 27. 12. 2026\nPondělí 28. 12. 2026\nÚterý 29. 12. 2026\nStředa 30. 12. 2026\nČtvrtek 31. 12. 2026, sv. Silvestra\nPátek 1. 1. 2027, Nový rok\n\nČAS\n15:00 – 16:30\nKoncert souboru Aldamáš\n17:00\n14:00 – 17:00\n15:00 – 17:00\n15:00 – 17:00\nKoncert Moniky Švandové a hostů\n17:00\n15:00 – 17:00\n14:00 – 16:00\n14:00 – 16:00"
  },
  "ocr-b76964b95d": {
   "at": "2026-12-08T02:30:21.399Z",
