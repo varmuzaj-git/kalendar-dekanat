@@ -7192,6 +7192,53 @@
   "at": "2026-11-27T02:34:10.630Z",
   "events": []
  },
+ "ex-486c2bb848": {
+  "at": "2026-12-23T02:30:46.847Z",
+  "events": [
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-22",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:00",
+    "location": "kostel, Hutisko‑Solany",
+    "organizer": "farnost Hutisko‑Solany",
+    "summary": "Předvánoční zpověď v kostele Hutisko‑Solany, kde budou zpovídat čtyři kněží.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00-16:00"
+   },
+   {
+    "title": "Zpívání u jesliček s malou scholou",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "kostel sv. Štěpána, Hutisko‑Solany",
+    "organizer": "farnost Hutisko‑Solany",
+    "summary": "Po mši svaté na svátek sv. Štěpána se koná zpívání u jesliček s malou scholou, určené pro děti, rodiče i prarodiče.",
+    "categories": [
+     "kultura",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "jesličky",
+     "advent"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Srdečně zveme v sobotu 26. 12. 2026, po mši svaté na svátek sv. Štěpána, ... na „Zpívání u jesliček s malou scholou“."
+   }
+  ]
+ },
  "ex-4c2dfbc2ad": {
   "at": "2026-11-20T02:31:32.225Z",
   "events": []
@@ -10447,6 +10494,53 @@
     ],
     "image": null,
     "quote": "20.11.2026\nMŠE SVATÁ V 17:30\nVEČER CHVAL V 18:30"
+   }
+  ]
+ },
+ "ex-750be5231c": {
+  "at": "2026-12-23T02:30:07.874Z",
+  "events": [
+   {
+    "title": "Koncert souboru Aldamáš",
+    "date": "2026-12-25",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:30",
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "Koncert souboru Aldamáš se koná v pátek 25. prosince 2026 v čase 15:00–16:30.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "aldamáš",
+     "vánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Pátek 25. 12. 2026, 15:00 – 16:30 Koncert souboru Aldamáš"
+   },
+   {
+    "title": "Koncert Moniky Švandové a hostů",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "14:00",
+    "endTime": "17:00",
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "Koncert Moniky Švandové a hostů se koná v sobotu 26. prosince 2026 v čase 14:00–17:00.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "monika‑švandová",
+     "vánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Sobota 26. 12. 2026, 14:00 – 17:00 Koncert Moniky Švandové a hostů"
    }
   ]
  },
@@ -16297,6 +16391,51 @@
      "until": null
     },
     "quote": "V rámci jubilea bude zdůrazněn každý 5. den v měsíci jako den modliteb za arcidiecézi."
+   }
+  ]
+ },
+ "ex-bc381ccdd6": {
+  "at": "2026-12-23T02:31:21.163Z",
+  "events": [
+   {
+    "title": "Předvánoční svátost smíření – Rožnov pod Radhoštěm",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "Rožnov pod Radhoštěm",
+    "organizer": "farnost Dolní Bečva",
+    "summary": "Předvánoční svátost smíření s devíti zpovědníky, konaná v Rožnově pod Radhoštěm.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "confession",
+     "roznov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "OD 15.00 DO 17.00 - PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V ROŽNOVĚ (9 ZPOVĚDNÍKŮ)"
+   },
+   {
+    "title": "Předvánoční svátost smíření – Horní Bečva",
+    "date": "2026-12-21",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": "Horní Bečva",
+    "organizer": "farnost Dolní Bečva",
+    "summary": "Předvánoční svátost smíření s dvěma zpovědníky v Horní Bečvě.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "confession",
+     "horni-becva"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "OD 15.00 DO 17.00 - PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ NA HORNÍ BEČVĚ (2 ZPOVĚDNÍCI)"
    }
   ]
  },

@@ -4310,10 +4310,12 @@
    "tags": [
     "Vánoce",
     "confession",
-    "pre-christmas"
+    "pre-christmas",
+    "roznov"
    ],
    "altTitles": [
-    "Předvánoční svátost smíření"
+    "Předvánoční svátost smíření",
+    "Předvánoční svátost smíření – Rožnov pod Radhoštěm"
    ]
   },
   {
@@ -4346,6 +4348,32 @@
    ],
    "altTitles": [
     "Skalička Sokolovna – koncert Moravské veselky"
+   ]
+  },
+  {
+   "organizers": [
+    "dolnibecva"
+   ],
+   "id": "dolnibecva-b5714d3458",
+   "source": "dolnibecva",
+   "sources": [
+    "dolnibecva"
+   ],
+   "title": "Předvánoční svátost smíření – Horní Bečva",
+   "start": "2026-12-21T15:00",
+   "end": "2026-12-21T17:00",
+   "allDay": false,
+   "location": "Horní Bečva",
+   "url": "https://www.farnostdolnibecva.cz/aktuality/nedelni-ohlasky-20122026",
+   "description": "Předvánoční svátost smíření s dvěma zpovědníky v Horní Bečvě.",
+   "recurring": false,
+   "categories": [
+    "zpoved"
+   ],
+   "tags": [
+    "confession",
+    "horni-becva",
+    "Vánoce"
    ]
   },
   {
@@ -4745,14 +4773,12 @@
   },
   {
    "organizers": [
-    "charita",
-    "dolnibecva"
+    "charita"
    ],
    "id": "zasova-8a27749e72",
    "source": "zasova",
    "sources": [
-    "zasova",
-    "dolnibecva"
+    "zasova"
    ],
    "title": "Tříkrálová sbírka – koledníci v Zašově",
    "start": "2027-01-09",
@@ -4768,13 +4794,7 @@
    "tags": [
     "tříkrálová sbírka",
     "charita",
-    "seniori",
-    "charity",
-    "three-kings"
-   ],
-   "location": "fara Dolní Bečva",
-   "altTitles": [
-    "Tříkrálová sbírka"
+    "seniori"
    ]
   },
   {
