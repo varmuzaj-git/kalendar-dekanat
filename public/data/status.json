@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:05:04.114Z",
+ "generatedAt": "2026-12-24T02:31:46.490Z",
  "sources": [
   {
    "id": "rucne",
@@ -7,7 +7,7 @@
    "error": null,
    "count": 51,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T23:05:04.082Z"
+   "lastSuccess": "2026-12-24T02:30:03.330Z"
   },
   {
    "id": "roznov",
@@ -15,7 +15,7 @@
    "error": null,
    "count": 26,
    "excluded": 3,
-   "lastSuccess": "2026-12-23T02:30:08.882Z"
+   "lastSuccess": "2026-12-24T02:30:06.097Z"
   },
   {
    "id": "valmez",
@@ -23,7 +23,7 @@
    "error": null,
    "count": 6,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T02:30:09.688Z"
+   "lastSuccess": "2026-12-24T02:30:06.837Z"
   },
   {
    "id": "kelc",
@@ -31,7 +31,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T02:30:10.076Z"
+   "lastSuccess": "2026-12-24T02:30:07.213Z"
   },
   {
    "id": "zasova",
@@ -39,7 +39,7 @@
    "error": null,
    "count": 16,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T02:30:11.533Z"
+   "lastSuccess": "2026-12-24T02:30:08.847Z"
   },
   {
    "id": "loucka",
@@ -47,7 +47,7 @@
    "error": null,
    "count": 0,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T02:30:11.754Z"
+   "lastSuccess": "2026-12-24T02:30:09.104Z"
   },
   {
    "id": "zubri",
@@ -55,7 +55,7 @@
    "error": null,
    "count": 28,
    "excluded": 4,
-   "lastSuccess": "2026-12-23T02:30:32.479Z"
+   "lastSuccess": "2026-12-24T02:30:31.305Z"
   },
   {
    "id": "vidce",
@@ -63,7 +63,7 @@
    "error": null,
    "count": 5,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T02:30:41.440Z"
+   "lastSuccess": "2026-12-24T02:30:40.835Z"
   },
   {
    "id": "vb",
@@ -71,7 +71,7 @@
    "error": null,
    "count": 14,
    "excluded": 26,
-   "lastSuccess": "2026-12-23T02:30:42.214Z"
+   "lastSuccess": "2026-12-24T02:30:41.635Z"
   },
   {
    "id": "hutisko",
@@ -79,7 +79,7 @@
    "error": null,
    "count": 0,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T02:30:46.848Z"
+   "lastSuccess": "2026-12-24T02:30:51.350Z"
   },
   {
    "id": "dolnibecva",
@@ -87,15 +87,15 @@
    "error": null,
    "count": 2,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T02:31:21.164Z"
+   "lastSuccess": "2026-12-24T02:30:52.230Z"
   },
   {
    "id": "choryne",
-   "ok": true,
-   "error": null,
-   "count": 19,
-   "excluded": 0,
-   "lastSuccess": "2026-12-23T02:31:22.223Z"
+   "ok": false,
+   "error": "Groq HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+   "count": 25,
+   "lastSuccess": "2026-12-23T02:31:22.223Z",
+   "failingSince": "2026-12-24T02:31:43.936Z"
   },
   {
    "id": "cpr",
@@ -103,7 +103,7 @@
    "error": null,
    "count": 3,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T02:31:24.839Z"
+   "lastSuccess": "2026-12-24T02:31:46.462Z"
   },
   {
    "id": "svatky",
@@ -111,7 +111,7 @@
    "error": null,
    "count": 39,
    "excluded": 0,
-   "lastSuccess": "2026-12-23T02:31:24.842Z"
+   "lastSuccess": "2026-12-24T02:31:46.465Z"
   }
  ]
 }
