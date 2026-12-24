@@ -275,43 +275,6 @@
  "events": [
   {
    "organizers": [],
-   "id": "svatky-622a727371",
-   "source": "svatky",
-   "sources": [
-    "svatky"
-   ],
-   "title": "Štědrý den",
-   "start": "2025-12-24",
-   "end": "2025-12-24",
-   "allDay": true,
-   "recurring": false,
-   "categories": [],
-   "tags": []
-  },
-  {
-   "organizers": [
-    "zubri"
-   ],
-   "id": "zubri-c71a39f4fa",
-   "source": "zubri",
-   "sources": [
-    "zubri"
-   ],
-   "title": "Vítaní Ježíška",
-   "start": "2025-12-24T15:00",
-   "end": "2025-12-24T16:00",
-   "allDay": false,
-   "location": "Kostel sv. Kateřiny",
-   "url": "https://www.farnostzubri.cz/udalosti/vitani-jeziska-6/",
-   "image": "https://www.farnostzubri.cz/content/uploads/2025/11/vitani-jeziska-2025.jpg",
-   "recurring": false,
-   "categories": [
-    "duchovni"
-   ],
-   "tags": []
-  },
-  {
-   "organizers": [],
    "id": "svatky-e0500ec4c8",
    "source": "svatky",
    "sources": [
