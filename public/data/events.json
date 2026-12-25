@@ -4353,28 +4353,30 @@
    "organizers": [
     "roznov"
    ],
-   "id": "roznov-4e4d9c0579",
+   "id": "roznov-c8eddbfec2",
    "source": "roznov",
    "sources": [
     "roznov"
    ],
-   "title": "Koncert",
-   "start": "2026-12-25T17:00",
-   "end": "2026-12-25T19:00",
+   "title": "Koncert souboru Aldamáš",
+   "start": "2026-12-25T15:00",
+   "end": "2026-12-25T16:30",
    "allDay": false,
-   "location": "cimbálové muziky Aldamáš Rožnov, farní kostel",
-   "url": "https://farnostroznov.cz/udalost_detail.php?id=444497",
-   "description": "Jako host vystoupí Rožnovská schola.\nVánoční\nkoncert\ncimbálové muziky\nALDAMÁŠ",
+   "url": "https://www.farnostroznov.cz/blog_clanek/pozvani-k-jeslickam-29064",
+   "description": "Koncert souboru Aldamáš v kostele během vánočních svátků.",
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/blog/906_1797839280_848x477.jpg",
    "recurring": false,
    "categories": [
     "kultura"
    ],
    "tags": [
     "koncert",
+    "aldamáš",
     "Vánoce"
    ],
-   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/akce/954_1797372288.jpg",
+   "location": "cimbálové muziky Aldamáš Rožnov, farní kostel",
    "altTitles": [
+    "Koncert",
     "Koncert cimbálové muziky Aldamáš"
    ]
   },
@@ -4538,6 +4540,32 @@
    "tags": [
     "pilgrimáž",
     "kapličky"
+   ]
+  },
+  {
+   "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-cc723ed104",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "Koncert Moniky Švandové a hostů",
+   "start": "2026-12-28T15:00",
+   "end": "2026-12-28T17:00",
+   "allDay": false,
+   "url": "https://www.farnostroznov.cz/blog_clanek/pozvani-k-jeslickam-29064",
+   "description": "Koncert Moniky Švandové a hostů v kostele během vánočních svátků.",
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/blog/906_1797839280_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "koncert",
+    "monika-svandová",
+    "Vánoce"
    ]
   },
   {

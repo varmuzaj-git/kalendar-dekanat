@@ -6615,6 +6615,79 @@
   "at": "2026-11-22T08:00:06.485Z",
   "events": []
  },
+ "ex-42647f79a3": {
+  "at": "2026-12-25T02:30:55.456Z",
+  "events": [
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-22",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:00",
+    "location": "kostel, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Předvánoční zpověď v kostele Hutisko‑Solanec bude v úterý 22. 12. 2026 od 15:00 do 16:00, kněží Matyáš, Horák, Svoboda a Dujka.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00-16:00"
+   },
+   "title",
+   ":",
+   "Zpívání u jesliček s malou scholou",
+   "date",
+   ":",
+   "2026-12-26",
+   "endDate",
+   ":null",
+   "time",
+   ":null",
+   "endTime",
+   ":null",
+   "location",
+   ":",
+   "kostel sv. Štěpána",
+   "Hutisko‑Solanec",
+   "organizer",
+   ":",
+   "farnost Hutisko‑Solanec",
+   "summary",
+   ":",
+   "Po mši svaté na svátek sv. Štěpána 26. 12. 2026 jsou zváni děti",
+   "rodiče i prarodiče na „Zpívání u jesliček s malou scholou",
+   ".",
+   "categories",
+   ":",
+   [
+    "kultura",
+    "rodina",
+    "deti"
+   ],
+   "tags",
+   ":",
+   [
+    "jesličky",
+    "zpívání"
+   ],
+   "image",
+   ":null",
+   "repeat",
+   ":null",
+   "quote",
+   ":",
+   "Srdečně zveme v sobotu 26. 12. 2026",
+   "po mši svaté na svátek sv. Štěpána",
+   "všechny děti",
+   "rodiče i prarodiče na „Zpívání u jesliček s malou scholou",
+   ""
+  ]
+ },
  "ex-441fac27d4": {
   "at": "2026-11-19T02:31:25.519Z",
   "events": [
@@ -8053,6 +8126,51 @@
    }
   ]
  },
+ "ex-52119f342c": {
+  "at": "2026-12-25T02:30:10.260Z",
+  "events": [
+   {
+    "title": "Koncert souboru Aldamáš",
+    "date": "2026-12-25",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:30",
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "Koncert souboru Aldamáš v kostele během vánočních svátků.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "aldamáš"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "15:00 – 16:30\nKoncert souboru Aldamáš"
+   },
+   {
+    "title": "Koncert Moniky Švandové a hostů",
+    "date": "2026-12-28",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "17:00",
+    "location": null,
+    "organizer": "farnost Rožnov pod Radhoštěm",
+    "summary": "Koncert Moniky Švandové a hostů v kostele během vánočních svátků.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "monika-svandová"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "15:00 – 17:00\nKoncert Moniky Švandové a hostů"
+   }
+  ]
+ },
  "ex-523626728f": {
   "at": "2026-12-02T02:30:22.692Z",
   "events": [
@@ -9185,6 +9303,10 @@
     "quote": "Tradiční Dušičková sbírka na Charitu bude příští neděli 1. listopadu."
    }
   ]
+ },
+ "ex-599ad588f5": {
+  "at": "2026-12-25T02:30:07.444Z",
+  "events": []
  },
  "ex-5a67242c04": {
   "at": "2026-12-10T02:31:59.372Z",
@@ -21138,6 +21260,10 @@
   "at": "2026-11-20T13:22:35.228Z",
   "text": "PRO VŠECHNY, KTEŘÍ SI PROŠLI ROZVODEM ČI ROZPADEM PARTNERSKÉHO VZTAHU\nVYKROČIT\nSpolečenství\nHledáš společenství po rozpadu manželství či partnerství? Nemusíš na to být sám."
  },
+ "ocr-2844063662": {
+  "at": "2026-12-25T02:30:07.002Z",
+  "text": "[Prázdná odpověď]"
+ },
  "ocr-2d8a9444eb": {
   "at": "2026-11-17T10:43:52.861Z",
   "text": "Spolufinancováno\nEvropskou unií\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nTRÉNINK PAMĚTI\nPODZIM/ZIMA 2026\n17. září\n8. října\n5. listopadu\n3. prosince\nlektorka: MONIKA SANTOVJÁKOVÁ\n• trénink paměti vždy od 9.30-11 h\n• fara Valašské Meziříčí, Královského 60/8\n• zábavnou formou trénink a koncentrace vašeho mozku\nPOČET OSOB OMEZENÝ\nZDARMA PRO SENIORY\nNUTNÉ PŘIHLÁŠENÍ\nCENTRUM PRO RODINU\nTEL. 605 552 728, 733 741 636\nwww.valmez.dcpr.cz\nNázev projektu: MASR OPZ+2.projekt\nReg.č.projektu: CZ.03.02.01/00/25_084/0006322"
@@ -21397,6 +21523,10 @@
  "ocr-b76964b95d": {
   "at": "2026-12-08T02:30:21.399Z",
   "text": "3.\nadventní\nkoncert\n13. 12. 2026\n16.30\nV programu vystoupí žáci\na soubory ZUŠ Rožnov p. R.\nVýtěžek sbírky bude\nvěnován: Iskéře o.p.s.\nKostel Všech svatých\nRožnov p. R."
+ },
+ "ocr-b8fddaa3a3": {
+  "at": "2026-12-25T02:30:06.468Z",
+  "text": "[Prázdná odpověď]"
  },
  "ocr-bee346aca9": {
   "at": "2026-11-17T12:58:21.161Z",
