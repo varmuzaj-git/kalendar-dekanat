@@ -3699,6 +3699,53 @@
    }
   ]
  },
+ "ex-13cee61259": {
+  "at": "2026-12-26T02:30:12.666Z",
+  "events": [
+   {
+    "title": "Tříkrálová sbírka",
+    "date": "2027-01-01",
+    "endDate": "2027-01-14",
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Charita Valašské Meziříčí",
+    "summary": "Charita Valašské Meziříčí vyhlašuje Tříkrálovou sbírku, která proběhne od 1. do 14. ledna 2027 a podpoří seniory, osoby se zdravotním postižením a rodiny v nouzi.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "tříkrálová",
+     "sbírka",
+     "charita"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "1.-14. ledna 2027"
+   },
+   {
+    "title": "Tříkrálová sbírka – koledníci v Zašově",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "Charita Valašské Meziříčí, Zašová",
+    "organizer": "Charita Valašské Meziříčí",
+    "summary": "Koledníci navštíví Zašovou a budou sbírat dary pro Tříkrálovou sbírku, která pomáhá seniorům a rodinám v nouzi.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "tříkrálová",
+     "sbírka",
+     "koledníci"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "9. 1. 2027"
+   }
+  ]
+ },
  "ex-142f2832f9": {
   "at": "2026-12-21T02:31:40.391Z",
   "events": [
@@ -5325,6 +5372,75 @@
     "image": null,
     "repeat": null,
     "quote": "12. června 2027 – TÉMA: Ženy, které mění svět"
+   }
+  ]
+ },
+ "ex-1f1c274e9a": {
+  "at": "2026-12-26T02:31:12.282Z",
+  "events": [
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-22",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:00",
+    "location": "kostel, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Předvánoční zpověď v kostele Hutisko‑Solanec bude v úterý 22. 12. 2026 od 15:00 do 16:00 se čtyřmi kněžími.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00-16:00"
+   },
+   {
+    "title": "Zpívání u jesliček s malou scholou",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "kostel sv. Štěpána, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Po mši svaté na svátek sv. Štěpána se v sobotu 26. 12. 2026 koná „Zpívání u jesliček s malou scholou“ pro děti, rodiče i prarodiče.",
+    "categories": [
+     "kultura",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "jesličky",
+     "advent",
+     "zpívání"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Srdečně zveme v sobotu 26. 12. 2026, po mši svaté na svátek sv. Štěpána, všechny děti, rodiče i prarodiče na „Zpívání u jesliček s malou scholou“."
+   },
+   {
+    "title": "Vánoční koncert",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "V neděli 27. 12. 2026 od 15:00 se v kostele sv. Josefa v Hutisku‑Solanci koná vánoční koncert s Anetou, Josefem a Antonínem Kratochvílovými.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoce",
+     "hudba"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte také srdečné pozvání na vánoční koncert v neděli 27. 12. 2026 od 15:00 v našem kostele sv. Josefa v Hutisku‑Solanci, vystoupí Aneta, Josef a Antonín Kratochvílovi."
    }
   ]
  },
@@ -10531,6 +10647,10 @@
     "quote": "slavnostní žehnání proběhlo v sobotu 19. září"
    }
   ]
+ },
+ "ex-738618ac4b": {
+  "at": "2026-12-26T02:30:09.315Z",
+  "events": []
  },
  "ex-738b1a866f": {
   "at": "2026-11-24T02:31:20.768Z",
@@ -20584,6 +20704,32 @@
     "image": null,
     "repeat": null,
     "quote": "PŘEDVÁNOČNÍ SVÁTOST SMÍŘENÍ V NAŠEM KOSTELE PROBĚHNE VE ČTVRTEK 17. PROSINCE OD 15 DO 17 HODIN."
+   }
+  ]
+ },
+ "ex-f97f49c119": {
+  "at": "2026-12-26T02:30:10.422Z",
+  "events": [
+   {
+    "title": "Roráty",
+    "date": "2026-12-24",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Zašová a Veselá",
+    "summary": "Roráty se konají 24. prosince 2026.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "roráty",
+     "předvánoce",
+     "vánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Roráty (24.12.2026)"
    }
   ]
  },

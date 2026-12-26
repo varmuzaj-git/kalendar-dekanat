@@ -4277,6 +4277,32 @@
    ]
   },
   {
+   "organizers": [
+    "zasova"
+   ],
+   "id": "zasova-11be173586",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Roráty",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/nove-fotky-ve-fotogalerii-17689",
+   "description": "Roráty se konají 24. prosince 2026.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1746952110_848x477.png",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "roráty",
+    "předvánoce",
+    "vánoce"
+   ]
+  },
+  {
    "organizers": [],
    "id": "svatky-063b7b6014",
    "source": "svatky",
@@ -4578,17 +4604,17 @@
    "organizers": [
     "charita"
    ],
-   "id": "zasova-fd9f49aa21",
+   "id": "zasova-22c82b5e75",
    "source": "zasova",
    "sources": [
     "zasova"
    ],
-   "title": "Tříkrálová sbírka – celková akce",
+   "title": "Tříkrálová sbírka",
    "start": "2027-01-01",
    "end": "2027-01-14",
    "allDay": true,
    "url": "https://www.zasova.net/blog_clanek/trikralova-sbirka-2027-28647",
-   "description": "Tříkrálová sbírka probíhá od 1. do 14. ledna 2027 a sbírá dary pro seniory, osoby se zdravotním postižením, rodiny v nouzi i bezdomovce.",
+   "description": "Charita Valašské Meziříčí vyhlašuje Tříkrálovou sbírku, která proběhne od 1. do 14. ledna 2027 a podpoří seniory, osoby se zdravotním postižením a rodiny v nouzi.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796633393_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4597,9 +4623,9 @@
     "seniori"
    ],
    "tags": [
-    "tříkrálová sbírka",
-    "charita",
-    "seniori"
+    "tříkrálová",
+    "sbírka",
+    "charita"
    ]
   },
   {
@@ -4712,17 +4738,20 @@
    "start": "2027-01-09",
    "end": "2027-01-09",
    "allDay": true,
+   "location": "Charita Valašské Meziříčí, Zašová",
    "url": "https://www.zasova.net/blog_clanek/trikralova-sbirka-2027-28647",
-   "description": "Koledníci vyrazí 9. 1. 2027 do ulic Zašovy, aby rozdávali radost a sbírali dary na podporu potřebných.",
+   "description": "Koledníci navštíví Zašovou a budou sbírat dary pro Tříkrálovou sbírku, která pomáhá seniorům a rodinám v nouzi.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796633393_848x477.jpg",
    "recurring": false,
    "categories": [
-    "charita"
+    "charita",
+    "rodina",
+    "seniori"
    ],
    "tags": [
-    "tříkrálová sbírka",
-    "charita",
-    "seniori"
+    "tříkrálová",
+    "sbírka",
+    "koledníci"
    ]
   },
   {
