@@ -274,23 +274,6 @@
  ],
  "events": [
   {
-   "organizers": [],
-   "id": "svatky-6e04b701f8",
-   "source": "svatky",
-   "sources": [
-    "svatky"
-   ],
-   "title": "2. svátek vánoční",
-   "start": "2025-12-26",
-   "end": "2025-12-26",
-   "allDay": true,
-   "recurring": false,
-   "categories": [],
-   "tags": [
-    "Vánoce"
-   ]
-  },
-  {
    "organizers": [
     "zubri"
    ],
