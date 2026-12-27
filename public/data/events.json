@@ -383,6 +383,33 @@
   },
   {
    "organizers": [
+    "valmez"
+   ],
+   "id": "valmez-e50fcd9fd7",
+   "source": "valmez",
+   "sources": [
+    "valmez"
+   ],
+   "title": "Opakovací taneční lekce před farním plesem",
+   "start": "2026-01-10T15:30",
+   "end": "2026-01-10T17:30",
+   "allDay": false,
+   "location": "tělocvična ZŠ Salvátor, Valašské Meziříčí",
+   "url": "https://farnost-valmez.cz/blog_clanek/predplesove-tanceni-29183",
+   "description": "V neděli 10. ledna 2026 se v tělocvičně ZŠ Salvátor uskuteční opakovací taneční lekce před farním plesem, kde vás provedou Kryštof a Terezie Mikuškoví a Monika a Martin Goldovi.",
+   "image": "https://o1.agendafarnosti.cz/farnost-valmez.cz/img/blog/183_1798316331_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "tanec",
+    "lekce",
+    "ples"
+   ]
+  },
+  {
+   "organizers": [
     "cpr"
    ],
    "id": "cpr-da18618bd9",
@@ -4613,6 +4640,80 @@
   },
   {
    "organizers": [
+    "dolnibecva"
+   ],
+   "id": "dolnibecva-9e68d14c56",
+   "source": "dolnibecva",
+   "sources": [
+    "dolnibecva"
+   ],
+   "title": "Modlitba rozjímavého růžence",
+   "start": "2027-01-02T06:00",
+   "end": "2027-01-02T08:00",
+   "allDay": false,
+   "url": "https://www.farnostdolnibecva.cz/aktuality/nedelni-ohlasky-27122026",
+   "description": "Ranní modlitba rozjímavého růžence pro věřící.",
+   "recurring": false,
+   "categories": [
+    "duchovni"
+   ],
+   "tags": [
+    "růžence",
+    "modlitba"
+   ]
+  },
+  {
+   "organizers": [
+    "dolnibecva"
+   ],
+   "id": "dolnibecva-5948d31048",
+   "source": "dolnibecva",
+   "sources": [
+    "dolnibecva"
+   ],
+   "title": "Vánoční koncert Rosénky a jejích hostů",
+   "start": "2027-01-02T14:30",
+   "end": "2027-01-02T16:30",
+   "allDay": false,
+   "url": "https://www.farnostdolnibecva.cz/aktuality/nedelni-ohlasky-27122026",
+   "description": "Vánoční koncert s Rosénkou a hosty, vstupné bude věnováno na nové varhany.",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "koncert",
+    "vánoční",
+    "varhany",
+    "Vánoce"
+   ]
+  },
+  {
+   "organizers": [
+    "roznov"
+   ],
+   "id": "roznov-93fbbb0cc0",
+   "source": "roznov",
+   "sources": [
+    "roznov"
+   ],
+   "title": "Koncert",
+   "start": "2027-01-03T14:30",
+   "end": "2027-01-03T16:30",
+   "allDay": false,
+   "location": "souboru Rosénka Rožnov, farní kostel",
+   "url": "https://farnostroznov.cz/udalost_detail.php?id=454183",
+   "description": "Koncert souboru Rosénka se bude konat v neděli 3. ledna ve 14:30 v kostele v Rožnově.",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "koncert"
+   ]
+  },
+  {
+   "organizers": [
     "zubri"
    ],
    "id": "zubri-7ddd7ca2bd",
@@ -4685,6 +4786,33 @@
   },
   {
    "organizers": [
+    "hutisko"
+   ],
+   "id": "hutisko-1ffbf5cefd",
+   "source": "hutisko",
+   "sources": [
+    "hutisko"
+   ],
+   "title": "Benefiční večer štědrosti",
+   "start": "2027-01-08T19:30",
+   "end": "2027-01-08T21:30",
+   "allDay": false,
+   "location": "Kongresové centrum, Zlín",
+   "url": "https://www.farnosthutisko.cz/aktuality/",
+   "description": "Večer spojuje hudební tělesa a hosty Jiřího Pavlicu, Igora Bareše, Josefa Poláška a Pavla Helana, podpoří Jubilejní rok vděčnosti 2027.",
+   "recurring": false,
+   "categories": [
+    "charita",
+    "kultura"
+   ],
+   "tags": [
+    "benefice",
+    "hudba",
+    "charita"
+   ]
+  },
+  {
+   "organizers": [
     "cpr"
    ],
    "id": "zasova-2dd04b74ca",
@@ -4710,12 +4838,14 @@
   },
   {
    "organizers": [
-    "charita"
+    "charita",
+    "dolnibecva"
    ],
    "id": "zasova-8a27749e72",
    "source": "zasova",
    "sources": [
-    "zasova"
+    "zasova",
+    "dolnibecva"
    ],
    "title": "Tříkrálová sbírka – koledníci v Zašově",
    "start": "2027-01-09",
@@ -4734,7 +4864,11 @@
    "tags": [
     "tříkrálová",
     "sbírka",
-    "koledníci"
+    "koledníci",
+    "charita"
+   ],
+   "altTitles": [
+    "Tříkrálová sbírka"
    ]
   },
   {

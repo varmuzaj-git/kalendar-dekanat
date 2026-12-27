@@ -312,6 +312,12 @@
   "keep": false,
   "categories": []
  },
+ "cl-2a228d9f87": {
+  "keep": true,
+  "categories": [
+   "kultura"
+  ]
+ },
  "cl-2b437d3df1": {
   "keep": true,
   "categories": [
@@ -1966,6 +1972,7 @@
  "dup-46e81ccaba": false,
  "dup-647c945843": false,
  "dup-7b64939c0e": false,
+ "dup-7cf84aebdf": false,
  "dup-7d9b7e9a9a": false,
  "dup-7e157efc95": false,
  "dup-97aed63284": false,
@@ -6117,6 +6124,32 @@
    }
   ]
  },
+ "ex-2a84e179d6": {
+  "at": "2026-12-27T02:31:11.255Z",
+  "events": [
+   {
+    "title": "Opakovací taneční lekce před farním plesem",
+    "date": "2026-01-10",
+    "endDate": null,
+    "time": "15:30",
+    "endTime": null,
+    "location": "tělocvična ZŠ Salvátor, Valašské Meziříčí",
+    "organizer": "farnost Valašské Meziříčí",
+    "summary": "V neděli 10. ledna 2026 se v tělocvičně ZŠ Salvátor uskuteční opakovací taneční lekce před farním plesem, kde vás provedou Kryštof a Terezie Mikuškoví a Monika a Martin Goldovi.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "tanec",
+     "lekce",
+     "ples"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "V neděli 10.1. v 15.30 se v tělocvičně ZŠ Salvátor uskuteční opakovací taneční lekce před farním plesem."
+   }
+  ]
+ },
  "ex-2afc1a82f6": {
   "at": "2026-11-20T13:26:21.048Z",
   "events": []
@@ -7046,6 +7079,10 @@
     "quote": "5. prosince 2026"
    }
   ]
+ },
+ "ex-463f88c43f": {
+  "at": "2026-12-27T02:31:11.791Z",
+  "events": []
  },
  "ex-4675b780b5": {
   "at": "2026-12-10T02:30:18.227Z",
@@ -9422,6 +9459,10 @@
  },
  "ex-599ad588f5": {
   "at": "2026-12-25T02:30:07.444Z",
+  "events": []
+ },
+ "ex-5a5fcb8bad": {
+  "at": "2026-12-27T02:30:10.421Z",
   "events": []
  },
  "ex-5a67242c04": {
@@ -14181,6 +14222,55 @@
   "at": "2026-12-12T02:30:49.580Z",
   "events": []
  },
+ "ex-9fb04275e7": {
+  "at": "2026-12-27T02:31:59.463Z",
+  "events": [
+   {
+    "title": "Tříkrálový koncert",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko-Solanec",
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Koncert sborů ZUŠ z Rožnova pod Radhoštěm pod vedením Michaely Osmančíkové, jehož výtěžek půjde na opravu střechy kostela.",
+    "categories": [
+     "kultura",
+     "charita"
+    ],
+    "tags": [
+     "koncert",
+     "tříkrálový",
+     "charita"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte rovněž srdečné pozvání na tříkrálový koncert v našem kostele sv. Josefa v sobotu 9. ledna v 16:00."
+   },
+   {
+    "title": "Benefiční večer štědrosti",
+    "date": "2027-01-08",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "location": "Kongresové centrum, Zlín",
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Večer spojuje hudební tělesa a hosty Jiřího Pavlicu, Igora Bareše, Josefa Poláška a Pavla Helana, podpoří Jubilejní rok vděčnosti 2027.",
+    "categories": [
+     "charita",
+     "kultura"
+    ],
+    "tags": [
+     "benefice",
+     "hudba",
+     "charita"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Těšíme se na společné setkání 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   }
+  ]
+ },
  "ex-a1c29215a4": {
   "at": "2026-12-14T02:30:51.718Z",
   "events": [
@@ -15422,6 +15512,73 @@
     "image": null,
     "repeat": null,
     "quote": "23.9."
+   }
+  ]
+ },
+ "ex-b1c0eeb27f": {
+  "at": "2026-12-27T02:32:15.947Z",
+  "events": [
+   {
+    "title": "Vánoční koncert Rosénky a jejích hostů",
+    "date": "2027-01-02",
+    "endDate": null,
+    "time": "14:30",
+    "endTime": null,
+    "location": null,
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "Vánoční koncert s Rosénkou a hosty, vstupné bude věnováno na nové varhany.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoční",
+     "varhany"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "14:30 - VÁNOČNÍ KONCERT ROSÉNKY A JEJICH HOSTŮ"
+   },
+   {
+    "title": "Modlitba rozjímavého růžence",
+    "date": "2027-01-02",
+    "endDate": null,
+    "time": "06:00",
+    "endTime": null,
+    "location": null,
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "Ranní modlitba rozjímavého růžence pro věřící.",
+    "categories": [
+     "duchovni"
+    ],
+    "tags": [
+     "růžence",
+     "modlitba"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "6:00 - MODLITBA ROZJÍMAVÉHO RŮŽENCE"
+   },
+   {
+    "title": "Tříkrálová sbírka",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "fara Dolní Bečva",
+    "organizer": "Farnost Dolní Bečva",
+    "summary": "Charitativní sbírka na Tříkrále, kde se mohou kolegové hlásit u Antonína Poruby.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "sbírka",
+     "tříkrálová",
+     "charita"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "KOLEDNÍCI NA TŘÍKRÁLOVOU SBÍRKU (9. LEDNA 2027)"
    }
   ]
  },
@@ -21462,6 +21619,10 @@
   "at": "2026-12-10T02:30:13.509Z",
   "text": "Vánoce 2026\nVÁNOČNÍ BOHOSLUŽBY A AKCE\nve farnosti Valašské Meziříčí\n19. PROSINCE PŘEDVÁNOČNÍ ZPOVÍDÁNÍ 9:00 - 11:00\n20. PROSINCE ŽIVÝ BETLÉM NA NÁMĚSTÍ 14:30\n24. PROSINCE MŠE SVATÁ S CIMBÁLOVKOU 15:00\nMŠE SVATÁ 22:00, 24:00\n25. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\n26. PROSINCE MŠE SVATÁ 6:30, 8:00, 9:30\nMŠE SVATÁ V HRACHOVCI 10:00\n27. PROSINCE MŠE SVATÁ S OBNOVOU MANŽELSKÝCH SLIBŮ\n6:30, 8:00, 9:30, 18:30\nKONCERT SCHOLY A SCHOLIČKY 15:30\n28. PROSINCE PUTOVÁNÍ PO KAPLIČKÁCH 10:00\n31. PROSINCE MŠE SVATÁ NA PODĚKOVÁNÍ\nZA UPLNÝLÝ ROK 15:30\n1. LEDNA MŠE SVATÁ 6:30, 8:00, 9:30, 18:30\nMŠE SVATÁ V KRHOVÉ 16:00"
  },
+ "ocr-5227704326": {
+  "at": "2026-12-27T02:30:09.989Z",
+  "text": "Život naší farnosti\nSTATISTIKA ZA ROK 2026\nKŘTY\n43\n42 dětí\n20 chlapců\n22 dívek\n1 dospělý\nPRVNÍ SVATÉ PŘIJÍMÁNÍ\n35\nBIŘMOVÁNÍ\n17\nSVATBY\n4\nPOHŘBY\n62\n34 žen\n28 mužů\nŘímskokatolická\nfarnost\nValašské Meziříčí"
+ },
  "ocr-5601f23884": {
   "at": "2026-12-18T02:30:06.741Z",
   "text": "JAK ČÍST BIBLI\nO. THLIC. BEDŘICH HORÁK, PH.D."
@@ -21525,6 +21686,10 @@
  "ocr-72da5fa2c1": {
   "at": "2026-11-17T12:58:38.869Z",
   "text": "JMENOVÁNÍ FARÁŘEM\nTRUSINOVÁ\nJANA\nBÁRTEK\nDAVID\nZÁSTUPCI SPOLKŮ\nŠIMČÍKOVÁ\nANNA\nDS Rybíčky\nMIKUŠEK\nHYNEK\nZŠ Salvador\nKOLAJOVÁ\nKATERÍNA\nCharita\nČLENOVÉ EX OFFO\nBERKA\nJAN\nfarář\nZAWOJSKI\nMAREK\nkaplan\nDRÍMAL\nJIŘÍ\njáhen\nVRÁNA\nPETR\njáhen"
+ },
+ "ocr-738d936be0": {
+  "at": "2026-12-27T02:30:09.302Z",
+  "text": "Život naší farnosti\nSTATISTIKA ZA ROK 2026\nKŘTY\n43\n42 dětí\n20 chlapců\n22 dívek\n1 dospělý\nPRVNÍ SVATÉ PŘIJÍMÁNÍ\n35\nBIŘMOVÁNÍ\n17\nSVATBY\n4\nPOHŘBY\n62\n34 žen\n28 mužů\nŘímskokatolická\nfarnost\nValašské Meziříčí"
  },
  "ocr-7404f2374f": {
   "at": "2026-11-20T13:26:52.943Z",
@@ -21594,9 +21759,17 @@
   "at": "2026-11-17T11:20:38.530Z",
   "text": "MONS. MARTINA DAVIDA, BISKUPA OSTRAVSKO-OPAVSKÉHO.\nGODZONE TOUR 2026\nJEŠTĚ NENÍ\nPOZDĚ"
  },
+ "ocr-99b5e2c058": {
+  "at": "2026-12-27T02:31:09.473Z",
+  "text": "SRDEČNĚ VÁS ZVEME NA\nPřijďte si před farním plesem osvěžit základy společenských tanců, kterými Vás provedou Kryštof a Terezie Mikuškoví, Monika a Martin Goldoví.\nOPAKOVACÍ TANEČNÍ LEKCI\npřed farním plesem\n10. LEDNA 2026\nv tělocvičně ZŠ Salvátor\nS SEBOU:\nsportovní obuv se světlou podrážkou,\ntaneční obuv (se semišovou podrážkou),\npohodlné oblečení, pití\nZúčastnit se můžete i bez přihlášení.\nTĚŠÍME SE NA VÁS!\nPŘIHLAŠOVÁNÍ\npřes QR kód\nnebo na webu farnosti.\nKONTAKT:\nTerezie Mikušková\n731 644 811\nMonika Goldová\n773 980 800"
+ },
  "ocr-9c65348555": {
   "at": "2026-11-17T10:42:58.074Z",
   "text": "EKUŠPACÍR Č. 5/2026\nNA ZŘÍCENINU ŠOSTÝN\n8. listopadu 2026 od 14 h\nTrasa dlouhá 4km\nsraz na parkovišti u koupaliště v Kopřivnici\nBlíží informace tel. 733 741 636\nARCIBISKUPSTVÍ\nOLOMOUCKÉ\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZÍŘÍČÍ\nADRA"
+ },
+ "ocr-9ccca2169d": {
+  "at": "2026-12-27T02:31:10.448Z",
+  "text": "SRDEČNĚ VÁS ZVEME NA\nPřijďte si před\nfarním plesem\nosvěžit základy\nspolečenských tanců,\nkterými Vás provedou\nKryštof a Terezie\nMikuškovi,\nMonika a Martin\nGoldovi.\nOPAKOVACÍ\nTANEČNÍ LEKCI\npřed farním plesem\n10. LEDNA 2026\nv tělocvičně ZŠ Salvátor\nPŘIHLAŠOVÁNÍ\npřes QR kód\nnebo na webu farnosti.\nS SEBOU:\nsportovní obuv se světlou podrážkou či\ntaneční obuv (se semišovou podrážkou),\npohodlné oblečení, pití\nZúčastnit se můžete i bez přihlášení.\nTĚŠÍME SE NA VÁS!\nKONTAKT:\nTerezie Mikušková\n731 644 811\nMonika Goldová\n773 980 800"
  },
  "ocr-9d196f9c53": {
   "at": "2026-11-23T02:32:24.505Z",
