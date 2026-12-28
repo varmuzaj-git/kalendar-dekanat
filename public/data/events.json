@@ -274,31 +274,6 @@
  ],
  "events": [
   {
-   "organizers": [
-    "zubri"
-   ],
-   "id": "zubri-b6bfca4191",
-   "source": "zubri",
-   "sources": [
-    "zubri"
-   ],
-   "title": "Vánoční koncert",
-   "start": "2025-12-28T16:00",
-   "end": "2025-12-28T17:30",
-   "allDay": false,
-   "location": "Kostel sv. Kateřiny",
-   "url": "https://www.farnostzubri.cz/udalosti/vanocni-koncert-5/",
-   "image": "https://www.farnostzubri.cz/content/uploads/2025/11/vanocni-koncert-2025.jpg",
-   "recurring": false,
-   "categories": [
-    "kultura"
-   ],
-   "tags": [
-    "Vánoce",
-    "koncert"
-   ]
-  },
-  {
    "organizers": [],
    "id": "svatky-bb11329145",
    "source": "svatky",
