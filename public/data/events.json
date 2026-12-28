@@ -4614,17 +4614,17 @@
    "organizers": [
     "charita"
    ],
-   "id": "zasova-22c82b5e75",
+   "id": "zasova-41442cea62",
    "source": "zasova",
    "sources": [
     "zasova"
    ],
-   "title": "Tříkrálová sbírka",
+   "title": "Tříkrálová sbírka – období 1‑14. ledna 2027",
    "start": "2027-01-01",
    "end": "2027-01-14",
    "allDay": true,
    "url": "https://www.zasova.net/blog_clanek/trikralova-sbirka-2027-28647",
-   "description": "Charita Valašské Meziříčí vyhlašuje Tříkrálovou sbírku, která proběhne od 1. do 14. ledna 2027 a podpoří seniory, osoby se zdravotním postižením a rodiny v nouzi.",
+   "description": "Celostátní Tříkrálová sbírka probíhá od 1. do 14. ledna 2027 a podporuje seniory, osoby se zdravotním postižením a rodiny v nouzi.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796633393_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4633,9 +4633,9 @@
     "seniori"
    ],
    "tags": [
-    "tříkrálová",
-    "sbírka",
-    "charita"
+    "tříkrálová sbírka",
+    "charita",
+    "seniori"
    ]
   },
   {
@@ -4786,33 +4786,6 @@
   },
   {
    "organizers": [
-    "hutisko"
-   ],
-   "id": "hutisko-1ffbf5cefd",
-   "source": "hutisko",
-   "sources": [
-    "hutisko"
-   ],
-   "title": "Benefiční večer štědrosti",
-   "start": "2027-01-08T19:30",
-   "end": "2027-01-08T21:30",
-   "allDay": false,
-   "location": "Kongresové centrum, Zlín",
-   "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Večer spojuje hudební tělesa a hosty Jiřího Pavlicu, Igora Bareše, Josefa Poláška a Pavla Helana, podpoří Jubilejní rok vděčnosti 2027.",
-   "recurring": false,
-   "categories": [
-    "charita",
-    "kultura"
-   ],
-   "tags": [
-    "benefice",
-    "hudba",
-    "charita"
-   ]
-  },
-  {
-   "organizers": [
     "cpr"
    ],
    "id": "zasova-2dd04b74ca",
@@ -4841,19 +4814,19 @@
     "charita",
     "dolnibecva"
    ],
-   "id": "zasova-8a27749e72",
+   "id": "zasova-543a15fe75",
    "source": "zasova",
    "sources": [
     "zasova",
     "dolnibecva"
    ],
-   "title": "Tříkrálová sbírka – koledníci v Zašově",
+   "title": "Tříkrálová sbírka – Zašová",
    "start": "2027-01-09",
    "end": "2027-01-09",
    "allDay": true,
-   "location": "Charita Valašské Meziříčí, Zašová",
+   "location": "Charita, Zašová",
    "url": "https://www.zasova.net/blog_clanek/trikralova-sbirka-2027-28647",
-   "description": "Koledníci navštíví Zašovou a budou sbírat dary pro Tříkrálovou sbírku, která pomáhá seniorům a rodinám v nouzi.",
+   "description": "Koordinátor Lenka Princová vyzývá k podpoře Tříkrálové sbírky v Zašově. Sbírka pomáhá seniorům, lidem se zdravotním postižením a rodinám v nouzi.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796633393_848x477.jpg",
    "recurring": false,
    "categories": [
@@ -4862,10 +4835,11 @@
     "seniori"
    ],
    "tags": [
-    "tříkrálová",
+    "tříkrálová sbírka",
+    "charita",
+    "seniori",
     "sbírka",
-    "koledníci",
-    "charita"
+    "tříkrálová"
    ],
    "altTitles": [
     "Tříkrálová sbírka"
@@ -5474,6 +5448,39 @@
     "koncert",
     "kvarteto",
     "zašová"
+   ]
+  },
+  {
+   "organizers": [
+    "zasova"
+   ],
+   "id": "zasova-13a0cda7a3",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Den diecéze",
+   "start": "2027-05-29",
+   "end": "2027-05-29",
+   "allDay": true,
+   "location": "hora sv. Antonína, Zašová",
+   "url": "https://www.zasova.net/blog_clanek/pastyrsky-list-arcibiskupa-josefa-29192",
+   "description": "Den diecéze se koná 29. května 2027 na hoře sv. Antonína, kde se setkají rodiny, mládež i senioři v rámci děkanátních poutí za obnovu rodin.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1798366999_848x477.jpg",
+   "recurring": false,
+   "categories": [
+    "pout",
+    "rodina",
+    "seniori",
+    "duchovni",
+    "deti"
+   ],
+   "tags": [
+    "den diecéze",
+    "sv. antonín",
+    "pout",
+    "pouť",
+    "děkanát"
    ]
   },
   {

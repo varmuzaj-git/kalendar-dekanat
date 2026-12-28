@@ -6631,6 +6631,10 @@
   "at": "2026-11-18T02:32:48.306Z",
   "events": []
  },
+ "ex-4098bfae65": {
+  "at": "2026-12-28T02:30:25.263Z",
+  "events": []
+ },
  "ex-419f7778c1": {
   "at": "2026-11-24T02:32:32.180Z",
   "events": [
@@ -12985,6 +12989,95 @@
   "at": "2026-12-10T02:31:19.933Z",
   "events": []
  },
+ "ex-8e87e4d12a": {
+  "at": "2026-12-28T02:31:18.549Z",
+  "events": [
+   {
+    "title": "Vánoční koncert Moniky Švandové",
+    "date": "2026-12-29",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "kostel Všech svatých, Rožnov",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Vánoční koncert s Monikou Švandovou a hosty v kostele Všech svatých v Rožnově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoční",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zveme vás na vánoční koncert Moniky Švandové a hostů, který se bude konat v úterý v 17:00 hodin v kostele Všech svatých v Rožnově."
+   },
+   {
+    "title": "Tříkrálový koncert",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Tříkrálový koncert se sbory ZUŠ z Rožnova pod Radhoštěm, výtěžek jde na opravu střechy kostela.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "tříkrálový",
+     "koncert"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte rovněž srdečné pozvání na tříkrálový koncert v našem kostele sv. Josefa v sobotu 9. ledna v 16:00."
+   },
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-22",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:00",
+    "location": "kostel, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Předvánoční zpověď v kostele Hutisko‑Solanec, čtyři kněží budou zpovídat od 15:00 do 16:00.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00-16:00, zpovídat boudou čtyři kněží: P. Matyáš, Horák, Svoboda a Dujka."
+   },
+   {
+    "title": "Zpívání u jesliček s malou scholou",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "kostel sv. Štěpána, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Po mši svaté na svátek sv. Štěpána pozvání pro děti, rodiče i prarodiče na zpívání u jesliček s malou scholou.",
+    "categories": [
+     "kultura",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "jesličky",
+     "škola",
+     "advent"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Srdečně zveme v sobotu 26. 12. 2026, po mši svaté na svátek sv. Štěpána, všechny děti, rodiče i prarodiče na „Zpívání u jesliček s malou scholou“."
+   }
+  ]
+ },
  "ex-8f36464ae3": {
   "at": "2026-11-20T13:27:58.589Z",
   "events": []
@@ -14268,6 +14361,34 @@
     "image": null,
     "repeat": null,
     "quote": "Těšíme se na společné setkání 8. ledna 2027 v 19:30 v Kongresovém centru ve Zlíně."
+   }
+  ]
+ },
+ "ex-a049c46896": {
+  "at": "2026-12-28T02:30:11.805Z",
+  "events": [
+   {
+    "title": "Den diecéze",
+    "date": "2027-05-29",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "hora sv. Antonína, Zašová",
+    "organizer": null,
+    "summary": "Den diecéze se koná 29. května 2027 na hoře sv. Antonína, kde se setkají rodiny, mládež i senioři v rámci děkanátních poutí za obnovu rodin.",
+    "categories": [
+     "pout",
+     "rodina",
+     "seniori"
+    ],
+    "tags": [
+     "den diecéze",
+     "sv. antonín",
+     "pout"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "sobotu 29. května 2027"
    }
   ]
  },
@@ -16624,6 +16745,10 @@
  },
  "ex-bab986e43c": {
   "at": "2026-12-19T02:30:07.662Z",
+  "events": []
+ },
+ "ex-baea11cfa6": {
+  "at": "2026-12-28T02:30:15.919Z",
   "events": []
  },
  "ex-baf73170b4": {
@@ -19509,6 +19634,53 @@
     ],
     "image": null,
     "quote": "Klub maminek\n\n20.9.2026"
+   }
+  ]
+ },
+ "ex-ea83f59366": {
+  "at": "2026-12-28T02:30:13.223Z",
+  "events": [
+   {
+    "title": "Tříkrálová sbírka – Zašová",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "Charita, Zašová",
+    "organizer": "Charita Valašské Meziříčí",
+    "summary": "Koordinátor Lenka Princová vyzývá k podpoře Tříkrálové sbírky v Zašově. Sbírka pomáhá seniorům, lidem se zdravotním postižením a rodinám v nouzi.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "tříkrálová sbírka",
+     "charita",
+     "seniori"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zašová 9. 1. 2027"
+   },
+   {
+    "title": "Tříkrálová sbírka – období 1‑14. ledna 2027",
+    "date": "2027-01-01",
+    "endDate": "2027-01-14",
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Charita Valašské Meziříčí",
+    "summary": "Celostátní Tříkrálová sbírka probíhá od 1. do 14. ledna 2027 a podporuje seniory, osoby se zdravotním postižením a rodiny v nouzi.",
+    "categories": [
+     "charita"
+    ],
+    "tags": [
+     "tříkrálová sbírka",
+     "charita",
+     "seniori"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "1.-14. ledna 2027"
    }
   ]
  },
