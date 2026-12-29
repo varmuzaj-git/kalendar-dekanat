@@ -203,6 +203,12 @@
    "kultura"
   ]
  },
+ "cl-1b0093fa01": {
+  "keep": true,
+  "categories": [
+   "charita"
+  ]
+ },
  "cl-1b19acfa9a": {
   "keep": false,
   "categories": []
@@ -2040,6 +2046,49 @@
     ],
     "image": null,
     "quote": "5. prosince 2026"
+   }
+  ]
+ },
+ "ex-02cdc7df32": {
+  "at": "2026-12-29T02:30:09.952Z",
+  "events": [
+   {
+    "title": "Roráty",
+    "date": "2026-12-24",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "Tradiční předvánoční roráty v rámci farnosti Zašová a Veselá.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "roraty"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Roráty (24.12.2026)"
+   },
+   {
+    "title": "Vánoční divadlo",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "Vánoční divadelní představení pořádané farnostmi Zašová a Veselá.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "vánoční divadlo"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Vánoční divadlo (26.12.2026)"
    }
   ]
  },
@@ -5379,6 +5428,75 @@
     "image": null,
     "repeat": null,
     "quote": "12. června 2027 – TÉMA: Ženy, které mění svět"
+   }
+  ]
+ },
+ "ex-1efcc8b817": {
+  "at": "2026-12-29T02:30:48.289Z",
+  "events": [
+   {
+    "title": "Tříkrálový koncert",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Koncert s borci ZUŠ z Rožnova pod Radhoštěm pod vedením Michaely Osmančíkové, výtěžek jde na opravu střechy kostela.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "tříkrálový",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte rovněž srdečné pozvání na tříkrálový koncert v našem kostele sv. Josefa v sobotu 9. ledna v 16:00."
+   },
+   {
+    "title": "Zpívání u jesliček s malou scholou",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Po mši svaté na svátek sv. Štěpána jsou zváni děti, rodiče i prarodiče k zpívání u jesliček s malou scholou.",
+    "categories": [
+     "kultura",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "zpívání",
+     "jesličky",
+     "advent"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Srdečně zveme v sobotu 26. 12. 2026, po mši svaté na svátek sv. Štěpána, všechny děti, rodiče i prarodiče na „Zpívání u jesliček s malou scholou“."
+   },
+   {
+    "title": "Vánoční koncert",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko‑Solanec",
+    "organizer": "farnost Hutisko‑Solanec",
+    "summary": "Vánoční koncert v kostele sv. Josefa, vystoupí Aneta, Josef a Antonín Kratochvílovi.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte také srdečné pozvání na vánoční koncert v neděli 27. 12. 2026 od 15:00 v našem kostele sv. Josefa v Hutisku‑Solanci, vystoupí Aneta, Josef a Antonín Kratochvílovi."
    }
   ]
  },
@@ -10553,6 +10671,10 @@
     "quote": "12. června 2027"
    }
   ]
+ },
+ "ex-708c777926": {
+  "at": "2026-12-29T02:30:11.158Z",
+  "events": []
  },
  "ex-710a417a1b": {
   "at": "2026-11-21T02:33:31.656Z",

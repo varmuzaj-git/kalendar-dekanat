@@ -4275,16 +4275,15 @@
    "end": "2026-12-24",
    "allDay": true,
    "url": "https://www.zasova.net/blog_clanek/nove-fotky-ve-fotogalerii-17689",
-   "description": "Roráty se konají 24. prosince 2026.",
+   "description": "Tradiční předvánoční roráty v rámci farnosti Zašová a Veselá.",
    "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1746952110_848x477.png",
    "recurring": false,
    "categories": [
     "kultura"
    ],
    "tags": [
-    "roráty",
-    "předvánoce",
-    "vánoce"
+    "roraty",
+    "Vánoce"
    ]
   },
   {
@@ -4364,6 +4363,31 @@
    "recurring": false,
    "categories": [],
    "tags": [
+    "Vánoce"
+   ]
+  },
+  {
+   "organizers": [
+    "zasova"
+   ],
+   "id": "zasova-e788b21574",
+   "source": "zasova",
+   "sources": [
+    "zasova"
+   ],
+   "title": "Vánoční divadlo",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "allDay": true,
+   "url": "https://www.zasova.net/blog_clanek/nove-fotky-ve-fotogalerii-17689",
+   "description": "Vánoční divadelní představení pořádané farnostmi Zašová a Veselá.",
+   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1746952110_848x477.png",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "vánoční divadlo",
     "Vánoce"
    ]
   },
@@ -4786,23 +4810,24 @@
   },
   {
    "organizers": [
+    "zubri",
     "charita",
     "dolnibecva"
    ],
-   "id": "zasova-543a15fe75",
-   "source": "zasova",
+   "id": "zubri-a9780e7f4d",
+   "source": "zubri",
    "sources": [
+    "zubri",
     "zasova",
     "dolnibecva"
    ],
-   "title": "Tříkrálová sbírka – Zašová",
+   "title": "Tříkrálová sbírka",
    "start": "2027-01-09",
    "end": "2027-01-09",
    "allDay": true,
-   "location": "Charita, Zašová",
-   "url": "https://www.zasova.net/blog_clanek/trikralova-sbirka-2027-28647",
-   "description": "Koordinátor Lenka Princová vyzývá k podpoře Tříkrálové sbírky v Zašově. Sbírka pomáhá seniorům, lidem se zdravotním postižením a rodinám v nouzi.",
-   "image": "https://o2.agendafarnosti.cz/zasova.net/img/blog/1216_1796633393_848x477.jpg",
+   "location": "Zubří",
+   "url": "https://www.farnostzubri.cz/udalosti/trikralova-sbirka-6/",
+   "image": "https://www.farnostzubri.cz/content/uploads/2026/12/zubri_informacni-letak-724x1024.png",
    "recurring": false,
    "categories": [
     "charita",
@@ -4816,8 +4841,9 @@
     "sbírka",
     "tříkrálová"
    ],
+   "description": "Koordinátor Lenka Princová vyzývá k podpoře Tříkrálové sbírky v Zašově. Sbírka pomáhá seniorům, lidem se zdravotním postižením a rodinám v nouzi.",
    "altTitles": [
-    "Tříkrálová sbírka"
+    "Tříkrálová sbírka – Zašová"
    ]
   },
   {
