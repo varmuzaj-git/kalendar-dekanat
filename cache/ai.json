@@ -21113,6 +21113,52 @@
    }
   ]
  },
+ "ex-f7cf07f239": {
+  "at": "2026-12-30T02:30:54.256Z",
+  "events": [
+   {
+    "title": "Vánoční koncert Moniky Švandové",
+    "date": "2026-12-29",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "kostel Všech svatých, Rožnov",
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Koncert Moniky Švandové a hostů v kostele Všech svatých v Rožnově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoční",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zveme vás na vánoční koncert Moniky Švandové a hostů, který se bude konat v úterý v 17:00 hodin v kostele Všech svatých v Rožnově."
+   },
+   {
+    "title": "Tříkrálový koncert",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko-Solanec",
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Tříkrálový koncert v kostele sv. Josefa, výtěžek na opravu střechy.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "tříkrálový"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte rovněž srdečné pozvání na tříkrálový koncert v našem kostele sv. Josefa v sobotu 9. ledna v 16:00."
+   }
+  ]
+ },
  "ex-f874e1cf53": {
   "at": "2026-11-30T02:30:52.933Z",
   "events": [
