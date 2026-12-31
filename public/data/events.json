@@ -4702,13 +4702,18 @@
    "allDay": false,
    "location": "souboru Rosénka Rožnov, farní kostel",
    "url": "https://farnostroznov.cz/udalost_detail.php?id=454183",
-   "description": "Koncert souboru Rosénka se bude konat v neděli 3. ledna ve 14:30 v kostele v Rožnově.",
+   "description": "Vánoční koncert\nRosénky\nsobota 2. 1. 2027 ve 14:30 hodin\nkostel sv. Antonína Paduánského • Dolní Bečva\nneděle 3. 1. 2027 ve 14:30 hodin\nkostel Všech svatých • Rožnov p. R.",
    "recurring": false,
    "categories": [
     "kultura"
    ],
    "tags": [
-    "koncert"
+    "koncert",
+    "Vánoce"
+   ],
+   "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/akce/906_1798668273.jpg",
+   "altTitles": [
+    "Koncert Rosénky"
    ]
   },
   {
@@ -4844,6 +4849,31 @@
    "description": "Koordinátor Lenka Princová vyzývá k podpoře Tříkrálové sbírky v Zašově. Sbírka pomáhá seniorům, lidem se zdravotním postižením a rodinám v nouzi.",
    "altTitles": [
     "Tříkrálová sbírka – Zašová"
+   ]
+  },
+  {
+   "organizers": [
+    "hutisko"
+   ],
+   "id": "hutisko-b9145b1bb6",
+   "source": "hutisko",
+   "sources": [
+    "hutisko"
+   ],
+   "title": "Tříkrálový koncert",
+   "start": "2027-01-09T16:00",
+   "end": "2027-01-09T18:00",
+   "allDay": false,
+   "location": "kostel sv. Josefa, Hutisko-Solanec",
+   "url": "https://www.farnosthutisko.cz/aktuality/",
+   "description": "Koncert sborů ZUŠ z Rožnova pod Radhoštěm pod vedením Michaely Osmančíkové, výtěžek na opravu střechy.",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "tříkrálový",
+    "koncert"
    ]
   },
   {

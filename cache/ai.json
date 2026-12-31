@@ -764,6 +764,12 @@
   "keep": false,
   "categories": []
  },
+ "cl-6bf9d4d0f4": {
+  "keep": true,
+  "categories": [
+   "kultura"
+  ]
+ },
  "cl-6ca2fa2cce": {
   "keep": true,
   "categories": [
@@ -1977,6 +1983,7 @@
  "dup-3b88dc5d23": true,
  "dup-46e81ccaba": false,
  "dup-647c945843": false,
+ "dup-6cc1ebe062": false,
  "dup-7b64939c0e": false,
  "dup-7cf84aebdf": false,
  "dup-7d9b7e9a9a": false,
@@ -13450,6 +13457,51 @@
    }
   ]
  },
+ "ex-947845f349": {
+  "at": "2026-12-31T02:30:51.252Z",
+  "events": [
+   {
+    "title": "Vánoční koncert Moniky Švandové",
+    "date": "2026-12-29",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "kostel Všech svatých, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Koncert s Monikou Švandovou a hosty v kostele Všech svatých v Rožnově.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": null
+   },
+   {
+    "title": "Tříkrálový koncert",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko-Solanec",
+    "organizer": null,
+    "summary": "Koncert sborů ZUŠ z Rožnova pod Radhoštěm pod vedením Michaely Osmančíkové, výtěžek na opravu střechy.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "tříkrálový",
+     "koncert"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "v sobotu 9. ledna v 16:00"
+   }
+  ]
+ },
  "ex-949ebc9b66": {
   "at": "2026-12-22T02:30:18.723Z",
   "events": [
@@ -20684,6 +20736,10 @@
    }
   ]
  },
+ "ex-f578cfa43f": {
+  "at": "2026-12-31T02:30:08.700Z",
+  "events": []
+ },
  "ex-f5e01ff63f": {
   "at": "2026-12-08T02:33:26.753Z",
   "events": []
@@ -22250,6 +22306,10 @@
  "ocr-e2c1ffbcc8": {
   "at": "2026-11-17T11:21:03.590Z",
   "text": "GALERIE\nKOSTNICE\n18. 7. - 16. 8. 2026\nNAD HLADINOU\nA POD HLADINOU ZEMĚ\nGABRIELA NOVÁKOVÁ\nVýstava probíhá v Galerii Kostnice\nve farské zahradě v Rožnově pod Radhoštěm"
+ },
+ "ocr-e75802e0e9": {
+  "at": "2026-12-31T02:30:06.909Z",
+  "text": "Vánoční koncert\nRosénky\nsobota 2. 1. 2027 ve 14:30 hodin\nkostel sv. Antonína Paduánského • Dolní Bečva\nneděle 3. 1. 2027 ve 14:30 hodin\nkostel Všech svatých • Rožnov p. R."
  },
  "ocr-e795b655aa": {
   "at": "2026-12-10T02:32:12.506Z",
