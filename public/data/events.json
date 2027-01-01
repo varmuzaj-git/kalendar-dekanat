@@ -274,21 +274,6 @@
  ],
  "events": [
   {
-   "organizers": [],
-   "id": "svatky-bb11329145",
-   "source": "svatky",
-   "sources": [
-    "svatky"
-   ],
-   "title": "Den obnovy samostatného českého státu, Nový rok",
-   "start": "2026-01-01",
-   "end": "2026-01-01",
-   "allDay": true,
-   "recurring": false,
-   "categories": [],
-   "tags": []
-  },
-  {
    "organizers": [
     "vb"
    ],
