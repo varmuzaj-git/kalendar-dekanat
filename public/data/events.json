@@ -4564,12 +4564,14 @@
   },
   {
    "organizers": [
-    "roznov"
+    "roznov",
+    "hutisko"
    ],
    "id": "roznov-3e9e31d536",
    "source": "roznov",
    "sources": [
-    "roznov"
+    "roznov",
+    "hutisko"
    ],
    "title": "Koncert",
    "start": "2026-12-29T17:00",
@@ -4585,13 +4587,16 @@
     "koncert",
     "monika",
     "švandová",
-    "Vánoce"
+    "Vánoce",
+    "rožnov",
+    "vánoce"
    ],
    "image": "https://o1.agendafarnosti.cz/farnostroznov.cz/img/blog/906_1797837164_848x477.jpg",
    "description": "Koncert Moniky Švandové se uskuteční 29. prosince 2026 v kostele rožnovské farnosti.",
    "altTitles": [
     "Koncert Moniky Švandové",
-    "Vánoční koncert"
+    "Vánoční koncert",
+    "Vánoční koncert Moniky Švandové"
    ]
   },
   {
@@ -4866,14 +4871,15 @@
    "allDay": false,
    "location": "kostel sv. Josefa, Hutisko-Solanec",
    "url": "https://www.farnosthutisko.cz/aktuality/",
-   "description": "Koncert sborů ZUŠ z Rožnova pod Radhoštěm pod vedením Michaely Osmančíkové, výtěžek na opravu střechy.",
+   "description": "Tříkrálový koncert se sbory ZUŠ z Rožnova pod Radhoštěm a hosty, výtěžek jde na opravu střechy kostela.",
    "recurring": false,
    "categories": [
     "kultura"
    ],
    "tags": [
+    "koncert",
     "tříkrálový",
-    "koncert"
+    "hutisko"
    ]
   },
   {
@@ -5775,6 +5781,207 @@
    "title": "2. svátek vánoční",
    "start": "2027-12-26",
    "end": "2027-12-26",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": [
+    "Vánoce"
+   ]
+  },
+  {
+   "organizers": [],
+   "id": "svatky-333a891c92",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Den obnovy samostatného českého státu, Nový rok",
+   "start": "2028-01-01",
+   "end": "2028-01-01",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-06220a9d46",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Velký pátek",
+   "start": "2028-04-14",
+   "end": "2028-04-14",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-c4bef65b38",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Velikonoční pondělí",
+   "start": "2028-04-17",
+   "end": "2028-04-17",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": [
+    "Velikonoce"
+   ]
+  },
+  {
+   "organizers": [],
+   "id": "svatky-99854c1724",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Svátek práce",
+   "start": "2028-05-01",
+   "end": "2028-05-01",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-6d6e4aec38",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Den vítězství",
+   "start": "2028-05-08",
+   "end": "2028-05-08",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-4a6a60a9a4",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Den slovanských věrozvěstů Cyrila a Metoděje",
+   "start": "2028-07-05",
+   "end": "2028-07-05",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-550aafd94e",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Den upálení mistra Jana Husa",
+   "start": "2028-07-06",
+   "end": "2028-07-06",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-ef214e7865",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Den české státnosti",
+   "start": "2028-09-28",
+   "end": "2028-09-28",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-3d64455f62",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Den vzniku samostatného československého státu",
+   "start": "2028-10-28",
+   "end": "2028-10-28",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-d30b5c67a5",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Den boje za svobodu a demokracii",
+   "start": "2028-11-17",
+   "end": "2028-11-17",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-f3ff24d9de",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "Štědrý den",
+   "start": "2028-12-24",
+   "end": "2028-12-24",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "svatky-40b56d9e44",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "1. svátek vánoční",
+   "start": "2028-12-25",
+   "end": "2028-12-25",
+   "allDay": true,
+   "recurring": false,
+   "categories": [],
+   "tags": [
+    "Vánoce"
+   ]
+  },
+  {
+   "organizers": [],
+   "id": "svatky-c30f1400e4",
+   "source": "svatky",
+   "sources": [
+    "svatky"
+   ],
+   "title": "2. svátek vánoční",
+   "start": "2028-12-26",
+   "end": "2028-12-26",
    "allDay": true,
    "recurring": false,
    "categories": [],

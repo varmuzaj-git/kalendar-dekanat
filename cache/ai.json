@@ -2665,6 +2665,32 @@
    }
   ]
  },
+ "ex-06dd1a7dcd": {
+  "at": "2027-01-01T02:31:36.517Z",
+  "events": [
+   {
+    "title": "Beseda o Bavorských tradicích",
+    "date": "2027-01-14",
+    "endDate": null,
+    "time": "09:30",
+    "endTime": null,
+    "location": "fara Valašské Meziříčí, místnost CPR",
+    "organizer": "Centrum pro rodinu Valašské Meziříčí",
+    "summary": "Pavel Osoha povede besedu o Bavorských tradicích v místnosti CPR fary Valašské Meziříčí.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "bavorská",
+     "přednáška",
+     "beseda"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "14. LEDNA 2027 v 9.30 h"
+   }
+  ]
+ },
  "ex-0716e0ac66": {
   "at": "2026-11-23T02:33:51.736Z",
   "events": [
@@ -18927,6 +18953,10 @@
    }
   ]
  },
+ "ex-d7e8501977": {
+  "at": "2027-01-01T02:31:13.740Z",
+  "events": []
+ },
  "ex-d8323403e8": {
   "at": "2026-11-27T02:36:16.985Z",
   "events": []
@@ -20478,6 +20508,73 @@
     ],
     "image": null,
     "quote": null
+   }
+  ]
+ },
+ "ex-f140a85534": {
+  "at": "2027-01-01T02:30:43.881Z",
+  "events": [
+   {
+    "title": "Vánoční koncert Moniky Švandové",
+    "date": "2026-12-29",
+    "endDate": null,
+    "time": "17:00",
+    "endTime": null,
+    "location": "kostel Všech svatých, Rožnov pod Radhoštěm",
+    "organizer": null,
+    "summary": "Koncert s Monikou Švandovou a hosty v kostele Všech svatých v Rožnově pod Radhoštěm.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "vánoce",
+     "rožnov"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "vánoční koncert Moniky Švandové a hostů, který se bude konat v úterý v 17:00 hodin v kostele Všech svatých v Rožnově."
+   },
+   {
+    "title": "Tříkrálový koncert",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko-Solanec",
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Tříkrálový koncert se sbory ZUŠ z Rožnova pod Radhoštěm a hosty, výtěžek jde na opravu střechy kostela.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "koncert",
+     "tříkrálový",
+     "hutisko"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "tříkrálový koncert v našem kostele sv. Josefa v sobotu 9. ledna v 16:00."
+   },
+   {
+    "title": "Předvánoční zpověď",
+    "date": "2026-12-22",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": "16:00",
+    "location": "kostel, Hutisko-Solanec",
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Předvánoční zpověď v kostele Hutisko‑Solance, čtyři kněží k dispozici.",
+    "categories": [
+     "zpoved"
+    ],
+    "tags": [
+     "zpověď",
+     "předvánoční"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Předvánoční zpověď v našem kostele bude v úterý 22.12. od 15:00-16:00, zpovídat budou čtyři kněží: P. Matyáš, Horák, Svoboda a Dujka."
    }
   ]
  },
@@ -22150,6 +22247,10 @@
  "ocr-922cc93eec": {
   "at": "2026-11-17T11:24:17.959Z",
   "text": "(empty)"
+ },
+ "ocr-947bb53ab8": {
+  "at": "2027-01-01T02:31:14.755Z",
+  "text": "Centrum pro rodinu Valašské Meziříčí zve\nNA BESEDU O BAVORSKU\npovede\nPAVEL OSOHA\n14. LEDNA 2027 v 9.30 h\nfara Valašské Meziříčí, místnost CPR\n605 552 728\n733 741 636\nwww.valmez.dcpr.cz\nCENTRUM PRO RODINU\nVALAŠSKÉ MEZIRÍČÍ\nARCIBISKUPSTVÍ\nOLOMOUCKÉ"
  },
  "ocr-97586cb501": {
   "at": "2026-11-17T11:20:38.530Z",
