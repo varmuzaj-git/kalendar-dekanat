@@ -1711,6 +1711,13 @@
    "kultura"
   ]
  },
+ "cl-dc6c5afe1a": {
+  "keep": true,
+  "categories": [
+   "duchovni",
+   "zpoved"
+  ]
+ },
  "cl-dcdf015b23": {
   "keep": true,
   "categories": [
@@ -6778,6 +6785,10 @@
    }
   ]
  },
+ "ex-3f5eba660a": {
+  "at": "2027-01-02T02:30:11.992Z",
+  "events": []
+ },
  "ex-4057579819": {
   "at": "2026-11-18T02:32:48.306Z",
   "events": []
@@ -9731,6 +9742,96 @@
    }
   ]
  },
+ "ex-5b55e99cc7": {
+  "at": "2027-01-02T02:30:43.356Z",
+  "events": [
+   {
+    "title": "Tříkrálový koncert",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "16:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko-Solanec",
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Koncert sborů ZUŠ z Rožnova pod Radhoštěm pod vedením Michaely Osmančíkové, výtěžek jde na opravu střechy kostela.",
+    "categories": [
+     "kultura",
+     "charita"
+    ],
+    "tags": [
+     "tříkrálový",
+     "koncert",
+     "benefice"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte rovněž srdečné pozvání na tříkrálový koncert ... v sobotu 9. ledna v 16:00."
+   },
+   {
+    "title": "Zpívání u jesliček s malou scholou",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "kostel sv. Štěpána, Hutisko-Solanec",
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Po mši svaté na svátek sv. Štěpána pozvání pro děti, rodiče i prarodiče na zpívání u jesliček s malou scholou.",
+    "categories": [
+     "kultura",
+     "rodina",
+     "deti"
+    ],
+    "tags": [
+     "jesličky",
+     "škola",
+     "vánoce"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Srdečně zveme v sobotu 26. 12. 2026, po mši svaté na svátek sv. Štěpána, všechny děti, rodiče i prarodiče na „Zpívání u jesliček s malou scholou“."
+   },
+   {
+    "title": "Vánoční koncert",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "15:00",
+    "endTime": null,
+    "location": "kostel sv. Josefa, Hutisko-Solanec",
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Vánoční koncert s Anetou, Josefem a Antonínem Kratochvílovými.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "vánoční",
+     "koncert"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Přijměte také srdečné pozvání na vánoční koncert v neděli 27. 12. 2026 od 15:00 v našem kostele sv. Josefa v Hutisku-Solanci, vystoupí Aneta, Josef a Antonín Kratochvílovi."
+   },
+   {
+    "title": "Biblická přednáška",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:45",
+    "endTime": null,
+    "location": null,
+    "organizer": "farnost Hutisko-Solanec",
+    "summary": "Biblická přednáška P. Bedřicha Horáka po mši svaté.",
+    "categories": [
+     "vzdelavani"
+    ],
+    "tags": [
+     "přednáška",
+     "biblická"
+    ],
+    "image": null,
+    "repeat": null,
+    "quote": "Zveme vás na další biblickou přednášku P. Bedřicha Horáka, která se bude konat příští pátek 11.12.2026 po mši svaté v 18:45 hodin."
+   }
+  ]
+ },
  "ex-5c97dde8e2": {
   "at": "2026-11-26T09:44:34.736Z",
   "events": [
@@ -10050,6 +10151,10 @@
     "quote": "29. 11. 2026"
    }
   ]
+ },
+ "ex-62bc4b9eef": {
+  "at": "2027-01-02T02:30:13.967Z",
+  "events": []
  },
  "ex-630f8dd7e9": {
   "at": "2026-11-26T02:34:06.173Z",
@@ -22215,6 +22320,10 @@
  "ocr-81e653dea6": {
   "at": "2026-11-17T11:22:21.966Z",
   "text": "GALERIE\nKOSTNICE\n30. 5. - 12. 7. 2026\nHOSTINA\nVERONIKA RICHTEROVÁ\nVýstava probíhá v Galerii Kostnice\nve farské zahradě v Rožnově pod Radhoštěm"
+ },
+ "ocr-8294d33afb": {
+  "at": "2027-01-02T02:30:10.850Z",
+  "text": "Společnost živého růžence\nleden 2027\n1. skupina\n2. skupina\nRadostný růženec\nkterého jsi z Ducha Svatého počala\ns kterým jsi Alžbětu navštívila\nkterého jsi v Betlémě porodila\nkterého jsi v chrámě obětovala\nkterého jsi v chrámě nalezla\nPečenková V.\nKrůpová J.\nPospěchová Š.\nHajdová L.\nMaleňáková S.\nTkáčová M.\nPlandorová B.\nKutálek F.\nEremiašová J.\nKrůpa J.\nRůženec světla\nkterý byl pokřtěn v Jordánu\nkterý zjevil v Káně svou božskou moc\nkterý hlásal Boží království a vyzýval k pokání\nkterý na hoře Proměnění zjevil svou slávu\nkterý ustanovil Eucharistii\nMaleňák M.\nFajtová L.\nMikulenková A.\nSadílková V.\nBorovičková B.\nTkáčová T.\nLegnavský J.\nMachová Z.\nReková M.\nChládková A.\nBolestný růženec\nkterý se pro nás krví potil\nkterý byl pro nás bičován\nkterý byl pro nás trním korunován\nkterý pro nás nesl těžký kříž\nkterý byl pro nás ukřižován\nPavlica Č.\nZátopková V.\nKolečková Jan.\nHošťálková A.\nJakešová V.\nKoleček M.\nZátopek J.\nFilustková B.\nBorovička M.\nMachová B.\nSlavný růženec\nkterý z mrtvých vstal\nkterý na nebe vstoupil\nkterý Ducha Svatého seslal\nkterý tě, Panno, do nebe vzal\nkterý tě v nebi korunoval\nPavlicová I.\nPoláchová Z.\nKolečková Jar.\nZvoníčková V.\nVojkůvková M.\nHrubá I.\nTkáč V.\nTkáčová E.\nDobešová M.\nFilustková L.\nKaždý člen se modlí v jednom měsíci denně jeden dějček živého růžence.\nObvyklý úvod a závěr se modlí jen první a poslední z pěticе."
  },
  "ocr-8542ead650": {
   "at": "2026-11-17T10:41:20.701Z",
